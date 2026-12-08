@@ -1,6 +1,6 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="Vostok" tvg-name="Vostok" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trt1.png",Vostok
+#EXTINF:-1 tvg-id="Vostok" tvg-name="Vostok" group-title="Ulusal" tvg-logo="https://vostok.tv/wp-content/uploads/2022/09/weblogo_1-200x45.png",Vostok
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 
 
@@ -47,8 +47,7 @@ https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_480p.m3u8
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_480p.m3u8
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8.m3u8
 
-
-#EXTINF:-1 tvg-id="TV8,5" tvg-name="TV8,5" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/tv85.png",TV8,5
+#EXTINF:-1 tvg-id="TV85" tvg-name="TV85" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/tv85.png",TV85 
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk_480p.m3u8
 
  
