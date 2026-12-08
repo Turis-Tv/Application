@@ -69,7 +69,7 @@ https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTAvaz" tvg-name="TRT Avaz" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtavaz.png",TRT Avaz
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TYT TÜRK" tvg-name="TYT TÜRK" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtavaz.png",TYT TÜRK
+#EXTINF:-1 tvg-id="TYT TÜRK" tvg-name="TYT TÜRK" group-title="Ulusal" tvg-logo="https://tytturk.com/uploads/medya/tyt-logo.png",TYT TÜRK
 https://tytturk-live.ercdn.net/tytturk/tytturk.m3u8
 
 
