@@ -231,7 +231,7 @@ https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/box2/index.m3
 https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/box3/index.m3u8
 
  
-#EXTINF:-1 tvg-id="Zeyno Tv" tvg-name="Zeyno Tv" group-title="Müzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Zeyno Tv
+#EXTINF:-1 tvg-id="Zeyno Tv" tvg-name="Zeyno Tv" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Zeyno Tv
 https://tvsms.club/tv.php?kanal=zeynotv&file=.m3u8?start=LIVE&end=END
 #EXTINF:-1 tvg-id="KRAL POP" tvg-name="KRAL POP" group-title="Müzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",KRAL POP
 http://dygvideo.dygdigital.com/live/hls/kralpop
