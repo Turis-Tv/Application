@@ -242,6 +242,72 @@ https://tvsms.club/tv.php?kanal=zeynotv&file=.m3u8?start=LIVE&end=END
 http://dygvideo.dygdigital.com/live/hls/kralpop
 http://dygvideo.dygdigital.com/live/hls/kralpop?m3u8
 
+
+#EXTINF:-1 tvg-id="TRT Müzik" tvg-name="TRT Müzik" group-title="muzik" tvg-logo=" ",
+https://saraydorf.de/spor/player/webplayer/?s=https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
+https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
+
+#EXTINF:-1 tvg-id="Arabesk TV" tvg-name="Arabesk TV" group-title="muzik" tvg-logo=" ",Arabesk TV
+https://saraydorf.de/spor/player/webplayer/?s=https://yayin.santraltr.com/hls/arabeskyeni.m3u8
+
+#EXTINF:-1 tvg-id="Pover HD" tvg-name="Pover HD" group-title="muzik" tvg-logo=" ",Pover HD
+https://saraydorf.de/spor/player/webplayer/?s=https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="POWER TURK HD" tvg-name="POWER TURK HD" group-title="muzik" tvg-logo=" ",POWER TURK HD
+https://saraydorf.de/spor/player/webplayer/?s=https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="POWER TÜRK TAPTAZE" tvg-name="POWER TÜRK TAPTAZE" group-title="muzik" tvg-logo=" ",POWER TÜRK TAPTAZE
+https://saraydorf.de/spor/player/webplayer/?s=https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="POWER TÜRK EN IYILER" tvg-name="POWER TÜRK EN IYILER" group-title="muzik" tvg-logo=" ",POWER TÜRK EN IYILER
+https://saraydorf.de/spor/player/webplayer/?s=https://livetv.powerapp.com.tr/pturkeniyiler/eniyiler.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="POWER TÜRK SLOW" tvg-name="POWER TÜRK SLOW" group-title="muzik" tvg-logo=" ",POWER TÜRK SLOW
+https://saraydorf.de/spor/player/webplayer/?s=https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="POWER TÜRK AKUSTIK" tvg-name="POWER TÜRK AKUSTIK" group-title="muzik" tvg-logo=" ",POWER TÜRK AKUSTIK
+https://saraydorf.de/spor/player/webplayer/?s=https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="POWER DANCE" tvg-name="POWER DANCE" group-title="muzik" tvg-logo=" ",POWER DANCE
+https://saraydorf.de/spor/player/webplayer/?s=https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="POWER LOVE" tvg-name="POWER LOVE" group-title="muzik" tvg-logo=" ",POWER LOVE
+https://saraydorf.de/spor/player/webplayer/?s=https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="POWER PLUS" tvg-name="POWER PLUS" group-title="muzik" tvg-logo=" ",POWER PLUS
+https://saraydorf.de/spor/player/webplayer/?s=https://livetv.powerapp.com.tr/pplustv/pplustv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Kral Tv" tvg-name="Kral Tv" group-title="muzik" tvg-logo=" ",Kral Tv
+https://saraydorf.de/spor/player/webplayer/?s=https://tatatam.trt1sultanfatihss.workers.dev/http://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=f38a38b4-ce55-4040-8676-9826937d6128
+
+#EXTINF:-1 tvg-id="DREAM TÜRK" tvg-name="DREAM TÜRK" group-title="muzik" tvg-logo=" ",DREAM TÜRK
+https://saraydorf.de/spor/player/webplayer/?s=https://tatatam.trt1sultanfatihss.workers.dev/https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NUMBER ONE TÜRK" tvg-name="NUMBER ONE TÜRK" group-title="muzik" tvg-logo=" ",NUMBER ONE TÜRK
+https://saraydorf.de/spor/player/webplayer/?s=https://tatatam.trt1sultanfatihss.workers.dev/https://mn-nl.mncdn.com/blutv_nr1turk2/live.m3u8
+
+#EXTINF:-1 tvg-id="NUMBER ONE TÜRK TÜRK ASK" tvg-name="NUMBER ONE TÜRK TÜRK ASK" group-title="muzik" tvg-logo=" ",NUMBER ONE TÜRK TÜRK ASK
+https://saraydorf.de/spor/player/webplayer/?s=https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NUMBER ONE TÜRK TÜRK DAMAR" tvg-name="NUMBER ONE TÜRK TÜRK DAMAR" group-title="muzik" tvg-logo=" ",NUMBER ONE TÜRK TÜRK DAMAR
+https://saraydorf.de/spor/player/webplayer/?s=https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NUMBER ONE TÜRK TÜRK DANCE" tvg-name="NUMBER ONE TÜRK TÜRK DANCE" group-title="muzik" tvg-logo=" ",NUMBER ONE TÜRK TÜRK DANCE
+https://saraydorf.de/spor/player/webplayer/?s=https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
+
+
+#EXTINF:-1 tvg-id="NUMBER ONE" tvg-name="NUMBER ONE" group-title="muzik" tvg-logo=" ",NUMBER ONE
+https://saraydorf.de/spor/player/webplayer/?s=https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e17cd6360b_1/playlist.m3u8
+
+
+
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-id="Arabesk1" tvg-name="Arabesk1" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Arabesk1
 https://yayin.santraltr.com/hls/arabeskyeni.m3u8
 
