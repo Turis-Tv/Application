@@ -91,24 +91,27 @@ https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TYT TÜRK" tvg-name="TYT TÜRK" group-title="Ulusal" tvg-logo="https://tytturk.com/uploads/medya/tyt-logo.png",TYT TÜRK
 https://tytturk-live.ercdn.net/tytturk/tytturk.m3u8
 
-
+# --- Relax ---
 
 #EXTINF:-1 tvg-id="Relax" tvg-name="Dmax" group-title="Relax" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/dmax.png",Relax
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49214
 
+# --- Radyo ---
 #EXTINF:-1 tvg-id="Seymen" tvg-name="Seymen" group-title="Radyo" tvg-logo="",Seymen
 https://yayin.radyoseymen.com.tr:1074/stream
-#EXTINF:-1 tvg-id="Arabesk" tvg-name="Arabesk" group-title="Radyo" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/dmax.png",Arabesk
+#EXTINF:-1 tvg-id="Arabesk" tvg-name="Arabesk" group-title="Radyo" tvg-logo="",Arabesk
 https://hdyayin.damarturkfm.com.tr:9700/u003C/strong/u003E/u003C/a/u003E/u003C/h3/u003E/u003Cp/u003E/u003C/p/u003E/u003Cp/u003EBu
+#EXTINF:-1 tvg-id="Arabesk4" tvg-name="Arabesk4" group-title="Radyo" tvg-logo="",Arabesk4
+https://canli.arabeskinmerkezi.com/9180/stream
 
-
+# --- Dini ---
 #EXTINF:-1 tvg-id="Dost Tv" tvg-name="Dost Tv" group-title="Dini" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/dmax.png",Dost Tv
 https://dost.stream.emsal.im/tv/live.m3u8
 #EXTINF:-1 tvg-id="Meltem Tv" tvg-name="Meltem Tv" group-title="Dini" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/dmax.png",Meltem Tv
 https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
 
 
-
+# --- Belgesel ---
 
 #EXTINF:-1 tvg-id="Dmax" tvg-name="Dmax" group-title="Belgesel" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/dmax.png",Dmax
 https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/dmax/index.m3u8
@@ -136,7 +139,7 @@ https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/natgeo/index.
 https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/natgeowild/index.m3u8
 
 
-
+# --- Cocuk ---
 #EXTINF:-1 tvg-id="Minikacocuk" tvg-name="Minikacocuk" group-title="Çocuk" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/minikacocuk.png",Minikacocuk
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 #EXTINF:-1 tvg-id="Minikago" tvg-name="Minikago" group-title="Çocuk" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/minikago.png",Minikago
@@ -146,7 +149,7 @@ https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/cartoonnetwor
 #EXTINF:-1 tvg-id="TRTÇocuk" tvg-name="TRT Çocuk" group-title="Çocuk" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtcocuk.png",TRT Çocuk
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 
-
+# --- Haber ---
 
 #EXTINF:-1 tvg-id="Cnn1" tvg-name="Cnn1" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sozcutv.png",Cnn1
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49261
@@ -191,6 +194,8 @@ https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
 
 
+# --- Sinema ---
+
 #EXTINF:-1 tvg-id="Tabiii" tvg-name="Tabiii" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/moviesmartturk.png",Tabiii 
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
 #EXTINF:-1 tvg-id="Moviesmartturk" tvg-name="Moviesmart Turk" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/moviesmartturk.png",Moviesmart turk
@@ -230,7 +235,10 @@ https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/box2/index.m3
 #EXTINF:-1 tvg-id="Boxoffice3" tvg-name="Boxoffice 3" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/beinbox_office3.png",Boxoffice 3
 https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/box3/index.m3u8
 
- 
+
+
+# --- Müzik ---
+
 #EXTINF:-1 tvg-id="Zeyno Tv" tvg-name="Zeyno Tv" group-title="muzik" tvg-logo=" ",Zeyno Tv
 https://tvsms.club/tv.php?kanal=zeynotv&file=.m3u8?start=LIVE&end=END
 #EXTINF:-1 tvg-id="KRAL POP" tvg-name="KRAL POP" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",KRAL POP
@@ -289,7 +297,7 @@ https://tatatam.trt1sultanfatihss.workers.dev/https://live.duhnet.tv/S2/HLS_LIVE
 
 
 
-
+# --- Spor ---
 
 #EXTINF:-1 tvg-id="Beinsports1" tvg-name="Beinsports 1" group-title="Spor" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/beinsports1.png",Beinsports 1
 https://atakannn19833.lxi.be/vaybe.php?url=https://vavoo.to/vavoo-iptv/play/1536730627bbf8f95ca477
@@ -464,5 +472,4 @@ https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/21.m3u8
 
 
 
-#EXTINF:-1 tvg-id="Arabesk4" tvg-name="Arabesk4" group-title="Radyo" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/aspor.png",Arabesk4
-https://canli.arabeskinmerkezi.com/9180/stream
+
