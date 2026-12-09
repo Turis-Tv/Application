@@ -1,28 +1,6 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="Vostok" tvg-name="Vostok" group-title="Ulusal" tvg-logo="https://vostok.tv/wp-content/uploads/2022/09/weblogo_1-200x45.png",Vostok
-http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
-https://tvsms.site/tv.php?kanal=http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
-https://saraydorf.de/spor/player/webplayer/?s=http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 
-#EXTINF:-1 tvg-id="Trt1" tvg-name="TRT 1" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trt1.png",TRT 1
-https://cdn.codenet.work/streamgo/stremgo123/4904.m3u8
-https://tv-trt1.medya.trt.com.tr/master.m3u8
-
-#EXTINF:-1 tvg-id="Trt Avaz" tvg-name="Trt Avaz" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trt1.png",Trt Avaz
-https://tv-trtavaz.medya.trt.com.tr/master.m3u8
-
-#EXTINF:-1 tvg-id="Trt1" tvg-name="TRT 4K" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trt1.png",TRT 4K
-http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49172
- 
-#EXTINF:-1 tvg-id="Atv" tvg-name="ATV" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/atv.png",ATV
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
- 
-#EXTINF:-1 tvg-id="KanalD" tvg-name="Kanal D" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/kanald.png",Kanal D 
-https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald.m3u8
-https://tatatam.trt1sultanfatihss.workers.dev/https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
-https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8
-https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 
 
 
