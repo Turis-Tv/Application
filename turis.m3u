@@ -1,5 +1,8 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-id="Turis Test" tvg-name="Turis Test" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trt1.png",Turis Test
+https://saraydorf.de/spor/player/webplayer/?s=http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+
 #EXTINF:-1 tvg-id="Vostok" tvg-name="Vostok" group-title="Ulusal" tvg-logo="https://vostok.tv/wp-content/uploads/2022/09/weblogo_1-200x45.png",Vostok
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 
