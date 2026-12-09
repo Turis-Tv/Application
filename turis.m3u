@@ -156,6 +156,7 @@ https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 # --- Haber ---
 
 #EXTINF:-1 tvg-id="Cnn1" tvg-name="Cnn1" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sozcutv.png",Cnn1
+https://tgn.tulixcdn.com/gin-dvrfl05/gin-cnn-turk/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvOS8yMDI2IDY6MTE6MTEgQU0maGFzaF92YWx1ZT1MRm82ZHkzeVBZTWx1ZCthckJNMkdnPT0mdmFsaWRtaW51dGVzPTE0NDUmc3RybV9sZW49MjQ=<
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49261
 
 #EXTINF:-1 tvg-id="Cnn" tvg-name="Cnn" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sozcutv.png",Cnn
