@@ -96,7 +96,7 @@ https://tytturk-live.ercdn.net/tytturk/tytturk.m3u8
 #EXTINF:-1 tvg-id="Relax" tvg-name="Dmax" group-title="Relax" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/dmax.png",Relax
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49214
 
-#EXTINF:-1 tvg-id="Seymen" tvg-name="Seymen" group-title="Radyo" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/dmax.png",Seymen
+#EXTINF:-1 tvg-id="Seymen" tvg-name="Seymen" group-title="Radyo" tvg-logo="",Seymen
 https://yayin.radyoseymen.com.tr:1074/stream
 #EXTINF:-1 tvg-id="Arabesk" tvg-name="Arabesk" group-title="Radyo" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/dmax.png",Arabesk
 https://hdyayin.damarturkfm.com.tr:9700/u003C/strong/u003E/u003C/a/u003E/u003C/h3/u003E/u003Cp/u003E/u003C/p/u003E/u003Cp/u003EBu
@@ -237,7 +237,7 @@ https://tvsms.club/tv.php?kanal=zeynotv&file=.m3u8?start=LIVE&end=END
 http://dygvideo.dygdigital.com/live/hls/kralpop
 http://dygvideo.dygdigital.com/live/hls/kralpop?m3u8
 
-#EXTINF:-1 tvg-id="Arabesk" tvg-name="Arabesk" group-title="Müzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Arabesk
+#EXTINF:-1 tvg-id="Arabesk1" tvg-name="Arabesk1" group-title="Müzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Arabesk1
 https://yayin.santraltr.com/hls/arabeskyeni.m3u8
 
 
@@ -256,7 +256,7 @@ http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49260
 
 #EXTINF:-1 tvg-id="Dream Turk" tvg-name="Dream Turk" group-title="Müzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Dream Turk
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49259
-#EXTINF:-1 tvg-id="Arabesk" tvg-name="Arabesk" group-title="Müzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Arabesk
+#EXTINF:-1 tvg-id="Arabesk2" tvg-name="Arabesk2" group-title="Müzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Arabesk2
 https://yayin.santraltr.com/hls/arabeskyeni.m3u8
 #EXTINF:-1 tvg-id="Vostok" tvg-name="Vostok" group-title="Müzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Vostok
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
@@ -464,5 +464,5 @@ https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/21.m3u8
 
 
 
-#EXTINF:-1 tvg-id="Arabesk" tvg-name="Arabesk" group-title="Radyo" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/aspor.png",Arabesk
+#EXTINF:-1 tvg-id="Arabesk4" tvg-name="Arabesk4" group-title="Radyo" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/aspor.png",Arabesk4
 https://canli.arabeskinmerkezi.com/9180/stream
