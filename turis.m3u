@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="Turissss" tvg-name="Turissss" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trt1.png",Turissss
+https://bharadwajpro.github.io/m3u8-player/player/#https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+
+
 #EXTINF:-1 tvg-id="TRT1" tvg-name="TRT 1" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trt1.png",TRT 1
 https://cdn.codenet.work/streamgo/stremgo123/4904.m3u8
 https://tv-trt1.medya.trt.com.tr/master.m3u8
