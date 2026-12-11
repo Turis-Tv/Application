@@ -210,6 +210,7 @@ https://tatatam.trt1sultanfatihss.workers.dev/https://dogus.daioncdn.net/ntv/ntv
 
 #EXTINF:-1 tvg-id="Bloomberght" tvg-name="Bloomberght" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/bloomberght.png",Bloomberght
 https://tatatam.trt1sultanfatihss.workers.dev/https://ciner.daioncdn.net/bloomberght/bloomberght_720p.m3u8?app=201b9556-b11c-4d92-b264-f21fd24e9aaf&ce=3
+https://ensonhaber-live.ercdn.net/bloomberght/bloomberght.m3u8
 
 #EXTINF:-1 tvg-id="Ekoltv" tvg-name="Ekoltv" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/ekoturk.png",Ekoltv
 https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8
@@ -229,9 +230,14 @@ https://tv.ensonhaber.com/tv100/tv100_360p.m3u8
 #EXTINF:-1 tvg-id="TV24" tvg-name="TV24" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/24tv.png",TV24
 https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
 
+#EXTINF:-1 tvg-id="Ülke Tv" tvg-name="Ülke Tv" group-title="Haber" tvg-logo="https://play.google.com/store/apps/details?id=com.nokta.ulketv&hl=en_CA",Ülke Tv
+https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="BENGÜTÜRK" tvg-name="BENGÜ TÜRK" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/24tv.png",BENGÜ TÜRK
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
 
+#EXTINF:-1 tvg-id="Tivi 6" tvg-name="Tivi 6" group-title="Haber" tvg-logo="https://yt3.googleusercontent.com/mmu4LvepafZPvIjnDOV7CdyW9VleMw7V253IH23epsU7tU-tzcMjGRJwzJUIhX6-WlR9H3RGYg=s900-c-k-c0x00ffffff-no-rj",Tivi 6
+https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
 
 
 # ── SINEMA ───────────────────────────────
