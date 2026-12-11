@@ -608,3 +608,719 @@ https://saraydorf.de/cors/tinhls_proxy.php?url=https://zeus728177.cfd/m/AUd_Ozq4
 https://saraydorf.de/cors/tinhls_proxy.php?url=https://zeus645423.cfd/xaspor/index.txt
 https://ladyboy.yedektv.cfd//aspor/index.m3u8
 https://ladyboy.ardastream2.cfd//aspor/index.m3u8
+
+
+
+
+
+
+
+#EXTM3U
+#EXTINF:-1 tvg-id="BestKına" tvg-name="Best Kına" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/best-kina-dinle.webp",Best Kına
+http://wowza3.radyotvonline.com/best/bestkina.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RadyoGüney" tvg-name="Radyo Güney" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/adana-radyo-guney.webp",Radyo Güney
+https://stream.radyolarburada.com/radio/8250/stream
+
+#EXTINF:-1 tvg-id="AdıyamanRadyo" tvg-name="Adıyaman Radyo" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/adiyaman-radyo-life.webp",Adıyaman Radyo
+http://yayin2.canliyayin.org:8698/;*.mp3
+
+#EXTINF:-1 tvg-id="AdıyamanRadyoTek" tvg-name="Adıyaman Radyo Tek" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-tek-adiyaman.webp",Adıyaman Radyo Tek
+https://radyo.yayindakiler.com:3102/stream
+
+#EXTINF:-1 tvg-id="AdıyamanÜniversitesiRadyosu" tvg-name="Adıyaman Üniversitesi Radyosu" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/adyu.webp",Adıyaman Üniversitesi Radyosu
+https://adyufm.adiyaman.edu.tr/yayin.ogg
+
+#EXTINF:-1 tvg-id="AfyonArmoniFM" tvg-name="Afyon Armoni FM" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/afyon-armoni-fm.webp",Afyon Armoni FM
+http://radyo.yayindakiler.com:4084/;
+
+#EXTINF:-1 tvg-id="AfyonGünFM" tvg-name="Afyon Gün FM" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/afyon-gun-fm.webp",Afyon Gün FM
+https://ssl120.radyotelekom.com.tr/8130/;
+
+#EXTINF:-1 tvg-id="AfyonRadyoSultan" tvg-name="Afyon Radyo Sultan" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/afyon-radyo-sultan.webp",Afyon Radyo Sultan
+http://afyonradyosultan.ozelip.com:9920/;
+
+#EXTINF:-1 tvg-id="AfyonRadyoTek" tvg-name="Afyon Radyo Tek" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/afyon-radyo-tek.webp",Afyon Radyo Tek
+https://radyo.yayindakiler.com:8004/stream?/;stream.mp3
+
+#EXTINF:-1 tvg-id="AHaber" tvg-name="A Haber" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/a-haber-radyo.webp",A Haber
+https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AkraFM" tvg-name="Akra FM" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/akra-fm.webp",Akra FM
+https://cdn3.akradyo.net/akracanli2/_definst_/livestream_aac/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AkustiklandDinle" tvg-name="Akustikland Dinle" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-akustikland-dinle.webp",Akustikland Dinle
+https://moondigitaledge.radyotvonline.net/akustikland/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AkustikTürküler" tvg-name="Akustik Türküler" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/akustik-turkuler-dinle.webp",Akustik Türküler
+http://46.20.4.54:8020/;stream.mp3
+
+#EXTINF:-1 tvg-id="AlemFm" tvg-name="Alem Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/alem-fm.webp",Alem Fm
+https://turkmedya.radyotvonline.net/alemfmaac
+
+#EXTINF:-1 tvg-id="AltınŞarkılar" tvg-name="Altın Şarkılar" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-altin-sarkilar.webp",Altın Şarkılar
+https://moondigitaledge.radyotvonline.net/altinsarkilar/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AnkaraHavaları" tvg-name="Ankara Havaları" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-ankara-havalari.webp",Ankara Havaları
+https://moondigitaledge.radyotvonline.net/ankarahavalari/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AnkaraParkFm" tvg-name="Ankara Park Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/park-fm-ankara.webp",Ankara Park Fm
+https://stream.netradyom.com/listen/parkfm/radio.mp3;
+
+#EXTINF:-1 tvg-id="Arabeskland" tvg-name="Arabeskland" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-arabeskland-dinle.webp",Arabeskland
+https://moondigitaledge.radyotvonline.net/arabeskland/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KuranRadyosu" tvg-name="Kuran Radyosu" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/arapca-kuran-radyosu-dinle.webp",Kuran Radyosu
+https://ssl4.radyotvonline.com/radyohome/kuranarapca.stream_aac/chunklist_w1983141519.m3u8
+
+#EXTINF:-1 tvg-id="ArkadaşFm" tvg-name="Arkadaş Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/arkadas-fm-dinle.webp",Arkadaş Fm
+https://radyo.yayindakiler.com:4134/stream/;type=mp3
+
+#EXTINF:-1 tvg-id="ArtFm" tvg-name="Art Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/art-fm-antalya.webp",Art Fm
+https://anadolu.liderhost.com.tr/9338/stream/;stream.mp3
+
+#EXTINF:-1 tvg-id="AşkFm" tvg-name="Aşk Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/ask-fm-dinle.webp",Aşk Fm
+https://stream.netradyom.com/radio/8000/radio.mp3
+
+#EXTINF:-1 tvg-id="ASpor" tvg-name="A Spor" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/a-spor-radyo.webp",A Spor
+https://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ASRFm" tvg-name="ASR Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/adiyamanin-sesi-radyosu.webp",ASR Fm
+https://radyo.yayindakiler.com:4072/stream
+
+#EXTINF:-1 tvg-id="AtlantisFm" tvg-name="Atlantis Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/atlantis-fm-ankara.webp",Atlantis Fm
+http://46.20.4.5:9400/;
+
+#EXTINF:-1 tvg-id="RadyoAvrasya" tvg-name="Radyo Avrasya" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-avrasya-turk.webp",Radyo Avrasya
+https://sslyayin.netyayin.net:10909/;/;stream.mp3
+
+#EXTINF:-1 tvg-id="Babyland" tvg-name="Babyland" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-babyland-dinle.webp",Babyland
+https://moondigitaledge.radyotvonline.net/babyland/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BatıRadyo" tvg-name="Batı Radyo" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/izmir-bati-radyo-dinle.webp",Batı Radyo
+https://sslyayin.netyayin.net:10902/;
+
+#EXTINF:-1 tvg-id="BayramFm" tvg-name="Bayram Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/bayram-fm.webp",Bayram Fm
+https://sslyayin.netyayin.net/3442/stream
+
+#EXTINF:-1 tvg-id="AdanaFM" tvg-name="Adana FM" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/adana-fm.webp",Adana FM
+https://host.onlineradyotv.net:2020/stream/adanafm
+
+#EXTINF:-1 tvg-id="BestRap" tvg-name="Best Rap" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/best-rap-dinle.webp",Best Rap
+http://wowza3.radyotvonline.com/best/bestgicir.stream/chunklist_w541722078.m3u8
+
+#EXTINF:-1 tvg-id="BilecikFm" tvg-name="Bilecik Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/bilecik-fm.webp",Bilecik Fm
+http://bilecikfm.kesintisizyayin.com:9980/;
+
+#EXTINF:-1 tvg-id="Bizimİller" tvg-name="Bizim İller" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/bizim-iller-radyo.webp",Bizim İller
+https://radyo.yayindakiler.com:4078/stream?/;stream.mp3
+
+#EXTINF:-1 tvg-id="BizimRadyo" tvg-name="Bizim Radyo" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/bizim-radyo-dinle.webp",Bizim Radyo
+https://ip132.ozelip.com:7017/;
+
+#EXTINF:-1 tvg-id="BoluRadyoSu" tvg-name="Bolu Radyo Su" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-su.webp",Bolu Radyo Su
+http://yayin.turkhosted.com:6068/;
+
+#EXTINF:-1 tvg-id="Bursaline" tvg-name="Bursa line" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/bursa-radio-line.webp",Bursa line
+https://online.radioline.fm:8443/stream
+
+#EXTINF:-1 tvg-id="BursaVenüs" tvg-name="Bursa Venüs" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/bursa-radyo-venus.webp",Bursa Venüs
+https://yayin.radyovenus.com.tr:3416/;
+
+#EXTINF:-1 tvg-id="BursaYörem" tvg-name="Bursa Yörem" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/bursa-radyo-yorem.webp",Bursa Yörem
+http://live4.radyoyayini.com:9420/;
+
+#EXTINF:-1 tvg-id="ÇanakkaleBoğaz" tvg-name="Çanakkale Boğaz" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/canakkale-bogaz-fm.webp",Çanakkale Boğaz
+https://radyo.yayin.com.tr:5938/;stream.mp3
+
+#EXTINF:-1 tvg-id="ÇanakkaleÇan" tvg-name="Çanakkale Çan" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/canakkale-radyo-can.webp",Çanakkale Çan
+https://sssx.radyosfer.com/canfm/stream
+
+#EXTINF:-1 tvg-id="ÇanakkaleKampüs" tvg-name="Çanakkale Kampüs" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/canakkale-kampus-fm.webp",Çanakkale Kampüs
+http://193.255.97.57/;stream/1
+
+#EXTINF:-1 tvg-id="ÇaySolmaz" tvg-name="Çay Solmaz" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/cay-solmaz-fm.webp",Çay Solmaz
+https://sssx.radyosfer.com/solmazfm/stream?/;stream.mp3
+
+#EXTINF:-1 tvg-id="ÇorumÇağrıFm" tvg-name="Çorum Çağrı Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/corum-cagri-fm.png",Çorum Çağrı Fm
+https://sssx.radyosfer.com/cagrifm/stream
+
+#EXTINF:-1 tvg-id="ÇorumGün" tvg-name="Çorum Gün" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/corum-radyo-gun.webp",Çorum Gün
+https://stream.rcast.net/66786
+
+#EXTINF:-1 tvg-id="CRITürk" tvg-name="CRI Türk" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/cri-turk.webp",CRI Türk
+https://criturk.radyotvonline.net/criturk
+
+#EXTINF:-1 tvg-id="DamarFm" tvg-name="Damar Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/damar-fm-turkiye-dinle.webp",Damar Fm
+https://yayin.damarfm.com:8080/stream;
+
+#EXTINF:-1 tvg-id="DamarTürk" tvg-name="Damar Türk" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/damar-turk-fm-dinle.webp",Damar Türk
+https://live.radyositesihazir.com/7000/stream/;stream.mp3
+
+#EXTINF:-1 tvg-id="Danceland" tvg-name="Danceland" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-danceland-dinle.webp",Danceland
+https://moondigitaledge.radyotvonline.net/danceland/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DavetRadyo" tvg-name="Davet Radyo" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/davet-radyo-dinle.webp",Davet Radyo
+https://n07.radiojar.com/ggu0fd6qu2wtv?rj-ttl=5&rj-tok=AAABiGP5q3IAaDa4FTEyw-cSQw
+
+#EXTINF:-1 tvg-id="DinarDostFm" tvg-name="Dinar Dost Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/dinar-dost-fm.webp",Dinar Dost Fm
+https://radyo1.radyo-dinle.tc/8062/stream
+
+#EXTINF:-1 tvg-id="Discoland" tvg-name="Discoland" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-discoland-dinle.webp",Discoland
+https://moondigitaledge.radyotvonline.net/discoland/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DiyanetKuran" tvg-name="Diyanet Kuran" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/diyanet-kuran-radyo.webp",Diyanet Kuran
+https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Doğan21" tvg-name="Doğan 21" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/dogan-21-fm.webp",Doğan 21
+https://radyo.yayindakiler.com:3024/stream?/;stream.mp3
+
+#EXTINF:-1 tvg-id="Easyland" tvg-name="Easyland" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-easyland-dinle.webp",Easyland
+https://moondigitaledge.radyotvonline.net/easyland/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KörfezFm" tvg-name="Körfez Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/korfez-fm-balikesir.webp",Körfez Fm
+https://ssl180.ozelip.com/asistan/stream/63fce6aebc19dca16c183a910ccd9a5a
+
+#EXTINF:-1 tvg-id="RadyoEfsane" tvg-name="Radyo Efsane" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-efsane-dortlu.webp",Radyo Efsane
+https://moondigitaledge.radyotvonline.net/efsane4lu/playlist.m3u8
+
+#EXTINF:-1 tvg-id="EgeHavaları" tvg-name="Ege Havaları" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-ege-havalari.webp",Ege Havaları
+https://moondigitaledge.radyotvonline.net/egehavalari/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ElazığHit" tvg-name="Elazığ Hit" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/elazig-hit-fm-dinle.webp",Elazığ Hit
+http://yayin.turkiletisim.com.tr:1094/;
+
+#EXTINF:-1 tvg-id="ElazığMavi" tvg-name="Elazığ Mavi" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/elazig-mavi-radyo-dinle.webp",Elazığ Mavi
+https://yayin.turkhosted.com/elazigmaviradyo/stream
+
+#EXTINF:-1 tvg-id="ElazığKulüp" tvg-name="Elazığ Kulüp" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/elazig-radyo-kulup-dinle.webp",Elazığ Kulüp
+https://radyo.yayin.com.tr:8282/;
+
+#EXTINF:-1 tvg-id="EnderunFM" tvg-name="Enderun FM" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/enderun-fm-dinle.webp",Enderun FM
+https://yayin2.canliyayin.org:7052/;stream.mp3
+
+#EXTINF:-1 tvg-id="ErciyesFm" tvg-name="Erciyes Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/erciyes-fm-dinle.webp",Erciyes Fm
+https://sssx.radyosfer.com/erciyesfm/stream:15238;/stream?icy=http
+
+#EXTINF:-1 tvg-id="ErkamDinle" tvg-name="Erkam Dinle" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/erkam-radyo.webp",Erkam Dinle
+https://api-tv5.yayin.com.tr:8002/mp3
+
+#EXTINF:-1 tvg-id="ErzincanDost" tvg-name="Erzincan Dost" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/erzincan-dost-radyo-dinle.webp",Erzincan Dost
+https://radyo.yayindakiler.com:3156/;stream
+
+#EXTINF:-1 tvg-id="ErzincanFm" tvg-name="Erzincan Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/erzincan-fm-dinle.webp",Erzincan Fm
+http://yayin.netyayin.net:2424/stream
+
+#EXTINF:-1 tvg-id="Erzincan2000" tvg-name="Erzincan 2000" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/erzincan-radyo-2000-dinle.webp",Erzincan 2000
+https://radyo.yayindakiler.com:3030/stream?/;stream.mp3
+
+#EXTINF:-1 tvg-id="ErzincanTek" tvg-name="Erzincan Tek" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/erzincan-radyo-tek-dinle.webp",Erzincan Tek
+https://radyo.yayindakiler.com:4202/erzincantek
+
+#EXTINF:-1 tvg-id="AmasyaEsintiFM" tvg-name="Amasya Esinti FM" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/esinti-fm.webp",Amasya Esinti FM
+https://stream-40.zeno.fm/yzg9n0sma8zuv?zs=ig9_HTg_QGS4YXbZCrmzCg
+
+#EXTINF:-1 tvg-id="EskişehirMavi" tvg-name="Eskişehir Mavi" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/eskisehir-mavi-radyo-dinle.webp",Eskişehir Mavi
+https://radyo.yayindakiler.com:3140/stream?/;stream.mp3
+
+#EXTINF:-1 tvg-id="EskişehirNet" tvg-name="Eskişehir Net" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/eskisehir-radyo-net-dinle.webp",Eskişehir Net
+https://cros9.yayin.com.tr/http://radyo.yayindakiler.com:3925//;
+
+#EXTINF:-1 tvg-id="EskişehirRadyoSes" tvg-name="Eskişehir Radyo Ses" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/eskisehir-radyo-ses-dinle.webp",Eskişehir Radyo Ses
+https://radyoses.radyotvonline.net:8096//stream
+
+#EXTINF:-1 tvg-id="EvrenselFm" tvg-name="Evrensel Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/evrensel-fm-dinle.webp",Evrensel Fm
+https://ssl16.ozelip.com/asistan/stream/914fcb8228b91c6fe05b3bd0fa85299c
+
+#EXTINF:-1 tvg-id="FenomenAkustik" tvg-name="Fenomen Akustik" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/fenomen-akustik-dinle.webp",Fenomen Akustik
+https://live.radyofenomen.com/fenomenakustik/abr/fenomenakustik/128/chunks.m3u8
+
+#EXTINF:-1 tvg-id="FenomenClubbin" tvg-name="Fenomen Clubbin" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/fenomen-clubbin-dinle.webp",Fenomen Clubbin
+https://live.radyofenomen.com/fenomenclubbin/abr/fenomenclubbin/128/chunks.m3u8
+
+#EXTINF:-1 tvg-id="FenomenDans" tvg-name="Fenomen Dans" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/fenomen-dans-dinle.webp",Fenomen Dans
+https://live.radyofenomen.com/fenomendans/abr/fenomendans/128/chunks.m3u8
+
+#EXTINF:-1 tvg-id="Fenomen2010lar" tvg-name="Fenomen 2010 lar" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/fenomen-ikibinonlar-dinle.webp",Fenomen 2010 lar
+https://live.radyofenomen.com/fenomen2010/abr/fenomen2010/128/chunks.m3u8
+
+#EXTINF:-1 tvg-id="FenomenKarışık" tvg-name="Fenomen Karışık" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/fenomen-karisik-dinle.webp",Fenomen Karışık
+https://live.radyofenomen.com/fenomenkarisik/abr/fenomenkarisik/128/chunks.m3u8
+
+#EXTINF:-1 tvg-id="FenomenPop" tvg-name="Fenomen Pop" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/fenomen-pop-dinle.webp",Fenomen Pop
+https://live.radyofenomen.com/fenomenpop/abr/fenomenpop/128/chunks.m3u8
+
+#EXTINF:-1 tvg-id="FenomenTürk" tvg-name="Fenomen Türk" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/fenomen-turk-dinle.webp",Fenomen Türk
+https://live.radyofenomen.com/fenomenturk/abr/fenomenturk/256/chunks.m3u8
+
+#EXTINF:-1 tvg-id="Flow" tvg-name="Flow" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/flow-dinle.webp",Flow
+https://moondigitaledge.radyotvonline.net/flow/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FM23" tvg-name="FM 23" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/elazig-fm-23-dinle.webp",FM 23
+https://radyo.yayin.com.tr:8280/stream/1/?icy=http
+
+#EXTINF:-1 tvg-id="KayseriFurkan" tvg-name="Kayseri Furkan" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/kayseri-furkan-radyo-dinle.webp",Kayseri Furkan
+https://radyo.yayindakiler.com:6191/stream?/;stream.mp3
+
+#EXTINF:-1 tvg-id="GarajRadyo" tvg-name="Garaj Radyo" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/garaj-radyo-dinle.webp",Garaj Radyo
+https://moondigitaledge.radyotvonline.net/garajradyo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="GebzeFm" tvg-name="Gebze Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/gebze-fm-dinle.webp",Gebze Fm
+https://eminmisin.radyodinle.stream/9530/stream?/;stream.mp3
+
+#EXTINF:-1 tvg-id="GençlikRadyosu" tvg-name="Gençlik Radyosu" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/genclik-radyosu-dinle.webp",Gençlik Radyosu
+https://gsbradyo.ercdn.net/gsbradyo/gsbradyo.m3u8
+
+#EXTINF:-1 tvg-id="GümüşhaneKampüs" tvg-name="Gümüşhane Kampüs" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/gumushane-kampus-fm-dinle.webp",Gümüşhane Kampüs
+https://kampusfm.gumushane.edu.tr/stream/;stream.mp3
+
+#EXTINF:-1 tvg-id="AcıpayamGurbetçi" tvg-name="Acıpayam Gurbetçi" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/gurbetci-fm.webp",Acıpayam Gurbetçi
+https://sssx.radyosfer.com/gurbetcifm/stream
+
+#EXTINF:-1 tvg-id="Habertürk" tvg-name="Habertürk" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/haberturk-radyo.webp",Habertürk
+https://haberturkradyo.radyotvonline.net/haberturkradyo
+
+#EXTINF:-1 tvg-id="HakkariFm" tvg-name="Hakkari Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/hakkari-fm-dinle.webp",Hakkari Fm
+https://radyo.slmbilisim.net/8004/stream;
+
+#EXTINF:-1 tvg-id="HatayAkdenizFm" tvg-name="Hatay Akdeniz Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/hatay-akdeniz-fm-dinle.webp",Hatay Akdeniz Fm
+http://yayin.netyayin.net:7077/streype=.mp3
+
+#EXTINF:-1 tvg-id="HatayAsya" tvg-name="Hatay Asya" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/hatay-asya-radyo-dinle.png",Hatay Asya
+https://sslyayin.netyayin.net/9850/;stream.nsv%20type=audio/mp3
+
+#EXTINF:-1 tvg-id="HatayDostFm" tvg-name="Hatay Dost Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/hatay-dost-fm-dinle.webp",Hatay Dost Fm
+http://yayin.netyayin.net:1515/streype=.mp3
+
+#EXTINF:-1 tvg-id="HatayGündemMüzakere" tvg-name="Hatay Gündem Müzakere" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/hatay-gundem-muzakere-dinle.webp",Hatay Gündem Müzakere
+https://sslyayin.netyayin.net/9850/stream
+
+#EXTINF:-1 tvg-id="HatayMelodiFm" tvg-name="Hatay Melodi Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/hatay-radyo-melodi-dinle.webp",Hatay Melodi Fm
+https://radyomelodi.80.yayin.com.tr//stream
+
+#EXTINF:-1 tvg-id="HatayRadyoRenk" tvg-name="Hatay Radyo Renk" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/hatay-radyo-renk-dinle.webp",Hatay Radyo Renk
+http://yayin1.yayindakiler.com:3016/renk
+
+#EXTINF:-1 tvg-id="HedefRadyo" tvg-name="Hedef Radyo" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/hedef-radyo-dinle.webp",Hedef Radyo
+http://wowza.radyogrup.com:4010/1;
+
+#EXTINF:-1 tvg-id="Houseland" tvg-name="Houseland" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-houseland-dinle.webp",Houseland
+https://moondigitaledge.radyotvonline.net/houseland/playlist.m3u8
+
+#EXTINF:-1 tvg-id="İncitekFm" tvg-name="İncitek Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/incitek-fm-dinle.webp",İncitek Fm
+https://radyo.yayindakiler.com:4204/stream?1674419825190
+
+#EXTINF:-1 tvg-id="İnegölDenizFm" tvg-name="İnegöl Deniz Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/inegol-deniz-fm.webp",İnegöl Deniz Fm
+https://sssx.radyosfer.com/denizfm/stream?/;stream.mp3
+
+#EXTINF:-1 tvg-id="İnegölGüneşFm" tvg-name="İnegöl Güneş Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/inegol-gunes-fm.webp",İnegöl Güneş Fm
+https://sssx.radyosfer.com/radyogunes/stream
+
+#EXTINF:-1 tvg-id="İstanbulFm" tvg-name="İstanbul Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/istanbul-fm.webp",İstanbul Fm
+https://yayin.istanbulfm.com.tr/istanbulfm
+
+#EXTINF:-1 tvg-id="İzmirAktifFm" tvg-name="İzmir Aktif Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/izmir-aktif-fm.webp",İzmir Aktif Fm
+http://77.223.142.225:9170/;
+
+#EXTINF:-1 tvg-id="İzmirCan" tvg-name="İzmir Can" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/izmir-can-radyo.webp",İzmir Can
+https://radyo.yayindakiler.com:3124/;
+
+#EXTINF:-1 tvg-id="İzmirMetropolFm" tvg-name="İzmir Metropol Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/izmir-metropol-fm.webp",İzmir Metropol Fm
+https://metropolfm.ozelip.com:2004/stream/;
+
+#EXTINF:-1 tvg-id="İzmirRadyoLider" tvg-name="İzmir Radyo Lider" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/izmir-radyo-lider-dinle.webp",İzmir Radyo Lider
+https://wowza1.radyotvonline.com/shoutcast/liderfm.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RadyoSahil" tvg-name="Radyo Sahil" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-sahil-izmir.webp",Radyo Sahil
+https://radyo1.radyo-dinle.tc/8056/stream:/stream
+
+#EXTINF:-1 tvg-id="JazzlandDinle" tvg-name="Jazzland Dinle" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-jazzland-dinle.webp",Jazzland Dinle
+https://moondigitaledge.radyotvonline.net/jazzland/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JoyTürk" tvg-name="JoyTürk" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/joy-turk.webp",JoyTürk
+https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/;type=.mp3
+
+#EXTINF:-1 tvg-id="KafaRadyo" tvg-name="Kafa Radyo" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/kafa-radyo.webp",Kafa Radyo
+https://moondigitaledge2.radyotvonline.net/kafaradyo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KaradenizFm" tvg-name="Karadeniz Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/karadeniz-fm.webp",Karadeniz Fm
+https://moondigitaledge.radyotvonline.net/karadenizfm/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KaradenizFlash" tvg-name="Karadeniz Flash" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/karadeniz-radyo-flash-dinle.webp",Karadeniz Flash
+https://sssx.radyosfer.com/flashfm/stream
+
+#EXTINF:-1 tvg-id="KaradutFm" tvg-name="Karadut Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/karadut-fm.webp",Karadut Fm
+https://yayin5.radyohizmeti.com/9982/stream
+
+#EXTINF:-1 tvg-id="KayRadyo" tvg-name="Kay Radyo" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/kayseri-kay-radyo-dinle.webp",Kay Radyo
+https://sssx.radyosfer.com/kayradyo/stream
+
+#EXTINF:-1 tvg-id="KayseriLife" tvg-name="Kayseri Life" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/kayseri-radyo-life-dinle.webp",Kayseri Life
+https://yayin2.canliyayin.org:10990/;*.mp3
+
+#EXTINF:-1 tvg-id="KırşehirKent" tvg-name="Kırşehir Kent" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/kirsehir-radyo-kent-dinle.webp",Kırşehir Kent
+https://radyo1.radyo-dinle.tc/8122/stream
+
+#EXTINF:-1 tvg-id="KocaeliMegaFm" tvg-name="Kocaeli Mega Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/kocaeli-mega-fm-dinle.webp",Kocaeli Mega Fm
+https://sssx.radyosfer.com/megafm/stream
+
+#EXTINF:-1 tvg-id="KonyaDeryaFm" tvg-name="Konya Derya Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/konya-derya-fm-dinle.webp",Konya Derya Fm
+https://yayin.turkhosted.com:6032/;stream.mp3
+
+#EXTINF:-1 tvg-id="KonyaEsas" tvg-name="Konya Esas" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/konya-esas-radyo-dinle.webp",Konya Esas
+https://yayin.turkhosted.com:6034/;stream.mp3
+
+#EXTINF:-1 tvg-id="KonyaGenç" tvg-name="Konya Genç" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/konya-genc-radyo-dinle.webp",Konya Genç
+https://yayin.turkhosted.com:6030/;stream.mp3
+
+#EXTINF:-1 tvg-id="KonyaUsta" tvg-name="Konya Usta" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/konya-radyo-usta-dinle.webp",Konya Usta
+https://yayin.turkhosted.com:6036/;stream.mp3
+
+#EXTINF:-1 tvg-id="KralFm" tvg-name="Kral Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/logo/kral-fm.webp",Kral Fm
+https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KralPop" tvg-name="Kral Pop" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/kral-pop-radyo.webp",Kral Pop
+https://dygedge.radyotvonline.net/kralpop/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KüpeFm" tvg-name="Küpe Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/kupe-fm.webp",Küpe Fm
+https://icecast.netmedya.net/kupefm
+
+#EXTINF:-1 tvg-id="KuranMeali" tvg-name="Kuran Meali" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/kuran-meali-radyosu-dinle.webp",Kuran Meali
+https://ssl4.radyotvonline.com/radyohome/kuranmeal.stream_aac/chunklist_w55908918.m3u8
+
+#EXTINF:-1 tvg-id="LalegülFm" tvg-name="Lalegül Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/lalegul-fm.webp",Lalegül Fm
+https://icecast.netmedya.net/lalegulfm
+
+#EXTINF:-1 tvg-id="Lig" tvg-name="Lig" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/lig-radyo.webp",Lig
+https://ligradyo.radyotvonline.net/ligradyo
+
+#EXTINF:-1 tvg-id="LokumFm" tvg-name="Lokum Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/lokum-fm.webp",Lokum Fm
+http://37.247.98.9/stream/493/;/stream
+
+#EXTINF:-1 tvg-id="LüleburgazFm" tvg-name="Lüleburgaz Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/luleburgaz-fm-dinle.webp",Lüleburgaz Fm
+https://radyo.yayindakiler.com:3122/stream?/;stream.mp3
+
+#EXTINF:-1 tvg-id="MazidenBirDemet" tvg-name="Maziden Bir Demet" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-maziden-bir-demet.webp",Maziden Bir Demet
+https://moondigitaledge.radyotvonline.net/mazidenbirdemet/playlist.m3u8
+
+#EXTINF:-1 tvg-id="İskenderunMega" tvg-name="İskenderun Mega" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/mega-radyo-iskenderun-dinle.webp",İskenderun Mega
+https://megaradyoiskenderun.ozelip.com/8024/stream
+
+#EXTINF:-1 tvg-id="MelankolikHome" tvg-name="Melankolik Home" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/melankolik-home.webp",Melankolik Home
+https://moondigitaledge.radyotvonline.net/melankolikhome/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ÜlküMersin" tvg-name="Ülkü Mersin" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/mersin-radyo-ulku-dinle.webp",Ülkü Mersin
+https://radyo.yayin.com.tr:4006/;type=mp3
+
+#EXTINF:-1 tvg-id="MersinÜniversitesi" tvg-name="Mersin Üniversitesi" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/mersin-universitesi-radyosu-dinle.webp",Mersin Üniversitesi
+http://radyo.mersin.edu.tr:8000/meu
+
+#EXTINF:-1 tvg-id="MerzifonHayat" tvg-name="Merzifon Hayat" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/merzifon-radyo-hayat.webp",Merzifon Hayat
+https://sslyayin.radyoyayini.com:7059/i
+
+#EXTINF:-1 tvg-id="MeteorolojininSesi" tvg-name="Meteorolojinin Sesi" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/meteorolojinin-sesi-radyosu.webp",Meteorolojinin Sesi
+https://radyo.yayin.com.tr:6227/stream
+
+#EXTINF:-1 tvg-id="MetroFm" tvg-name="Metro Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/metro-fm.webp",Metro Fm
+https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FM_SC?/;type=.mp3
+
+#EXTINF:-1 tvg-id="MoralFm" tvg-name="Moral Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/moral-fm.webp",Moral Fm
+https://stream-154.zeno.fm/0cfiqwdkobavv?zs=QusTZQyfTfyKRMo2cnH8ng
+
+#EXTINF:-1 tvg-id="RadyoMuhteşemDörtlü" tvg-name="Radyo Muhteşem Dörtlü" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-muhtesem-dortlu-dinle.webp",Radyo Muhteşem Dörtlü
+https://moondigitaledge2.radyotvonline.net/radyo7muhtesem4lu/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MüslümFm" tvg-name="Müslüm Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/muslum-fm-dinle.webp",Müslüm Fm
+https://radyo1.muslumfm.com/radio/8010/radio.mp3
+
+#EXTINF:-1 tvg-id="MutHilal" tvg-name="Mut Hilal" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/mut-radyo-hilal-dinle.webp",Mut Hilal
+http://newserver.radyosfer.net:15130/stream
+
+#EXTINF:-1 tvg-id="Müzeyyen" tvg-name="Müzeyyen" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-muzeyyen-dinle.webp",Müzeyyen
+https://moondigitaledge.radyotvonline.net/muzeyyen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Nizip" tvg-name="Nizip" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/nizip-radyo-dinle.webp",Nizip
+https://sssx.radyosfer.com/nrtfm/stream
+
+#EXTINF:-1 tvg-id="NTVRadyo" tvg-name="NTV Radyo" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/ntv-radyo.webp",NTV Radyo
+https://ssldyg.radyotvonline.com/smil/smil:ntvspor.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="OstimFm" tvg-name="Ostim Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/ostim-radyo.webp",Ostim Fm
+https://stream.netradyom.com/radio/8010/radio.mp3
+
+#EXTINF:-1 tvg-id="PalDoğa" tvg-name="Pal Doğa" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/pal-doga.webp",Pal Doğa
+https://stream.rcast.net/200259
+
+#EXTINF:-1 tvg-id="PalFm" tvg-name="Pal Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/logo/pal-fm.webp",Pal Fm
+https://moondigitaledge.radyotvonline.net/palfm/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PalLounge" tvg-name="Pal Lounge" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/pal-lounge.webp",Pal Lounge
+https://moondigitaledge.radyotvonline.net/palstation/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PiramitFm" tvg-name="Piramit Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/kocaeli-piramit-fm-dinle.webp",Piramit Fm
+https://sslyayin.netyayin.net/2637/stream
+
+#EXTINF:-1 tvg-id="Pop90" tvg-name="Pop 90" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/pop-90.webp",Pop 90
+https://playerservices.streamtheworld.com/api/livestream-redirect/POP90_SC
+
+#EXTINF:-1 tvg-id="PopHome" tvg-name="Pop Home" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/pop-home.webp",Pop Home
+https://moondigitaledge.radyotvonline.net/pophome/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Popland" tvg-name="Popland" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-popland-dinle.webp",Popland
+https://moondigitaledge.radyotvonline.net/popland/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PowerDance" tvg-name="Power Dance" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/power-dance.webp",Power Dance
+https://listen.powerapp.com.tr/powerturkdans/abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PowerDeep" tvg-name="Power Deep" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/power-deep.webp",Power Deep
+https://listen.powerapp.com.tr/powerdeep/abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PowerEarth" tvg-name="Power Earth" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/power-earth.webp",Power Earth
+https://listen.powerapp.com.tr/powerearth/abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PowerFm" tvg-name="Power Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/power-fm.webp",Power Fm
+https://live.powerapp.com.tr/powerfm/abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PowerGold" tvg-name="Power Gold" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/power-gold.webp",Power Gold
+https://live.powerapp.com.tr/powergold/abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PowerPop" tvg-name="Power Pop" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/power-pop.webp",Power Pop
+http://listen.powerapp.com.tr/powerpop/mpeg/icecast.audio?
+
+#EXTINF:-1 tvg-id="PowerR&BHipHop" tvg-name="Power R&B HipHop" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/power-rb-hiphop.webp",Power R&B HipHop
+https://listen.powerapp.com.tr/powerrbhiphop/abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PowerTürk" tvg-name="PowerTürk" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/power-turk.webp",PowerTürk
+https://live.powerapp.com.tr/powerturk/abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PowerTürkAkustik" tvg-name="PowerTürk Akustik" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/power-turk-akustik.webp",PowerTürk Akustik
+https://listen.powerapp.com.tr/powerturkakustik/abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PowerTürkRap" tvg-name="PowerTürk Rap" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/power-turk-rap.webp",PowerTürk Rap
+https://listen.powerapp.com.tr/powerturkrap/mpeg/icecast.audio
+
+#EXTINF:-1 tvg-id="PowerTürkSlow" tvg-name="PowerTürk Slow" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/power-turk-slow.webp",PowerTürk Slow
+https://listen.powerapp.com.tr/powerturkslow/abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PowerTürkTaptaze" tvg-name="PowerTürk Taptaze" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/power-turk-taptaze.webp",PowerTürk Taptaze
+https://listen.powerapp.com.tr/powerturktaptaze/abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PowerXL" tvg-name="Power XL" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/power-xl.webp",Power XL
+https://listen.powerapp.com.tr/powerextralounge/mpeg/icecast.audio
+
+#EXTINF:-1 tvg-id="Radyo03" tvg-name="Radyo 03" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-03.webp",Radyo 03
+https://sslyayin.netyayin.net/radyo03/stream?/;stream.mp3
+
+#EXTINF:-1 tvg-id="Radyo08" tvg-name="Radyo 08" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-08.webp",Radyo 08
+https://sslyayin.netyayin.net:10931/;/stream?icy=http
+
+#EXTINF:-1 tvg-id="Radyo13Tatvan" tvg-name="Radyo 13 Tatvan" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-13.webp",Radyo 13 Tatvan
+http://yayin1.yayindakiler.com:3050/;stream.mp3&title=Radyo%20Tatvan
+
+#EXTINF:-1 tvg-id="Radyo16" tvg-name="Radyo 16" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/",Radyo 16
+https://radyo.yayin.com.tr:6038/stream?
+
+#EXTINF:-1 tvg-id="Radyo19" tvg-name="Radyo 19" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/corum-radyo-19.webp",Radyo 19
+http://anadolu.liderhost.com.tr/9354/stream:9354/;
+
+#EXTINF:-1 tvg-id="Radyo34" tvg-name="Radyo 34" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-34.webp",Radyo 34
+https://radyo34.radyotvonline.net/radyo34
+
+#EXTINF:-1 tvg-id="Radyo35" tvg-name="Radyo 35" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-35.webp",Radyo 35
+https://yayin.turkhosted.com/6012/stream
+
+#EXTINF:-1 tvg-id="Radyo37" tvg-name="Radyo 37" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-37-dinle.webp",Radyo 37
+https://radyo.yayindakiler.com:3192/stream
+
+#EXTINF:-1 tvg-id="Radyo45" tvg-name="Radyo 45" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-kirkbeslik.webp",Radyo 45
+https://stream.radyo45lik.com:4545/stream
+
+#EXTINF:-1 tvg-id="Radyo2000" tvg-name="Radyo 2000" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-2000.webp",Radyo 2000
+https://edge1.socialsmart.tv/radyo2000/bant1/icecast.audio
+
+#EXTINF:-1 tvg-id="RadyoAkdenizAntalya" tvg-name="Radyo Akdeniz Antalya" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-akdeniz-antalya.webp",Radyo Akdeniz Antalya
+https://yayin.radyoakdeniz.com/9470/stream
+
+#EXTINF:-1 tvg-id="RadyoAlaturka" tvg-name="Radyo Alaturka" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-alaturka.webp",Radyo Alaturka
+https://yayin.jumboserver.net:9100/stream
+
+#EXTINF:-1 tvg-id="RadyoArabesk" tvg-name="Radyo Arabesk" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-arabesk-dinle.webp",Radyo Arabesk
+https://yayin.radyoarabesk.com.tr:8000/stream
+
+#EXTINF:-1 tvg-id="RadyoAzelya" tvg-name="Radyo Azelya" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-azelya.webp",Radyo Azelya
+https://sssx.radyosfer.com/radyoazelya/stream
+
+#EXTINF:-1 tvg-id="RadyoBanko" tvg-name="Radyo Banko" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-banko.webp",Radyo Banko
+https://stream.netradyom.com/listen/radyobanko/radio.mp3
+
+#EXTINF:-1 tvg-id="RadyoBarış" tvg-name="Radyo Barış" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/adana-radyo-baris.webp",Radyo Barış
+http://yayin2.canliyayin.org:9350/;stream
+
+#EXTINF:-1 tvg-id="RadyoBaşakşehir" tvg-name="Radyo Başakşehir" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-basaksehir-dinle.webp",Radyo Başakşehir
+https://icecast.netmedya.net/rbasaksehir
+
+#EXTINF:-1 tvg-id="RadyoBir" tvg-name="Radyo Bir" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-bir.webp",Radyo Bir
+https://canli.radyobir.com.tr:7002/;stream/1
+
+#EXTINF:-1 tvg-id="RadyoÇağdaş" tvg-name="Radyo Çağdaş" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/kocaeli-radyo-cagdas-dinle.webp",Radyo Çağdaş
+https://icecast.netmedya.net/radyocagdas
+
+#EXTINF:-1 tvg-id="RadyoÇamlıca" tvg-name="Radyo Çamlıca" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/balikesir-radyo-camlica.png",Radyo Çamlıca
+https://radyoplayer.net/listen/e2a84715e6078fca3f6997a16f9e763d
+
+#EXTINF:-1 tvg-id="RadyoCem" tvg-name="Radyo Cem" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/erzincan-radyo-cem-dinle.webp",Radyo Cem
+https://erzincan.80.yayin.com.tr/stream/1/?icy=http
+
+#EXTINF:-1 tvg-id="RadyoÇukurova" tvg-name="Radyo Çukurova" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-cukurova.webp",Radyo Çukurova
+https://host.onlineradyotv.net/stream/radyocukurova/stream
+
+#EXTINF:-1 tvg-id="RadyoDilara" tvg-name="Radyo Dilara" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-dilara-dinle.webp",Radyo Dilara
+https://sssx.radyosfer.com/radyodilara/stream
+
+#EXTINF:-1 tvg-id="ŞafakRadyo" tvg-name="Şafak Radyo" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/safak-radyo-dinle.webp",Şafak Radyo
+https://yayin2.canliyayin.org:10970/;stream.mp3
+
+#EXTINF:-1 tvg-id="ŞahinFm" tvg-name="Şahin Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/adiyaman-sahin-fm.webp",Şahin Fm
+https://stream.rcast.net/67503
+
+#EXTINF:-1 tvg-id="SamandağTempo" tvg-name="Samandağ Tempo" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/samandag-radyo-tempo.webp",Samandağ Tempo
+https://sslyayin.netyayin.net/1215/stream
+
+#EXTINF:-1 tvg-id="SarıTramvay" tvg-name="Sarı Tramvay" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-sari-tramvay-dinle.webp",Sarı Tramvay
+https://moondigitaledge.radyotvonline.net/saritramvay/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Semerkand" tvg-name="Semerkand" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/semerkand-radyo.webp",Semerkand
+https://mtisvwurbfcyslive.mediatriple.net/mtisvwurbfcyslive/broadcast_58e23cb112296.smil/chunklist_w84968742_b400000.m3u8
+
+#EXTINF:-1 tvg-id="SerhatFm" tvg-name="Serhat Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/kirklareli-serhat-fm-dinle.webp",Serhat Fm
+http://yayin.serhatfm.com:9150/
+
+#EXTINF:-1 tvg-id="SeyrÇocuk" tvg-name="Seyr Çocuk" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/seyr-cocuk-radyo-dinle.webp",Seyr Çocuk
+https://sslyayin.netyayin.net:10906/stream?type=http&amp;nocache=20/stream
+
+#EXTINF:-1 tvg-id="SeyrEzgi" tvg-name="Seyr Ezgi" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/seyr-ezgi-radyo-dinle.webp",Seyr Ezgi
+https://sslyayin.netyayin.net:10917/stream?type=http&amp;nocache=20/stream
+
+#EXTINF:-1 tvg-id="SeyrFm" tvg-name="Seyr Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/seyr-fm-radyo-dinle.webp",Seyr Fm
+https://sslyayin.netyayin.net/8024/stream
+
+#EXTINF:-1 tvg-id="Seyrİlahi" tvg-name="Seyr İlahi" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/seyr-ilahi-radyo-dinle.webp",Seyr İlahi
+https://sslyayin.netyayin.net:10918/stream?type=http&amp;nocache=20/stream
+
+#EXTINF:-1 tvg-id="SeyrKuran" tvg-name="Seyr Kuran" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/seyr-kuran-radyo-dinle.webp",Seyr Kuran
+https://sslyayin.netyayin.net:10933/stream?type=http&amp;nocache=20/stream
+
+#EXTINF:-1 tvg-id="ShowRadyo" tvg-name="Show Radyo" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/show-radyo.webp",Show Radyo
+https://showradyo.radyotvonline.net/showradyoaac
+
+#EXTINF:-1 tvg-id="SlowHome" tvg-name="Slow Home" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/slow-home.webp",Slow Home
+https://moondigitaledge.radyotvonline.net/slowhome/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Slowtürk" tvg-name="Slowtürk" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/slowturk.webp",Slowtürk
+https://radyo.duhnet.tv/ak_dtvh_slowturk?/;stream.mp3
+
+#EXTINF:-1 tvg-id="Sputnik" tvg-name="Sputnik" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/Sputnik-Radyo-Dinle.webp",Sputnik
+https://icecast-rian.cdnvideo.ru/voicestm
+
+#EXTINF:-1 tvg-id="StarArtıFm" tvg-name="Star Artı Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/star-arti-fm.webp",Star Artı Fm
+https://ritim.80.yayin.com.tr/;stream.mp3
+
+#EXTINF:-1 tvg-id="STEndüstri" tvg-name="ST Endüstri" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/st-endustri-radyo.webp",ST Endüstri
+https://endustriradyo.radyotvonline.net/endustriradyo
+
+#EXTINF:-1 tvg-id="Süper2Fm" tvg-name="Süper 2 Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/super-fm-2.webp",Süper 2 Fm
+https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2_SC
+
+#EXTINF:-1 tvg-id="SüperFm" tvg-name="Süper Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/super-fm.webp",Süper Fm
+https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FMAAC.aac
+
+#EXTINF:-1 tvg-id="SüperShow" tvg-name="Süper Show" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/super-show-radyo-dinle.webp",Süper Show
+http://yayin.netyayin.net:6065/stream?type=http
+
+#EXTINF:-1 tvg-id="TarsusFm" tvg-name="Tarsus Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/tarsus-fm-dinle.webp",Tarsus Fm
+https://radyo.yayin.com.tr:3333/stream
+
+#EXTINF:-1 tvg-id="RadyoTezene" tvg-name="Radyo Tezene" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-tezene-dinle.webp",Radyo Tezene
+https://moondigitaledge.radyotvonline.net/tezene/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TosyaCihanFm" tvg-name="Tosya Cihan Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/tosya-cihan-radyo-dinle.webp",Tosya Cihan Fm
+https://radyo.yayin.com.tr:5942//stream
+
+#EXTINF:-1 tvg-id="TRTAntalya" tvg-name="TRT Antalya" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/trt-antalya.webp",TRT Antalya
+https://radio-trtantalya.medya.trt.com.tr/master_128.m3u8
+
+#EXTINF:-1 tvg-id="TRTErzurum" tvg-name="TRT Erzurum" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/trt-erzurum.webp",TRT Erzurum
+https://radio-trterzurum.medya.trt.com.tr/master_128.m3u8
+
+#EXTINF:-1 tvg-id="TRTGAPDiyarbakır" tvg-name="TRT GAP Diyarbakır" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/trt-gap-diyarbakir.webp",TRT GAP Diyarbakır
+https://radio-trtgap.medya.trt.com.tr/master_128.m3u8
+
+#EXTINF:-1 tvg-id="TRTMemleketimFM" tvg-name="TRT Memleketim FM" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/trt-memleketim-fm.webp",TRT Memleketim FM
+https://radio-trtmemleketimfm.medya.trt.com.tr/master_128.m3u8
+
+#EXTINF:-1 tvg-id="TRTTrabzon" tvg-name="TRT Trabzon" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/trt-trabzon.webp",TRT Trabzon
+https://radio-trttrabzon.medya.trt.com.tr/master_128.m3u8
+
+#EXTINF:-1 tvg-id="TRTVotEast" tvg-name="TRT Vot East" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/trt-vot-east.webp",TRT Vot East
+https://radio-trtvoteast.medya.trt.com.tr/master_128.m3u8
+
+#EXTINF:-1 tvg-id="TRTVotWest" tvg-name="TRT Vot West" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/trt-vot-west.webp",TRT Vot West
+https://radio-trtvotwest.medya.trt.com.tr/master_128.m3u8
+
+#EXTINF:-1 tvg-id="TRTVotWorlf" tvg-name="TRT Vot Worlf" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/trt-vot-world.webp",TRT Vot Worlf
+https://radio-trtvotworld.medya.trt.com.tr/master_128.m3u8
+
+#EXTINF:-1 tvg-id="TürkçePop90'lar" tvg-name="Türkçe Pop 90'lar" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/turkce-pop-doksanlar-dinle.webp",Türkçe Pop 90'lar
+https://moondigitaledge.radyotvonline.net/90lar/playlist.m3u8?
+
+#EXTINF:-1 tvg-id="TürkiyeninSesi" tvg-name="Türkiyenin Sesi" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/trt-tsr.webp",Türkiyenin Sesi
+https://radio-trttsr.medya.trt.com.tr/master_128.m3u8
+
+#EXTINF:-1 tvg-id="Türküland" tvg-name="Türküland" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/turkuland-dinle.webp",Türküland
+https://moondigitaledge.radyotvonline.net/turkland/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RadyoTürkülerle" tvg-name="Radyo Türkülerle" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-turkulerle-turkiye.png",Radyo Türkülerle
+https://moondigitaledge.radyotvonline.net/turkulerleturkiye/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TürküRadyo" tvg-name="Türkü Radyo" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/turku-radyo-dinle.webp",Türkü Radyo
+https://yayin.turkhosted.com/4591/stream
+
+#EXTINF:-1 tvg-id="TurkuvazEfsane" tvg-name="Turkuvaz Efsane" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/turkuvaz-efsane.webp",Turkuvaz Efsane
+https://trkvz-radyolar.ercdn.net/turkuvazefsane/playlist.m3u8
+
+#EXTINF:-1 tvg-id="UludağFm" tvg-name="Uludağ Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/uludag-fm.webp",Uludağ Fm
+https://sssx.radyosfer.com/uludagfm/stream?/;stream.mp3
+
+#EXTINF:-1 tvg-id="UlusalRadyo" tvg-name="Ulusal Radyo" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/ulusal-radyo.webp",Ulusal Radyo
+https://radio.guventechnology.com/9302/stream
+
+#EXTINF:-1 tvg-id="UlusalNostalji" tvg-name="Ulusal  Nostalji" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/ulusal-radyo-nostalji.webp",Ulusal  Nostalji
+https://radio.guventechnology.com/9316/stream
+
+#EXTINF:-1 tvg-id="UlusalPop" tvg-name="Ulusal  Pop" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/ulusal-radyo-pop.webp",Ulusal  Pop
+https://radio.guventechnology.com/9314/stream
+
+#EXTINF:-1 tvg-id="UlusalSanat" tvg-name="Ulusal Sanat" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/ulusal-radyo-sanat.webp",Ulusal Sanat
+https://radio.guventechnology.com/9312/stream
+
+#EXTINF:-1 tvg-id="VavRadyo" tvg-name="Vav Radyo" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/logo/vav-radyo.webp",Vav Radyo
+https://trkvz-radyolar.ercdn.net/radyovav/playlist.m3u8
+
+#EXTINF:-1 tvg-id="VirginTürkiye" tvg-name="Virgin Türkiye" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/virgin-radio-turkiye.webp",Virgin Türkiye
+https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_SC?/;stream.mp3
+
+#EXTINF:-1 tvg-id="ViyanaFm" tvg-name="Viyana Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/viyana-fm-dinle.webp",Viyana Fm
+https://radyo.viyanafm.at/viyanafm/stream
+
+#EXTINF:-1 tvg-id="WorldHits" tvg-name="World Hits" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/world-hits-radio.webp",World Hits
+https://moondigitaledge.radyotvonline.net/worldhits/playlist.m3u8
+
+#EXTINF:-1 tvg-id="XRadio" tvg-name="X Radio" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/x-radio.webp",X Radio
+https://stream.xradio.com.tr:8770/stream
+
+#EXTINF:-1 tvg-id="YarenFm" tvg-name="Yaren Fm" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/yaren-fm-dinle.webp",Yaren Fm
+https://radyo.yayin.com.tr:9830/stream
+
+#EXTINF:-1 tvg-id="YıldızFmizmir" tvg-name="Yıldız Fm izmir" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/izmir-yildiz-fm.webp",Yıldız Fm izmir
+https://wowza1.radyotvonline.com/shoutcast/yildizfm.stream/playlist.m3u8
+
