@@ -198,6 +198,9 @@ https://halktv-live.daioncdn.net/halktv/halktv.m3u8
 #EXTINF:-1 tvg-id="Tele1" tvg-name="Tele1" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/tele1.png",Tele1
 https://tele1-live.ercdn.net/tele1/tele1.m3u8
 
+#EXTINF:-1 tvg-id="Tgrt Haber" tvg-name="Tgrt Haber" group-title="Haber" tvg-logo="https://play.google.com/store/apps/details?id=com.dijitalvarliklar.tgrthaber",Tgrt Haber
+https://canli.tgrthaber.com/tgrt.m3u8
+
 #EXTINF:-1 tvg-id="Flashhaber" tvg-name="Flashhaber" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/flashhaber.png",Flashhaber
 https://flashhaber-live.ercdn.net/flashhaber/flashhaber.m3u8
 
