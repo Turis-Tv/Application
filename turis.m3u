@@ -160,6 +160,10 @@ https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
 # ── BELGESEL ───────────────────────────────
 
 
+
+#EXTINF:-1 tvg-id="Pati Tv" tvg-name="Pati Tv" group-title="Belgesel" tvg-logo="https://tr.canlitv.watch/channels/pati-tv.webp",Pati Tv
+https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
+
 #EXTINF:-1 tvg-id="Dha" tvg-name="Dha" group-title="Belgesel" tvg-logo="https://tr.canlitv.watch/channels/dha-tv.webp",Dha
 https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
 
