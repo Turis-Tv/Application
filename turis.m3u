@@ -299,6 +299,9 @@ https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
 # ── SINEMA ───────────────────────────────
 
 
+#EXTINF:-1 tvg-id="Saban Tv" tvg-name="Saban Tv" group-title="Sinema" tvg-logo="https://tr.canlitv.watch/channels/saban-tv.webp",Saban Tv
+https://canaktv.sabantv.net:3996/stream/play.m3u8
+
 #EXTINF:-1 tvg-id="Tabiii" tvg-name="Tabiii" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/tabii.png",Tabiii
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
 
@@ -344,6 +347,11 @@ https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/box3/index.m3
 
 
 # ── MUZIK ───────────────────────────────
+
+
+#EXTINF:-1 tvg-id="Kanal 19" tvg-name="Kanal 19" group-title="Müzik" tvg-logo="https://tr.canlitv.watch/channels/kanal-19.webp",Kanal 19
+https://live.euromediacenter.com/kanal19/tracks-v1a1/mono.m3u8
+
 
 
 #EXTINF:-1 tvg-id="ZeynoTv" tvg-name="Zeyno Tv" group-title="muzik",Zeyno Tv
