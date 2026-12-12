@@ -370,6 +370,8 @@ http://dygvideo.dygdigital.com/live/hls/kralpop?m3u8
 #EXTINF:-1 tvg-id="Ruha Tv" tvg-name="Ruha Tv" group-title="muzik" tvg-logo="https://tr.canlitv.watch/channels/ruha-tv.webp",Ruha Tv
 https://ruhatv.radyotelekom.com.tr:3515/live/ruhatvlive.m3u8
 
+#EXTINF:-1 tvg-id="Sönmez Tv" tvg-name="Sönmez Tv" group-title="muzik" tvg-logo="https://tr.canlitv.watch/channels/sonmez-tv.webp",Sönmez Tv
+https://sonmeztv.ozelip.com.tr:3826/live/sonmeztvlive.m3u8
 
 #EXTINF:-1 tvg-id="TRTMüzik" tvg-name="TRT Müzik" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",TRT Müzik
 https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
