@@ -296,6 +296,8 @@ http://nrttn172.kesintisizyayin.com:29010/lidertv/lidertv/sec-f5-v1-a1.m3u8
 #EXTINF:-1 tvg-id="Tbmm Tv" tvg-name="Tbmm Tv" group-title="Haber" tvg-logo="https://i.ibb.co/BN9tk1q/tbmm22.png",Tbmm Tv
 https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
 
+
+
 # ── SINEMA ───────────────────────────────
 
 
@@ -349,104 +351,102 @@ https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/box3/index.m3
 # ── MUZIK ───────────────────────────────
 
 
-#EXTINF:-1 tvg-id="Kanal 19" tvg-name="Kanal 19" group-title="Müzik" tvg-logo="https://tr.canlitv.watch/channels/kanal-19.webp",Kanal 19
+#EXTINF:-1 tvg-id="Kanal 19" tvg-name="Kanal 19" group-title="muzik" tvg-logo="https://tr.canlitv.watch/channels/kanal-19.webp",Kanal 19
 https://live.euromediacenter.com/kanal19/tracks-v1a1/mono.m3u8
-
-
 
 #EXTINF:-1 tvg-id="ZeynoTv" tvg-name="Zeyno Tv" group-title="muzik",Zeyno Tv
 https://tvsms.club/tv.php?kanal=zeynotv&file=.m3u8?start=LIVE&end=END
 
-#EXTINF:-1 tvg-id="KRALPOP" tvg-name="KRAL POP" group-title="Müzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",KRAL POP
+#EXTINF:-1 tvg-id="KRALPOP" tvg-name="KRAL POP" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",KRAL POP
 http://dygvideo.dygdigital.com/live/hls/kralpop?m3u8
  
 
-#EXTINF:-1 tvg-id="TRTMüzik" tvg-name="TRT Müzik" group-title="müzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",TRT Müzik
+#EXTINF:-1 tvg-id="TRTMüzik" tvg-name="TRT Müzik" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",TRT Müzik
 https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 
-#EXTINF:-1 tvg-id="POWERTURKHD" tvg-name="POWER TURK HD" group-title="Muzik",POWER TURK HD
+#EXTINF:-1 tvg-id="POWERTURKHD" tvg-name="POWER TURK HD" group-title="muzik",POWER TURK HD
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="POWERTÜRKTAPTAZE" tvg-name="POWER TÜRK TAPTAZE" group-title="Muzik",POWER TÜRK TAPTAZE
+#EXTINF:-1 tvg-id="POWERTÜRKTAPTAZE" tvg-name="POWER TÜRK TAPTAZE" group-title="muzik",POWER TÜRK TAPTAZE
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 http://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="POWERTÜRKENIYILER" tvg-name="POWER TÜRK EN IYILER" group-title="Muzik",POWER TÜRK EN IYILER
+#EXTINF:-1 tvg-id="POWERTÜRKENIYILER" tvg-name="POWER TÜRK EN IYILER" group-title="muzik",POWER TÜRK EN IYILER
 https://livetv.powerapp.com.tr/pturkeniyiler/eniyiler.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="POWERTÜRKSLOW" tvg-name="POWER TÜRK SLOW" group-title="Muzik",POWER TÜRK SLOW
+#EXTINF:-1 tvg-id="POWERTÜRKSLOW" tvg-name="POWER TÜRK SLOW" group-title="muzik",POWER TÜRK SLOW
 https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 http://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="POWERTÜRKAKUSTIK" tvg-name="POWER TÜRK AKUSTIK" group-title="Muzik",POWER TÜRK AKUSTIK
+#EXTINF:-1 tvg-id="POWERTÜRKAKUSTIK" tvg-name="POWER TÜRK AKUSTIK" group-title="muzik",POWER TÜRK AKUSTIK
 https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 http://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="POWERDANCE" tvg-name="POWER DANCE" group-title="Muzik",POWER DANCE
+#EXTINF:-1 tvg-id="POWERDANCE" tvg-name="POWER DANCE" group-title="muzik",POWER DANCE
 https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="POWERLOVE" tvg-name="POWER LOVE" group-title="Muzik",POWER LOVE
+#EXTINF:-1 tvg-id="POWERLOVE" tvg-name="POWER LOVE" group-title="muzik",POWER LOVE
 https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="POWERPLUS" tvg-name="POWER PLUS" group-title="Muzik",POWER PLUS
+#EXTINF:-1 tvg-id="POWERPLUS" tvg-name="POWER PLUS" group-title="muzik",POWER PLUS
 https://livetv.powerapp.com.tr/pplustv/pplustv.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="KralTv" tvg-name="Kral Tv" group-title="Muzik",Kral Tv
+#EXTINF:-1 tvg-id="KralTv" tvg-name="Kral Tv" group-title="muzik",Kral Tv
 https://tatatam.trt1sultanfatihss.workers.dev/http://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=f38a38b4-ce55-4040-8676-9826937d6128
 
-#EXTINF:-1 tvg-id="NUMBERONETÜRK" tvg-name="NUMBER ONE TÜRK" group-title="Muzik",NUMBER ONE TÜRK
+#EXTINF:-1 tvg-id="NUMBERONETÜRK" tvg-name="NUMBER ONE TÜRK" group-title="muzik",NUMBER ONE TÜRK
 https://tatatam.trt1sultanfatihss.workers.dev/https://mn-nl.mncdn.com/blutv_nr1turk2/live.m3u8
 
-#EXTINF:-1 tvg-id="NUMBERONETÜRKTÜRKASK" tvg-name="NUMBER ONE TÜRK TÜRK ASK" group-title="Muzik",NUMBER ONE TÜRK TÜRK ASK
+#EXTINF:-1 tvg-id="NUMBERONETÜRKTÜRKASK" tvg-name="NUMBER ONE TÜRK TÜRK ASK" group-title="muzik",NUMBER ONE TÜRK TÜRK ASK
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NUMBERONETÜRKTÜRKDAMAR" tvg-name="NUMBER ONE TÜRK TÜRK DAMAR" group-title="Muzik",NUMBER ONE TÜRK TÜRK DAMAR
+#EXTINF:-1 tvg-id="NUMBERONETÜRKTÜRKDAMAR" tvg-name="NUMBER ONE TÜRK TÜRK DAMAR" group-title="muzik",NUMBER ONE TÜRK TÜRK DAMAR
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e19877b340.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NUMBERONETÜRKTÜRKDANCE" tvg-name="NUMBER ONE TÜRK TÜRK DANCE" group-title="Muzik",NUMBER ONE TÜRK TÜRK DANCE
+#EXTINF:-1 tvg-id="NUMBERONETÜRKTÜRKDANCE" tvg-name="NUMBER ONE TÜRK TÜRK DANCE" group-title="muzik",NUMBER ONE TÜRK TÜRK DANCE
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NUMBERONE" tvg-name="NUMBER ONE" group-title="Muzik",NUMBER ONE
+#EXTINF:-1 tvg-id="NUMBERONE" tvg-name="NUMBER ONE" group-title="muzik",NUMBER ONE
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e17cd6360b_1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Arabesk1" tvg-name="Arabesk1" group-title="Muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Arabesk1
+#EXTINF:-1 tvg-id="Arabesk1" tvg-name="Arabesk1" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Arabesk1
 https://yayin.santraltr.com/hls/arabeskyeni.m3u8
 
-#EXTINF:-1 tvg-id="DamarTv" tvg-name="Damar Tv" group-title="Muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Damar Tv
+#EXTINF:-1 tvg-id="DamarTv" tvg-name="Damar Tv" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Damar Tv
 https://tvsms.club/tv.php?kanal=damar&file=.m3u8?start=LIVE&end=END
 
-#EXTINF:-1 tvg-id="SilaTv" tvg-name="Sila Tv" group-title="Muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Sila Tv
+#EXTINF:-1 tvg-id="SilaTv" tvg-name="Sila Tv" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Sila Tv
 https://tvsms.club/tv.php?kanal=silatv&file=.m3u8?start=LIVE&end=END
 
-#EXTINF:-1 tvg-id="Finest" tvg-name="Finest" group-title="Muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Finest
+#EXTINF:-1 tvg-id="Finest" tvg-name="Finest" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Finest
 http://media.finest.tv/hls/live.m3u8?start=LIVE&end=END
 
-#EXTINF:-1 tvg-id="Nr1Damar" tvg-name="Nr 1 Damar" group-title="Muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Nr 1 Damar
+#EXTINF:-1 tvg-id="Nr1Damar" tvg-name="Nr 1 Damar" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Nr 1 Damar
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8?start=LIVE&end=END
 
-#EXTINF:-1 tvg-id="DreamTurk1" tvg-name="Dream Turk1" group-title="Muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Dream Turk1
+#EXTINF:-1 tvg-id="DreamTurk1" tvg-name="Dream Turk1" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Dream Turk1
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48922
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Vostok" tvg-name="Vostok" group-title="Muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Vostok
+#EXTINF:-1 tvg-id="Vostok" tvg-name="Vostok" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",Vostok
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 https://tvsms.site/tv.php?kanal=http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 https://saraydorf.de/spor/player/webplayer/?s=http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 
-#EXTINF:-1 tvg-id="Nr1turk" tvg-name="Nr1turk" group-title="Muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/nr1turk.png",Nr1turk
+#EXTINF:-1 tvg-id="Nr1turk" tvg-name="Nr1turk" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/nr1turk.png",Nr1turk
 https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Power" tvg-name="Power" group-title="Muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/powertv.png",Power
+#EXTINF:-1 tvg-id="Power" tvg-name="Power" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/powertv.png",Power
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Powerturk" tvg-name="Powerturk" group-title="Muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/powerturktv.png",Powerturk
+#EXTINF:-1 tvg-id="Powerturk" tvg-name="Powerturk" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/powerturktv.png",Powerturk
 https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 http://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Dreamturk" tvg-name="Dreamturk" group-title="Muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/dreamtvturk.png",Dreamturk
+#EXTINF:-1 tvg-id="Dreamturk" tvg-name="Dreamturk" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/dreamtvturk.png",Dreamturk
 https://tatatam.trt1sultanfatihss.workers.dev/https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49259
 
