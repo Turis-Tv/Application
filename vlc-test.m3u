@@ -1,6 +1,12 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="Vostok" tvg-name="Vostok" group-title="Ulusal" tvg-logo="https://vostok.tv/wp-content/uploads/2022/09/weblogo_1-200x45.png",Vostok
+
+
+#EXTINF:-1 tvg-id="ZeynoTv" tvg-name="Zeyno Tv" group-title="muzik",Zeyno Tv
+https://tvsms.club/tv.php?kanal=zeynotv&file=.m3u8?start=LIVE&end=ENDSönmez TvSönmez Tv
+
+
+#EXTINF:-1 tvg-id="Vostok" tvg-name="Vostok" group-title="muzik" tvg-logo="https://vostok.tv/wp-content/uploads/2022/09/weblogo_1-200x45.png",Vostok
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 
 
