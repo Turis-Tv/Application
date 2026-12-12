@@ -359,7 +359,10 @@ https://tvsms.club/tv.php?kanal=zeynotv&file=.m3u8?start=LIVE&end=END
 
 #EXTINF:-1 tvg-id="KRALPOP" tvg-name="KRAL POP" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",KRAL POP
 http://dygvideo.dygdigital.com/live/hls/kralpop?m3u8
- 
+
+#EXTINF:-1 tvg-id="Ruha Tv" tvg-name="Ruha Tv" group-title="muzik" tvg-logo="https://tr.canlitv.watch/channels/ruha-tv.webp",Ruha Tv
+https://ruhatv.radyotelekom.com.tr:3515/live/ruhatvlive.m3u8
+
 
 #EXTINF:-1 tvg-id="TRTMüzik" tvg-name="TRT Müzik" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",TRT Müzik
 https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
