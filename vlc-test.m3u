@@ -10,6 +10,9 @@ https://tvsms.club/tv.php?kanal=zeynotv&file=.m3u8?start=LIVE&end=ENDSönmez TvS
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 
 
+#EXTINF:-1 tvg-id="TRT 2" tvg-name="TRT 2" group-title="Ulusal" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM1Cw0Ma98EyDtFVpXakctBg27MxojshRfaWVXSJGNDw&s",TRT 2
+https://tv-trt2.medya.trt.com.tr/master.m3u8
+
 #EXTINF:-1 tvg-id="Trt1" tvg-name="TRT 4K" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trt1.png",TRT 4K
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49172
  
