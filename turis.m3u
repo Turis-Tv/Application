@@ -361,6 +361,8 @@ https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/box3/index.m3
 #EXTINF:-1 tvg-id="Kanal 19" tvg-name="Kanal 19" group-title="muzik" tvg-logo="https://tr.canlitv.watch/channels/kanal-19.webp",Kanal 19
 https://live.euromediacenter.com/kanal19/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-id="Akkili Tv" tvg-name="Akkili Tv" group-title="muzik" tvg-logo="https://tr.canlitv.watch/channels/akilli-tv.webp",Akkili Tv
+https://yayin.santraltr.com/hls/rosatv.m3u8
 
 
 #EXTINF:-1 tvg-id="KRALPOP" tvg-name="KRAL POP" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",KRAL POP
