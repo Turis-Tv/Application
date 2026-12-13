@@ -56,6 +56,14 @@ https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=7w0v4blzrjky&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=M3U8
 https://dogus.daioncdn.net/startv/startv.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9
 
+
+
+#EXTINF:-1 tvg-id="Y-STAR TV" tvg-name="Y-STAR TV" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/startv.png",Y-STAR TV
+https://www.youtube.com/embed/82O6yOy_XwE?si=d7NN4yDzYdbcg4nd
+
+
+
+
 #EXTINF:-1 tvg-id="TV8 " tvg-name="TV8  " group-title="Ulusal" tvg-logo="https://saraydorf.de/spor/img/logo/tv8.png",TV8 
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8.m3u8
 https://zeus728177.cfd/m/AS9Ec9ps9tiKTij7kRIBnyW1AF4D492sJvAis8PdZ1xjodCBLNo7DApssQ
@@ -89,11 +97,6 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax_480p.m3u8
 #EXTINF:-1 tvg-id="Now" tvg-name="Now" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/now.png",Now
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_480p.m3u8
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
-
-
-
-
-#EXTINF:-1 tvg-id="TV85" tvg-name="TV85" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/tv85.png",TV85
 
 
 #EXTINF:-1 tvg-id="A2" tvg-name="A2" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/a2.png",A2
@@ -233,10 +236,13 @@ https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 https://tgn.tulixcdn.com/gin-dvrfl05/gin-cnn-turk/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvOS8yMDI2IDY6MTE6MTEgQU0maGFzaF92YWx1ZT1MRm82ZHkzeVBZTWx1ZCthckJNMkdnPT0mdmFsaWRtaW51dGVzPTE0NDUmc3RybV9sZW49MjQ=<
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49261
 
-#EXTINF:-1 tvg-id="Ntv" tvg-name="Ntv" group-title="Haber" tvg-logo="https://i.ibb.co/9c7MvWX/ntv.png",Ntv
+#EXTINF:-1 tvg-id="NTV" tvg-name="NTV" group-title="Haber" tvg-logo="https://i.ibb.co/9c7MvWX/ntv.png",NTV
+http://dygvideo.dygdigital.com/live/hls/puhuntvdai?m3u8
 http://dygvideo.dygdigital.com/live/hls/ntv4puhu?m3u8
 http://dogus.daioncdn.net/ntv/ntv.m3u8?ce=3&&app=7c4bb802-0c41-409e-8cd2-799984995694
-http://dygvideo.dygdigital.com/live/hls/puhuntvdai?m3u8
+
+#EXTINF:-1 tvg-id="Y-NTV" tvg-name="Y-NTV" group-title="Haber" tvg-logo="https://i.ibb.co/9c7MvWX/ntv.png",Y-NTV
+https://www.youtube.com/embed/pqq5c6k70kk?si=birb_TXRjd75PRLM
 
 #EXTINF:-1 tvg-id="A Haber" tvg-name="A Haber" group-title="Haber" tvg-logo="https://i.ibb.co/1X8nWHc/ahaber.png"A Haber
 https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8
@@ -281,6 +287,10 @@ https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8
 #EXTINF:-1 tvg-id="Haberglobal" tvg-name="Haberglobal" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/haberglobal.png",Haberglobal
 https://ensonhaber-live.ercdn.net/haberglobal/haberglobal.m3u8
 
+#EXTINF:-1 tvg-id="Y-Haberglobal" tvg-name="Y-Haberglobal" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/haberglobal.png",Y-Haberglobal
+https://www.youtube.com/embed/EqoCJ8BPxtE?si=C3QGO-0xVrcgPhhT
+
+
 #EXTINF:-1 tvg-id="TRTHaber" tvg-name="TRT Haber" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trthaber.png",TRT Haber
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 
@@ -312,8 +322,13 @@ https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
 
 # ── SINEMA ───────────────────────────────
 
+#EXTINF:-1 tvg-id="Y-SABAN TV" tvg-name="Y-SABAN TV" group-title="Sinema" tvg-logo="https://tr.canlitv.watch/channels/saban-tv.webp",Y-SABAN TV
+https://www.youtube.com/embed/CrB2M8gKWo0?si=MJc0wG2cL4PhdpGT
 
-#EXTINF:-1 tvg-id="Saban Tv" tvg-name="Saban Tv" group-title="Sinema" tvg-logo="https://tr.canlitv.watch/channels/saban-tv.webp",Saban Tv
+#EXTINF:-1 tvg-id="Y-SABAN TV 1" tvg-name="Y-SABAN TV 1" group-title="Sinema" tvg-logo=" ",Y-SABAN TV 1
+https://www.youtube.com/embed/uA2Lffjey3g?si=JxZmrOOcY_3PBc64
+
+#EXTINF:-1 tvg-id="SABAN TV" tvg-name="SABAN TV" group-title="Sinema" tvg-logo="https://tr.canlitv.watch/channels/saban-tv.webp",SABAN TV
 https://canaktv.sabantv.net:3996/stream/play.m3u8
 
 #EXTINF:-1 tvg-id="Tabiii" tvg-name="Tabiii" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/tabii.png",Tabiii
