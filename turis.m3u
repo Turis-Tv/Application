@@ -26,8 +26,6 @@ https://zeus645423.cfd/xatv/index.txt
 https://cdn.codenet.work:443/streamgo/stremgo123/4906.m3u8
 
 
-
-
 #EXTINF:-1 tvg-id="KANAL D" tvg-name="KANAL D" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/kanald.png",KANAL D
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald.m3u8
 https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
@@ -56,6 +54,10 @@ https://zeus728177.cfd/m/AS9Ec9ps9tiKTij7kRIBnyW1AF4D492sJvAis8PdZ1xjodCBLNo7DAp
 https://zeus645423.cfd/xtv8/index.txt
 https://cdn.codenet.work:443/streamgo/stremgo123/4910.m3u8
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/50.m3u8
+https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_480p.m3u8
+http://89.187.191.41/TV8-HD-TR/video.m3u8
+
+
 
 #EXTINF:-1 tvg-id="TV8-5 " tvg-name="TV8-5 HD" group-title="Ulusal" tvg-logo="https://saraydorf.de/spor/img/logo/tv85.png",TV8-5
 https://zeus728177.cfd/m/AZeD6FHLkWvWXDm79fVibqRPQHqMl1ZSlaYyF_3nLXW8Xf0BeRxlMjFB0Q
@@ -63,6 +65,7 @@ https://zeus645423.cfd/xtv85/index.txt
 https://cdn.codenet.work:443/streamgo/stremgo123/4908.m3u8
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/51.m3u8
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk.m3u8
+https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk_480p.m3u8
 
 
 
@@ -79,14 +82,11 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax_480p.m3u8
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_480p.m3u8
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 
-#EXTINF:-1 tvg-id="TV8" tvg-name="TV8" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/tv8.png",TV8
-https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_480p.m3u8
-https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8.m3u8
-http://89.187.191.41/TV8-HD-TR/video.m3u8
+
+
 
 #EXTINF:-1 tvg-id="TV85" tvg-name="TV85" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/tv85.png",TV85
-https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk_480p.m3u8
-https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk.m3u8
+
 
 #EXTINF:-1 tvg-id="A2" tvg-name="A2" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/a2.png",A2
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_480p.m3u8
