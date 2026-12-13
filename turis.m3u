@@ -14,6 +14,12 @@ https://www.youtube.com/watch?v=6N8_r2uwLEc
  https://tatatam.trt1sultanfatihss.workers.dev/https://www.youtube.com/watch?v=6N8_r2uwLEc
 
 
+
+#EXTINF:-1 tvg-id="ATV Y" tvg-name="ATV Y" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/atv.png",ATVY
+https://www.youtube.com/embed/HAgaEC2CMyM?si=1d9AF3i0tApRtdfz
+
+
+
 #EXTINF:-1 tvg-id="TRT AVAZ" tvg-name="TRT AVAZ" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trt1.png",TRT AVAZ
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 
