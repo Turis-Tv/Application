@@ -64,9 +64,7 @@ https://cdn.codenet.work:443/streamgo/stremgo123/4908.m3u8
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/51.m3u8
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk.m3u8
 
-#EXTINF:-1 tvg-id="SıfırTv" tvg-name="Sıfır Tv" group-title="Ulusal" tvg-logo="https://saraydorf.de/spor/img/logo/sifirtv.png",Sıfır Tv
-https://zeus728177.cfd/m/AU6eO4RFVoFh88qdhTsgDUnOsW9csUiCPpRPbw5nxQrOBY0V6QxF3p7Rbw
-https://zeus645423.cfd/sifirtv/index.txt
+
 
 #EXTINF:-1 tvg-id="ShowTV" tvg-name="Show TV" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/showtv.png",Show TV
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_480p.m3u8
