@@ -4,17 +4,36 @@
 
 # ── ULUSAL ───────────────────────────────
 
-#EXTINF:-1 tvg-id="ZeynoTv" tvg-name="Zeyno Tv" group-title="muzik",Zeyno Tv
+
+
+
+
+
+
+
+
+# ── MÜZIK ───────────────────────────────
+
+
+
+#EXTINF:-1 tvg-id="ZEYNO TV" tvg-name="ZEYNO TV" group-title="muzik",ZEYNO TV
 https://tvsms.club/tv.php?kanal=zeynotv&file=.m3u8?start=LIVE&end=ENDSönmez TvSönmez Tv
 
-
-#EXTINF:-1 tvg-id="Vostok" tvg-name="Vostok" group-title="muzik" tvg-logo="https://vostok.tv/wp-content/uploads/2022/09/weblogo_1-200x45.png",Vostok
+#EXTINF:-1 tvg-id="VOSTOK TV" tvg-name="VOSTOK TV" group-title="muzik" tvg-logo="https://vostok.tv/wp-content/uploads/2022/09/weblogo_1-200x45.png",VOSTOK TV
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 
+#EXTINF:-1 tvg-id="FINEST TV" tvg-name="FINEST TV" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",FINEST TV
+http://media.finest.tv/hls/live.m3u8?start=LIVE&end=END
 
-#EXTINF:-1 tvg-id="TRT 2" tvg-name="TRT 2" group-title="Ulusal" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM1Cw0Ma98EyDtFVpXakctBg27MxojshRfaWVXSJGNDw&s",TRT 2
-https://tv-trt2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="SILA TV" tvg-name="SILA TV" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",SILA TV
+https://tvsms.club/tv.php?kanal=silatv&file=.m3u8?start=LIVE&end=END
 
-#EXTINF:-1 tvg-id="Trt1" tvg-name="TRT 4K" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trt1.png",TRT 4K
-http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49172
+#EXTINF:-1 tvg-id="DAMAR TV" tvg-name="DAMAR TV" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",DAMAR TV
+https://tvsms.club/tv.php?kanal=damar&file=.m3u8?start=LIVE&end=END
+
+
+
+
+
+
  
