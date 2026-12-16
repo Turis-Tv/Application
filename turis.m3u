@@ -244,7 +244,7 @@ http://dogus.daioncdn.net/ntv/ntv.m3u8?ce=3&&app=7c4bb802-0c41-409e-8cd2-7999849
 #EXTINF:-1 tvg-id="Y-NTV" tvg-name="Y-NTV" group-title="Haber" tvg-logo="https://i.ibb.co/9c7MvWX/ntv.png",Y-NTV
 https://www.youtube.com/embed/pqq5c6k70kk?si=birb_TXRjd75PRLM
 
-#EXTINF:-1 tvg-id="A Haber" tvg-name="A Haber" group-title="Haber" tvg-logo="https://i.ibb.co/1X8nWHc/ahaber.png"A Haber
+#EXTINF:-1 tvg-id="A HABER" tvg-name="A HABER" group-title="Haber" tvg-logo="https://i.ibb.co/1X8nWHc/ahaber.png",A HABER
 https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8
 
 #EXTINF:-1 tvg-id="TV24" tvg-name="TV24" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/24tv.png",TV24
@@ -304,10 +304,10 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv.m3u8
 #EXTINF:-1 tvg-id="TV100" tvg-name="TV100" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/tv100.png",TV100
 https://tv.ensonhaber.com/tv100/tv100_360p.m3u8
 
-#EXTINF:-1 tvg-id="Ülke Tv" tvg-name="Ülke Tv" group-title="Haber" tvg-logo="https://play.google.com/store/apps/details?id=com.nokta.ulketv&hl=en_CA",Ülke Tv
+#EXTINF:-1 tvg-id="Ülke Tv" tvg-name="Ülke Tv" group-title="Haber" tvg-logo="https://canlitv.ad/uploads/kanal/20622ulke-canli.png",Ülke Tv
 https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BENGÜTÜRK" tvg-name="BENGÜ TÜRK" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/24tv.png",BENGÜ TÜRK
+#EXTINF:-1 tvg-id="BENGÜTÜRK" tvg-name="BENGÜ TÜRK" group-title="Haber" tvg-logo="https://canlitv.ad/uploads/kanal/26280bengu-turk-canli.jpg",BENGÜ TÜRK
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
 
 #EXTINF:-1 tvg-id="Tivi 6" tvg-name="Tivi 6" group-title="Haber" tvg-logo="https://yt3.googleusercontent.com/mmu4LvepafZPvIjnDOV7CdyW9VleMw7V253IH23epsU7tU-tzcMjGRJwzJUIhX6-WlR9H3RGYg=s900-c-k-c0x00ffffff-no-rj",Tivi 6
