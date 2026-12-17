@@ -3,3 +3,6 @@
 https://tvmulayim.pages.dev
 #EXTINF:-1 tvg-name="Google" group-title="Web",Google
 http://192.168.0.207:3000/tgrt-haber-canli?category=haber-kanallari
+#EXTINF:-1 tvg-name="Google" group-title="Web",Google
+http://192.168.0.207:3000/?category=haber-kanallari
+
