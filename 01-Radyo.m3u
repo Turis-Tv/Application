@@ -77,6 +77,56 @@ http://yayin2.canliyayin.org:8698/;*.mp3
 #EXTINF:-1 tvg-id="AdıyamanRadyoTek" tvg-name="Adıyaman Radyo Tek" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/radyo-tek-adiyaman.webp",Adıyaman Radyo Tek
 https://radyo.yayindakiler.com:3102/stream
 
+
+
+
+
+#EXTINF:-1 tvg-name="Radyo 7" tvg-logo="https://radyo.io/logo/radyo-7.png" group-title="Pop",Radyo 7
+https://moondigitaledge.radyotvonline.net/radyo7/playlist.m3u8
+
+#EXTINF:-1 tvg-name="7 Ankara" tvg-logo="https://cdn.kanal7.com/radyo7/newsite/big/2023/21/3f6dd0947d67221e72701c5c0681327dbedbf360.png" group-title="Halk Müziği",7 Ankara
+https://moondigitaledge2.radyotvonline.net/radyo7ankara/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Ferdi Müslüm Orhan" tvg-logo="https://cdn.kanal7.com/radyo7/newsite/big/2023/21/9ea1a9fba685ca23aaab7a4bed2c8d5d5eb48ed5.png" group-title="Arabesk",Ferdi Müslüm Orhan
+https://moondigitaledge2.radyotvonline.net/radyo7fmo/playlist.m3u8
+
+#EXTINF:-1 tvg-name="24 " tvg-logo="https://cdn.kanal7.com/radyo7/newsite/big/2022/15/c5d82f7c43d89fd9674405e7fb9e669739c7193d.jpg" group-title="Dini",Kur-an-Türkçe Meal
+https://ssl4.radyotvonline.com/radyohome/kuranarapca.stream_aac/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Kur-an Meal" tvg-logo="https://cdn.kanal7.com/radyo7/newsite/big/2022/15/9f246853bd42ec25efc1dd169830a6d0a165a98a.jpg" group-title="Dini",Kur-an Meal
+https://ssl4.radyotvonline.com/radyohome/kuranmeal.stream_aac/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Tasavvuf" tvg-logo="https://cdn.kanal7.com/radyo7/newsite/big/2022/49/af0612f1e6c644476608d5ca37c7e6f9e092616a.png" group-title="Dini",Tasavvuf
+https://moondigitaledge2.radyotvonline.net/radyo7tasavvuf/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Türkü" tvg-logo=" " group-title="Halk Müziği",Türkü
+https://moondigitaledge2.radyotvonline.net/radyo7turku/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Radyo 13" tvg-logo=" " group-title="Halk Müziği",Radyo 13 
+https://radyo.yayindakiler.com:3050/stream?/;stream.mp3
+
+#EXTINF:-1 tvg-name="Radyo 16" tvg-logo=" " group-title="Arabesk",Radyo 16
+https://radyo.yayin.com.tr:6038/stream
+
+#EXTINF:-1 tvg-name="Radyo 24" tvg-logo="https jpg" group-title="Arabesk",Radyo 24
+https://radyo24.radyotvonline.net/radyo24
+
+#EXTINF:-1 tvg-name="Radyo 37" tvg-logo=" " group-title="Arabesk",Radyo 37
+https://radyo.yayindakiler.com:3192/stream
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-id="AdıyamanÜniversitesiRadyosu" tvg-name="Adıyaman Üniversitesi Radyosu" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/adyu.webp",Adıyaman Üniversitesi Radyosu
 https://adyufm.adiyaman.edu.tr/yayin.ogg
 
