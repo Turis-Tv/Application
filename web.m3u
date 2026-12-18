@@ -8,7 +8,7 @@ http://192.168.0.207:3000/?category=haber-kanallari
 
 
 
-#EXTM3U
+
 #EXTINF:-1 tvg-name="Turis TV Web" tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Turis TV Web
 https://tvmulayim2.pages.dev
 #EXTINF:-1 tvg-name="Haber" group-title="Web",Haber Sitesi
