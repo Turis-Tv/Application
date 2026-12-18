@@ -10,7 +10,42 @@ https://24arabesk.80.yayin.com.tr/stream/
 #EXTINF:-1 tvg-name="KRAL FM " tvg-logo="https://radioinc.net/wp-content/uploads/2026/09/24-Arabesk.jpg" group-title="Arabesk",KRAL FM
 http://kralfmmp3.radyotvonline.net:8010/;
 
+#EXTINF:-1 tvg-name="DAMAR FM" tvg-logo="https://radioinc.net/wp-content/uploads/2026/09/24-Arabesk.jpg" group-title="Arabesk",DAMAR FM
+https://yayin.damarfm.com:8080/;stream.nsv
 
+
+#EXTINF:-1 tvg-name="ARABE FM" tvg-logo="https://radioinc.net/wp-content/uploads/2026/09/24-Arabesk.jpg" group-title="Arabesk",ARABE FM
+https://arabeskv.80.yayin.com.tr/;
+
+#EXTINF:-1 tvg-name="KRAL TURK FM" tvg-logo="https://radioinc.net/wp-content/uploads/2026/09/24-Arabesk.jpg" group-title="Arabesk",KRALTURK FM
+https://kralturkfm.com:3434/;
+
+#EXTINF:-1 tvg-name="EFKAR FM" tvg-logo="https://radioinc.net/wp-content/uploads/2026/09/24-Arabesk.jpg" group-title="Arabesk",EFKAR FM
+https://22653.live.streamtheworld.com/EFKAR.mp3
+
+
+#EXTINF:-1 tvg-name="SUPER FM" tvg-logo="https://radioinc.net/wp-content/uploads/2026/09/24-Arabesk.jpg" group-title="Arabesk",SUPER FM
+https://29103.live.streamtheworld.com/SUPER_FM_SC
+
+
+#EXTINF:-1 tvg-name="TURK HOST" tvg-logo="https://radioinc.net/wp-content/uploads/2026/09/24-Arabesk.jpg" group-title="Arabesk",TURK HOST
+https://yayin.turkhosted.com/4591/stream
+
+#EXTINF:-1 tvg-name="STREAM" tvg-logo="https://radioinc.net/wp-content/uploads/2026/09/24-Arabesk.jpg" group-title="Pop",STREAM
+https://22593.live.streamtheworld.com/VIRGIN_RADIO.mp3
+
+#EXTINF:-1 tvg-name="TEMPO" tvg-logo="https://radioinc.net/wp-content/uploads/2026/09/24-Arabesk.jpg" group-title="Pop",TEMPO
+https://stream2.rtvtakip.com:7016/stream
+
+#EXTINF:-1 tvg-name="ARKADASIM" tvg-logo="https://radioinc.net/wp-content/uploads/2026/09/24-Arabesk.jpg" group-title="Pop",ARKADASIM
+https://25643.live.streamtheworld.com/YOL_ARKADASIM.mp3
+
+#EXTINF:-1 tvg-name="TIRYAKI" tvg-logo="https://radioinc.net/wp-content/uploads/2026/09/24-Arabesk.jpg" group-title="Pop",TIRYAKI
+https://yayin.turkhosted.com:6056/mp3
+
+
+#EXTINF:-1 tvg-name="BABA RADYO" tvg-logo="https://radioinc.net/wp-content/uploads/2026/09/24-Arabesk.jpg" group-title="Arabesk",BABA RADYO
+https://officialbabaradyo.radyotvonline.net/babaof
 
 #EXTINF:-1 tvg-name="Damar Fm1" tvg-logo="https://liveonlineradio.net/wp-content/uploads/2011/07/damar-fm-1.jpg" group-title="Arabesk",Damar Fm1
 https://yayin.damarfm.com:8080/;stream.nsv
