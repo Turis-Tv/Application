@@ -7,6 +7,9 @@ https://voorbeeld.be
 https://vrtcdn.be
 
 
+#EXTINF:-1 tvg-name="Naam van de zender",Naam van de zender
+https://voorbeeld-website.nl
+
 
 #EXTINF:-1 tvg-name="Turis TV Web" tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Turis TV Web
 https://tv.canlitvvolo.com/tmb-tv-izle/
