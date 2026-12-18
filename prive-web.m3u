@@ -1,10 +1,8 @@
 #EXTM3U
 
 
-#EXTINF:-1 tvg-logo="https://voorbeeld.be" group-title="Nieuws",VRT NWS Live
-https://voorbeeld.be
-#EXTINF:-1 tvg-logo="https://voorbeeld.be" group-title="Radio",Studio Brussel
-https://vrtcdn.be
+#EXTINF:-1 tvg-name="Naam van de zender",Naam van de zender
+https://voorbeeld-website.nl
 
 
 #EXTINF:-1 tvg-name="Turis Site" group-title="Web",Mijn Site
