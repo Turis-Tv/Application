@@ -5,6 +5,11 @@ https://yayin.radyoseymen.com.tr:1070/stream
 https://yayin.radyoseymen.com.tr:1074/stream
 
 
+
+
+#EXTINF:-1 tvg-name="Damar Fm" tvg-logo="https://liveonlineradio.net/wp-content/uploads/2011/07/damar-fm-1.jpg" group-title="Arabesk",Damar Fm
+http://yayin.damarfm.com:8080/
+
 #EXTINF:-1 tvg-name="Radyo Pop 1" group-title="Radyo | Pop",Radyo Pop 1
 https://stream.example.com/pop1
 #EXTINF:-1 tvg-name="Radyo Dini 1" group-title="Radyo | Dini",Radyo Dini 1
