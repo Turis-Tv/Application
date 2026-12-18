@@ -7,6 +7,10 @@ https://yayin.radyoseymen.com.tr:1074/stream
 #EXTINF:-1 tvg-name="24 Arabesk" tvg-logo="https://radioinc.net/wp-content/uploads/2026/09/24-Arabesk.jpg" group-title="Arabesk",24 Arabesk
 https://24arabesk.80.yayin.com.tr/stream/
 
+#EXTINF:-1 tvg-name="KRAL FM " tvg-logo="https://radioinc.net/wp-content/uploads/2026/09/24-Arabesk.jpg" group-title="Arabesk",KRAL FM
+http://kralfmmp3.radyotvonline.net:8010/;
+
+
 
 #EXTINF:-1 tvg-name="Damar Fm1" tvg-logo="https://liveonlineradio.net/wp-content/uploads/2011/07/damar-fm-1.jpg" group-title="Arabesk",Damar Fm1
 https://yayin.damarfm.com:8080/;stream.nsv
