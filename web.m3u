@@ -1,15 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Turis TV Web" tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Turis TV Web
-https://tvmulayim.pages.dev
-#EXTINF:-1 tvg-name="Google" group-title="Web",Google
-http://192.168.0.207:3000/tgrt-haber-canli?category=haber-kanallari
-#EXTINF:-1 tvg-name="Google" group-title="Web",Turis Tv 2
-http://192.168.0.207:3000/?category=haber-kanallari
-
-
-
-
-#EXTINF:-1 tvg-name="Turis TV Web" tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Turis TV Web
 https://tvmulayim2.pages.dev
-#EXTINF:-1 tvg-name="Haber" group-title="Web",Haber Sitesi
-https://www.google.com
+#EXTINF:-1 tvg-name="Example" group-title="Web",Example
+https://example.com
