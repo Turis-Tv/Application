@@ -748,8 +748,8 @@ https://yayin.radyoseymen.com.tr:1070/stream
 https://yayin.radyoseymen.com.tr:1074/stream
 
 #EXTINF:-1 tvg-name="Turis seymen" tvg-logo="https://radyoseymen.com.tr/wp-content/uploads/2023/04/radyo-seymen-logo1.png" group-title="Radyo | Pop",Turis seymen 
-https://radyoseymen.com.tr
-
+https://yayin.radyoseymen.com.tr:1070/stream
+https://yayin.radyoseymen.com.tr:1074/stream
 
 
 #EXTINF:-1 tvg-name="Radyo Pop 1" group-title="Radyo | Pop",Radyo Pop 1
