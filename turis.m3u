@@ -746,6 +746,12 @@ https://ladyboy.ardastream2.cfd//aspor/index.m3u8
 #EXTINF:-1 tvg-name="Seymen" group-title="Radyo | Arabesk",Seymen
 https://yayin.radyoseymen.com.tr:1070/stream
 https://yayin.radyoseymen.com.tr:1074/stream
+
+#EXTINF:-1 tvg-name="Seymen1" tvg-logo="https://radyoseymen.com.tr" group-title="Radyo Arabesk",Seymen 1
+https://radyoseymen.com.tr
+
+
+
 #EXTINF:-1 tvg-name="Radyo Pop 1" group-title="Radyo | Pop",Radyo Pop 1
 https://stream.example.com/pop1
 #EXTINF:-1 tvg-name="Radyo Dini 1" group-title="Radyo | Dini",Radyo Dini 1
