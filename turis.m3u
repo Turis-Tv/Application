@@ -743,11 +743,8 @@ https://ladyboy.ardastream2.cfd//aspor/index.m3u8
 
 
 #EXTM3U
-#EXTINF:-1 tvg-name="Seymen" group-title="Radyo | Arabesk",Seymen
-https://yayin.radyoseymen.com.tr:1070/stream
-https://yayin.radyoseymen.com.tr:1074/stream
 
-#EXTINF:-1 tvg-name="Turis seymen" tvg-logo="https://radyoseymen.com.tr/wp-content/uploads/2023/04/radyo-seymen-logo1.png" group-title="Radyo | Pop",Turis seymen 
+#EXTINF:-1 tvg-name="Turis seymen" tvg-logo="https://radyoseymen.com.tr/wp-content/uploads/2023/04/radyo-seymen-logo1.png" group-title="Radyo | Arabesk",Turis seymen 
 https://yayin.radyoseymen.com.tr:1070/stream
 https://yayin.radyoseymen.com.tr:1074/stream
 
@@ -757,25 +754,17 @@ https://stream.example.com/pop1
 #EXTINF:-1 tvg-name="Radyo Dini 1" group-title="Radyo | Dini",Radyo Dini 1
 https://stream.example.com/dini1
 
-
-
-
-#EXTINF:-1 tvg-id="Seymen" tvg-name="Seymen" group-title="Radyo",Seymen
-https://yayin.radyoseymen.com.tr:1070/stream
-https://yayin.radyoseymen.com.tr:1074/stream
-
-
-#EXTINF:-1 tvg-id="Arabesk" tvg-name="Arabesk" group-title="Radyo",Arabesk
+#EXTINF:-1 tvg-name="Arabesk" tvg-logo="https://radyoseymen.com.tr/wp-content/uploads/2023/04/radyo-seymen-logo1.png" group-title="Radyo | Arabesk",Arabesk
 https://hdyayin.damarturkfm.com.tr:9700/u003C/strong/u003E/u003C/a/u003E/u003C/h3/u003E/u003Cp/u003E/u003C/p/u003E/u003Cp/u003EBu
 
-#EXTINF:-1 tvg-id="Arabesk4" tvg-name="Arabesk4" group-title="Radyo",Arabesk4
+#EXTINF:-1 tvg-name="Arabesk 1" tvg-logo="https://radyoseymen.com.tr/wp-content/uploads/2023/04/radyo-seymen-logo1.png" group-title="Radyo | Arabesk",Arabesk 1
 https://canli.arabeskinmerkezi.com/9180/stream
 
-#EXTINF:-1 tvg-id="BestKına" tvg-name="Best Kına" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/best-kina-dinle.webp",Best Kına
+#EXTINF:-1 tvg-name="Best Kına" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/best-kina-dinle.webp" group-title="Radyo | Arabesk",Best Kına
 http://wowza3.radyotvonline.com/best/bestkina.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadyoGüney" tvg-name="Radyo Güney" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/adana-radyo-guney.webp",Radyo Güney
-https://stream.radyolarburada.com/radio/8250/stream
+https://stream.radyolarburada.com:8250/
 
 #EXTINF:-1 tvg-id="AdıyamanRadyo" tvg-name="Adıyaman Radyo" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/adiyaman-radyo-life.webp",Adıyaman Radyo
 http://yayin2.canliyayin.org:8698/;*.mp3
