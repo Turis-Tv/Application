@@ -1,5 +1,12 @@
 #EXTM3U
 
+
+#EXTINF:-1 tvg-name="Qmusic BE" tvg-logo="https://jouw-logo.png" group-title="BE | Pop",Qmusic BE
+https://stream-link-van-qmusic.mp3
+
+#EXTINF:-1 tvg-name="Antenne Bayern" tvg-logo="https://jouw-logo.png" group-title="DE",Antenne Bayern
+https://stream-link-van-antenne.mp3
+
 #EXTINF:-1 tvg-name="Turis seymen" tvg-logo="https://radyoseymen.com.tr/wp-content/uploads/2023/04/radyo-seymen-logo1.png" group-title="Radyo | Arabesk",Turis seymen 
 https://yayin.radyoseymen.com.tr:1070/stream
 https://yayin.radyoseymen.com.tr:1074/stream
