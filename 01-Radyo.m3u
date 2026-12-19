@@ -822,7 +822,6 @@ https://radyo.viyanafm.at/viyanafm/stream
 https://moondigitaledge.radyotvonline.net/worldhits/playlist.m3u8
 
 #EXTINF:-1 tvg-name="X Radio" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/x-radio.webp" group-title="BE | Pop",X Radio
-#EXTINF:-1 tvg-id="XRadio" tvg-name="X Radio" group-title="Radyo" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/x-radio.webp",X Radio
 https://stream.xradio.com.tr:8770/stream
 
 
