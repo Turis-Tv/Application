@@ -4,6 +4,96 @@
 https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_STATION128AAC.aac?/;stream.mp3
 
 
+
+
+#EXTINF:-1 tvg-name="Pop 90 FM" tvg-logo="https://canliradyo.tr/uploads/logos/pop-90-fm.webp" tvg-country="TR" group-title="Radyo | Pop",Pop 90 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/POP90.mp3
+#EXTINF:-1 tvg-name="Baba Radyo" tvg-logo="https://canliradyo.tr/uploads/logos/baba-radyo.webp" tvg-country="TR" group-title="Radyo | Arabesk",Baba Radyo
+https://edge1.radyotvonline.net/shoutcast/play/babaradyo
+#EXTINF:-1 tvg-name="Efkar FM" tvg-logo="https://canliradyo.tr/uploads/logos/efkar-fm.webp" tvg-country="TR" group-title="Radyo | Arabesk",Efkar FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/EFKAR.mp3
+#EXTINF:-1 tvg-name="İstanbul'un Sesi" tvg-logo="https://canliradyo.tr/uploads/logos/istanbulun-sesi.webp" tvg-country="TR" group-title="Radyo | Arabesk",İstanbul'un Sesi
+https://yayin.radyomadyo.com:9180/stream?/;stream.mp3
+#EXTINF:-1 tvg-name="Radyo 35" tvg-logo="https://canliradyo.tr/uploads/logos/radyo-35.webp" tvg-country="TR" group-title="Radyo | Arabesk",Radyo 35
+https://yayin.turkhosted.com/6012/stream
+#EXTINF:-1 tvg-name="Diyanet Radyo" tvg-logo="https://canliradyo.tr/uploads/logos/diyanet-radyo.webp" tvg-country="TR" group-title="Radyo | Dini",Diyanet Radyo
+https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Habertürk Radyo" tvg-logo="https://canliradyo.tr/uploads/logos/haberturk-radyo.webp" tvg-country="TR" group-title="Radyo | Haber",Habertürk Radyo
+https://edge1.radyotvonline.net/shoutcast/play/haberturkradyo
+#EXTINF:-1 tvg-name="NTV Radyo" tvg-logo="https://canliradyo.tr/uploads/logos/ntv-radyo.webp" tvg-country="TR" group-title="Radyo | Haber",NTV Radyo
+https://ssldyg.radyotvonline.com/smil/smil:ntvradyo.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Pal Nostalji" tvg-logo="https://canliradyo.tr/uploads/logos/pal-nostalji.webp" tvg-country="TR" group-title="Radyo | NOSTALJI",Pal Nostalji
+https://ssl4.radyotvonline.com/radyohome/palnostaljihome.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Alem FM" tvg-logo="https://canliradyo.tr/uploads/logos/alem-fm.webp" tvg-country="TR" group-title="Radyo | Pop",Alem FM
+https://turkmedya.radyotvonline.net/alemfmaac
+#EXTINF:-1 tvg-name="Best FM" tvg-logo="https://canliradyo.tr/uploads/logos/best-fm.webp" tvg-country="TR" group-title="Radyo | Pop",Best FM
+https://ssldyg.radyotvonline.com/best/bestfm.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Doksanlar FM" tvg-logo="https://canliradyo.tr/uploads/logos/doksanlar-fm.webp" tvg-country="TR" group-title="Radyo | Pop",Doksanlar FM
+https://moondigitaledge.radyotvonline.net/radyolanddoksanlar/playlist.m3u8
+#EXTINF:-1 tvg-name="Fenomen Türk" tvg-logo="https://canliradyo.tr/uploads/logos/fenomen-turk.webp" tvg-country="TR" group-title="Radyo | Pop",Fenomen Türk
+https://live.radyofenomen.com/fenomenturk/128/icecast.audio
+#EXTINF:-1 tvg-name="Kral FM" tvg-logo="https://canliradyo.tr/uploads/logos/kral-fm.webp" tvg-country="TR" group-title="Radyo | Pop",Kral FM
+https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8
+#EXTINF:-1 tvg-name="Kral Pop" tvg-logo="https://canliradyo.tr/uploads/logos/kral-pop.webp" tvg-country="TR" group-title="Radyo | Pop",Kral Pop
+https://dygedge.radyotvonline.net/kralpop/playlist.m3u8
+#EXTINF:-1 tvg-name="Number 1 Türk" tvg-logo="https://canliradyo.tr/uploads/logos/number-1-turk.webp" tvg-country="TR" group-title="Radyo | Pop",Number 1 Türk
+https://number1.radyotvonline.net/hls/play/number1_turk_fm.m3u8
+#EXTINF:-1 tvg-name="Pal FM" tvg-logo="https://canliradyo.tr/uploads/logos/pal-fm.webp" tvg-country="TR" group-title="Radyo | Pop",Pal FM
+https://ssl4.radyotvonline.com/radyohome/palfmhome.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="PowerTürk" tvg-logo="https://canliradyo.tr/uploads/logos/powerturk.webp" tvg-country="TR" group-title="Radyo | Pop",PowerTürk
+https://live.powerapp.com.tr/powerturk/abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Radyo 7" tvg-logo="https://canliradyo.tr/uploads/logos/radyo-7.webp" tvg-country="TR" group-title="Radyo | Pop",Radyo 7
+https://46.20.3.250/;stream
+#EXTINF:-1 tvg-name="Radyo D" tvg-logo="https://canliradyo.tr/uploads/logos/radyo-d.webp" tvg-country="TR" group-title="Radyo | Pop",Radyo D
+https://radyo.duhnet.tv/radyod
+#EXTINF:-1 tvg-name="Show Radyo" tvg-logo="https://canliradyo.tr/uploads/logos/show-radyo.webp" tvg-country="TR" group-title="Radyo | Pop",Show Radyo
+https://showradyo.radyotvonline.net/showradyoaac/
+#EXTINF:-1 tvg-name="TRT FM" tvg-logo="https://canliradyo.tr/uploads/logos/trt-fm.webp" tvg-country="TR" group-title="Radyo | Pop",TRT FM
+https://trt.radyotvonline.net/trt_fm.aac
+#EXTINF:-1 tvg-name="Radyo 45lik" tvg-logo="https://canliradyo.tr/uploads/logos/radyo-45lik.webp" tvg-country="TR" group-title="Radyo | POP",Radyo 45lik
+https://stream.radyo45lik.com:4545/stream
+#EXTINF:-1 tvg-name="Radyo 7 Nostalji" tvg-logo="https://canliradyo.tr/uploads/logos/radyo-7-nostalji.webp" tvg-country="TR" group-title="Radyo | POP",Radyo 7 Nostalji
+https://moondigitaledge2.radyotvonline.net/radyo7nostalji/playlist.m3u8
+#EXTINF:-1 tvg-name="Radyo Alaturka" tvg-logo="https://canliradyo.tr/uploads/logos/radyo-alaturka.webp" tvg-country="TR" group-title="Radyo | Sanat",Radyo Alaturka
+https://yayin.jumboserver.net:9100/stream
+#EXTINF:-1 tvg-name="JoyTürk" tvg-logo="https://canliradyo.tr/uploads/logos/joyturk.webp" tvg-country="TR" group-title="Radyo | Slow",JoyTürk
+https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_ITUNES.mp3
+#EXTINF:-1 tvg-name="SlowTürk" tvg-logo="https://canliradyo.tr/uploads/logos/slowturk.webp" tvg-country="TR" group-title="Radyo | Slow",SlowTürk
+https://stream.radyotvonline.net/hls/play/slowturk.m3u8
+#EXTINF:-1 tvg-name="Karadeniz FM" tvg-logo="https://canliradyo.tr/uploads/logos/karadeniz-fm.webp" tvg-country="TR" group-title="Radyo | Pop",Karadeniz FM
+https://moondigitalmaster.radyotvonline.net/karadenizfm/playlist.m3u8
+#EXTINF:-1 tvg-name="Radyo 7 Türkü" tvg-logo="https://canliradyo.tr/uploads/logos/radyo-7-turku.webp" tvg-country="TR" group-title="Radyo | Pop",Radyo 7 Türkü
+https://moondigitaledge2.radyotvonline.net/radyo7turku/playlist.m3u8
+#EXTINF:-1 tvg-name="Radyo Seymen" tvg-logo="https://canliradyo.tr/uploads/logos/radyo-seymen.webp" tvg-country="TR" group-title="Radyo | Arabesk",Radyo Seymen
+https://yayin.radyoseymen.com.tr:1070/stream
+#EXTINF:-1 tvg-name="Radyo Ostim" tvg-logo="https://canliradyo.tr/uploads/logos/radyo-ostim.webp" tvg-country="TR" group-title="Radyo | Pop",Radyo Ostim
+https://stream.netradyom.com/radio/8010/radio.mp3
+#EXTINF:-1 tvg-name="Radyo 10" tvg-logo="https://canliradyo.tr/uploads/logos/radyo-10.webp" tvg-country="TR" group-title="Radyo | Pop",Radyo 10
+https://stream.turkiyeradyolari.com/radyoon/stream?/;stream.mp3
+#EXTINF:-1 tvg-name="Radyo 16" tvg-logo="https://canliradyo.tr/uploads/logos/radyo-16.webp" tvg-country="TR" group-title="Radyo | Pop",Radyo 16
+https://radyo.yayin.com.tr:6038/;
+#EXTINF:-1 tvg-name="Radyo Turkuvaz" tvg-logo="https://canliradyo.tr/uploads/logos/radyo-turkuvaz.webp" tvg-country="TR" group-title="Radyo | Pop",Radyo Turkuvaz
+https://trkvz-radyolar.ercdn.net/radyoturkuvaz/playlist.m3u8
+#EXTINF:-1 tvg-name="Radyo Viva" tvg-logo="https://canliradyo.tr/uploads/logos/radyo-viva.webp" tvg-country="TR" group-title="Radyo | Pop",Radyo Viva
+https://listen.radyotvonline.net/hls/play/radyoviva.m3u8
+#EXTINF:-1 tvg-name="Metro FM" tvg-logo="https://canliradyo.tr/uploads/logos/metro-fm.webp" tvg-country="TR" group-title="Radyo | Pop",Metro FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FM.mp3
+#EXTINF:-1 tvg-name="Power Pop" tvg-logo="https://canliradyo.tr/uploads/logos/power-pop.webp" tvg-country="TR" group-title="Radyo | Pop",Power Pop
+https://listen.powerapp.com.tr/powerpop/abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio Mydonose" tvg-logo="https://canliradyo.tr/uploads/logos/radio-mydonose.webp" tvg-country="TR" group-title="Radyo | Pop",Radio Mydonose
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MYDONOSE.mp3
+#EXTINF:-1 tvg-name="Radyo Fenomen" tvg-logo="https://canliradyo.tr/uploads/logos/radyo-fenomen.webp" tvg-country="TR" group-title="Radyo | Pop",Radyo Fenomen
+https://live.radyofenomen.com/fenomen/abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Virgin Radio" tvg-logo="https://canliradyo.tr/uploads/logos/virgin-radio.webp" tvg-country="TR" group-title="Radyo | Pop",Virgin Radio
+https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO.mp3
+
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-name="Kral FM" tvg-logo="https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2" tvg-country="BE" group-title="Radyo",Kral FM
 https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8
 #EXTINF:-1 tvg-name="Baba Radyo" tvg-logo="https://www.babaradyo.com/wp-content/uploads/2025/01/cropped-baba-radyo-23-180x180.png" tvg-country="BE" group-title="Radyo | Classic Hits",Baba Radyo
