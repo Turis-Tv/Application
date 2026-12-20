@@ -7,6 +7,9 @@ https://stream-link-van-qmusic.mp3
 #EXTINF:-1 tvg-name="TURIS BE" tvg-logo="https://jouw-logo.png" group-title="BE | Pop",Turis BE
 https://radiotrucker.com/tr/play/baba-radyo?source=web
 
+#EXTINF:-1 tvg-name="TURIS 10 BE" tvg-logo="https://jouw-logo.png" group-title="BE | Pop",Turis10 BE
+http://kralfmmp3.radyotvonline.net:8010/;
+
 
 #EXTINF:-1 tvg-name="Antenne Bayern" tvg-logo="https://jouw-logo.png" group-title="DE",Antenne Bayern
 https://stream-link-van-antenne.mp3
