@@ -1,5 +1,8 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-name="Rock Station" tvg-country="TR" group-title="Radyo",Rock Station
+https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_STATION128AAC.aac?/;stream.mp3
+
 
 #EXTINF:-1 tvg-name="Kral FM" tvg-logo="https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2" tvg-country="BE" group-title="Radyo",Kral FM
 https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8
