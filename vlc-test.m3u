@@ -13,7 +13,8 @@
 
 # ── MÜZIK ───────────────────────────────
 
-
+#EXTINF:-1 tvg-id="KralPopTV.tr" tvg-name="Kral Pop TV" tvg-logo="https://i.imgur.com/ch365lh.png" tvg-country="TR" group-title="music",Kral Pop TV
+https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
 
 #EXTINF:-1 tvg-id="ZEYNO TV" tvg-name="ZEYNO TV" group-title="muzik",ZEYNO TV
 https://tvsms.club/tv.php?kanal=zeynotv&file=.m3u8?start=LIVE&end=ENDSönmez TvSönmez Tv
