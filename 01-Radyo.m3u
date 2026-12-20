@@ -1,6 +1,34 @@
 #EXTM3U
 
 
+#EXTINF:-1 tvg-name="Kral FM" tvg-logo="https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2" tvg-country="BE" group-title="Radyo",Kral FM
+https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8
+#EXTINF:-1 tvg-name="Baba Radyo" tvg-logo="https://www.babaradyo.com/wp-content/uploads/2025/01/cropped-baba-radyo-23-180x180.png" tvg-country="BE" group-title="Radyo | Classic Hits",Baba Radyo
+https://officialbabaradyo.radyotvonline.net/babaofficial
+#EXTINF:-1 tvg-name="Damar FM" tvg-logo="https://resmim.net/cdn/2026/12/08/HsgGnh.png" tvg-country="BE" group-title="Radyo | Arabesk",Damar FM
+https://stream.zeno.fm/0mhfv2bgkf9uv
+#EXTINF:-1 tvg-name="Radyo Efkar" tvg-country="BE" group-title="Radyo",Radyo Efkar
+https://radiotrucker.com/tr/play/radyo-efkar?source=web
+#EXTINF:-1 tvg-name="Arabesk Vadisi" tvg-country="BE" group-title="Radyo | Rest-Europe",Arabesk Vadisi
+https://arabeskv.80.yayin.com.tr/
+#EXTINF:-1 tvg-name="Kral Türk Fm" tvg-country="BE" group-title="Radyo",Kral Türk Fm
+https://live.radyositesihazir.com/8032/stream
+#EXTINF:-1 tvg-name="Süper FM" tvg-country="BE" group-title="Radyo | Pop",Süper FM
+https://27743.live.streamtheworld.com/SUPER_FMAAC_SC
+#EXTINF:-1 tvg-name="Türkü Radyo" tvg-country="BE" group-title="Radyo | Folk",Türkü Radyo
+https://radyo.turkuradyo.net:4591/turkuradyo
+#EXTINF:-1 tvg-name="Virgin Radio Türkiye" tvg-logo="https://i.karnavalcdn.com/media/site_media/icons/android-icon-192x192.png" tvg-country="BE" group-title="Radyo | Pop Rock",Virgin Radio Türkiye
+https://25653.live.streamtheworld.com/VIRGIN_RADIO_SC
+#EXTINF:-1 tvg-name="Tempo FM" tvg-logo="https://hatayradyosu.com/resgenel/radyo/tempo.png" tvg-country="BE" group-title="Radyo | Anadolu Rock",Tempo FM
+https://sslyayin.netyayin.net:1215/stream
+#EXTINF:-1 tvg-name="Yol Arkadaşım Radyo" tvg-country="BE" group-title="Radyo",Yol Arkadaşım Radyo
+https://radiotrucker.com/tr/play/yol-arkadasim-radyo?source=web
+#EXTINF:-1 tvg-name="Tiryaki FM" tvg-country="BE" group-title="Radyo",Tiryaki FM
+https://yayin.turkhosted.com:6056/mp3
+
+
+
+
 #EXTINF:-1 tvg-name="Qmusic BE" tvg-logo="https://jouw-logo.png" group-title="BE | Pop",Qmusic BE
 https://stream-link-van-qmusic.mp3
 
