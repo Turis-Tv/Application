@@ -4,6 +4,10 @@
 #EXTINF:-1 tvg-name="Qmusic BE" tvg-logo="https://jouw-logo.png" group-title="BE | Pop",Qmusic BE
 https://stream-link-van-qmusic.mp3
 
+#EXTINF:-1 tvg-name="TURIS BE" tvg-logo="https://jouw-logo.png" group-title="BE | Pop",Turis BE
+https://radiotrucker.com/tr/play/baba-radyo?source=web
+
+
 #EXTINF:-1 tvg-name="Antenne Bayern" tvg-logo="https://jouw-logo.png" group-title="DE",Antenne Bayern
 https://stream-link-van-antenne.mp3
 
