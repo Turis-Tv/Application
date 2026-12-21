@@ -1,11 +1,48 @@
 
 
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Nieuws",Turis Radyo
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Bein Sport
+https://ssturis.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Turis Radyo
 https://radyoturis1.pages.dev/
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Radio",Turis Radyo 1
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Turis Radyo 1
 https://radyoturis.pages.dev/
 
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 
+https://testturis.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 1
+https://tttturis.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 2
+https://turistvcheck.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 3
+https://yenitv.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 4
+https://turiskanal.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 5
+https://turistv2.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 6
+https://turistv3.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",xxx
+https://turistv5.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Dizi
+https://turistv11.pages.dev/#afleveringen
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 7
+https://turistv12.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 8
+https://turistv13.pages.dev/
 
 #EXTINF:-1 tvg-name="Turis Radyo 2",Turis Radyo 2
 https://radyoturis2.pages.dev/
