@@ -322,497 +322,983 @@ https://www.giniko.com/xml/secure/plist.php?ch=698
 https://www.giniko.com/xml/secure/plist.php?ch=688
 
 
- 
-#EXTINF:-1 group-title="Ulusal",Al Jazeera (English) (Giniko)
+ #EXTM3U
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Al Jazeera (English)
 https://www.giniko.com/xml/secure/plist.php?ch=2
-{ name: "Saudi TV 1", url: "https://www.giniko.com/xml/secure/plist.php?ch=3", category: "Ulusal" },
-{ name: "2M Monde", url: "https://www.giniko.com/xml/secure/plist.php?ch=4", category: "Ulusal" },
-{ name: "Yemen TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=5", category: "Ulusal" },
-{ name: "ORTM", url: "https://www.giniko.com/xml/secure/plist.php?ch=7", category: "Ulusal" },
-{ name: "Qatar TV 1", url: "https://www.giniko.com/xml/secure/plist.php?ch=11", category: "Ulusal" },
-{ name: "Fashion TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=15", category: "Ulusal" },
-{ name: "RTS1", url: "https://www.giniko.com/xml/secure/plist.php?ch=20", category: "Ulusal" },
-{ name: "3ABN International", url: "https://www.giniko.com/xml/secure/plist.php?ch=23", category: "Ulusal" },
-{ name: "CNN International", url: "https://www.giniko.com/xml/secure/plist.php?ch=26", category: "Ulusal" },
-{ name: "BBC News", url: "https://www.giniko.com/xml/secure/plist.php?ch=27", category: "Ulusal" },
-{ name: "Rustavi2", url: "https://www.giniko.com/xml/secure/plist.php?ch=42", category: "Ulusal" },
-{ name: "BVN TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=43", category: "Ulusal" },
-{ name: "NOW - Backup", url: "https://www.giniko.com/xml/secure/plist.php?ch=47", category: "Ulusal" },
-{ name: "Iran National Revolution TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=48", category: "Ulusal" },
-{ name: "TRT Muzik", url: "https://www.giniko.com/xml/secure/plist.php?ch=49", category: "Ulusal" },
-{ name: "TRT Cocuk", url: "https://www.giniko.com/xml/secure/plist.php?ch=50", category: "Ulusal" },
-{ name: "TRT Turk", url: "https://www.giniko.com/xml/secure/plist.php?ch=51", category: "Ulusal" },
-{ name: "The Word Network", url: "https://www.giniko.com/xml/secure/plist.php?ch=58", category: "Ulusal" },
-{ name: "RTP Internacional (RTPi)", url: "https://www.giniko.com/xml/secure/plist.php?ch=63", category: "Ulusal" },
-{ name: "AZ TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=79", category: "Ulusal" },
-{ name: "Abu Dhabi Al Oula", url: "https://www.giniko.com/xml/secure/plist.php?ch=80", category: "Ulusal" },
-{ name: "Vox Africa", url: "https://www.giniko.com/xml/secure/plist.php?ch=81", category: "Ulusal" },
-{ name: "Star TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=83", category: "Ulusal" },
-{ name: "KRAL POP TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=84", category: "Ulusal" },
-{ name: "1st TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=87", category: "Ulusal" },
-{ name: "Imedi TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=90", category: "Ulusal" },
-{ name: "France 24 (English)", url: "https://www.giniko.com/xml/secure/plist.php?ch=93", category: "Ulusal" },
-{ name: "France 24 (French)", url: "https://www.giniko.com/xml/secure/plist.php?ch=94", category: "Ulusal" },
-{ name: "Miami TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=95", category: "Ulusal" },
-{ name: "Show TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=96", category: "Ulusal" },
-{ name: "CNN Turk", url: "https://www.giniko.com/xml/secure/plist.php?ch=97", category: "Ulusal" },
-{ name: "ATV", url: "https://www.giniko.com/xml/secure/plist.php?ch=98", category: "Ulusal" },
-{ name: "Adjara TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=100", category: "Ulusal" },
-{ name: "Press TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=102", category: "Ulusal" },
-{ name: "KurdSat", url: "https://www.giniko.com/xml/secure/plist.php?ch=104", category: "Ulusal" },
-{ name: "Daystar", url: "https://www.giniko.com/xml/secure/plist.php?ch=109", category: "Ulusal" },
-{ name: "Kentron TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=110", category: "Ulusal" },
-{ name: "Angel TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=114", category: "Ulusal" },
-{ name: "NTV", url: "https://www.giniko.com/xml/secure/plist.php?ch=131", category: "Ulusal" },
-{ name: "Syria TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=145", category: "Ulusal" },
-{ name: "GDS TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=157", category: "Ulusal" },
-{ name: "CGTN Documentary", url: "https://www.giniko.com/xml/secure/plist.php?ch=161", category: "Ulusal" },
-{ name: "Euro D TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=164", category: "Ulusal" },
-{ name: "Power TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=165", category: "Ulusal" },
-{ name: "Number 1 Turk", url: "https://www.giniko.com/xml/secure/plist.php?ch=172", category: "Ulusal" },
-{ name: "tv2", url: "https://www.giniko.com/xml/secure/plist.php?ch=173", category: "Ulusal" },
-{ name: "Sharjah TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=183", category: "Ulusal" },
-{ name: "Oman TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=184", category: "Ulusal" },
-{ name: "Libya Al Wataniya", url: "https://www.giniko.com/xml/secure/plist.php?ch=185", category: "Ulusal" },
-{ name: "Jordan TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=186", category: "Ulusal" },
-{ name: "Sudan TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=187", category: "Ulusal" },
-{ name: "South Sudan TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=188", category: "Ulusal" },
-{ name: "BBC One", url: "https://www.giniko.com/xml/secure/plist.php?ch=189", category: "Ulusal" },
-{ name: "BBC Three", url: "https://www.giniko.com/xml/secure/plist.php?ch=191", category: "Ulusal" },
-{ name: "TFM", url: "https://www.giniko.com/xml/secure/plist.php?ch=192", category: "Ulusal" },
-{ name: "TRT Spor", url: "https://www.giniko.com/xml/secure/plist.php?ch=194", category: "Ulusal" },
-{ name: "TRT Haber", url: "https://www.giniko.com/xml/secure/plist.php?ch=196", category: "Ulusal" },
-{ name: "Vietnam Net Giniko", url: "https://www.giniko.com/xml/secure/plist.php?ch=197", category: "Ulusal" },
-{ name: "Kanal 7", url: "https://www.giniko.com/xml/secure/plist.php?ch=199", category: "Ulusal" },
-{ name: "BBC Persian", url: "https://www.giniko.com/xml/secure/plist.php?ch=205", category: "Ulusal" },
-{ name: "Yesilcam TV - 1", url: "https://www.giniko.com/xml/secure/plist.php?ch=207", category: "Ulusal" },
-{ name: "Altas Ordu TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=209", category: "Ulusal" },
-{ name: "Fenerbahce TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=210", category: "Ulusal" },
-{ name: "IRIB Varzesh", url: "https://www.giniko.com/xml/secure/plist.php?ch=211", category: "Ulusal" },
-{ name: "TV8", url: "https://www.giniko.com/xml/secure/plist.php?ch=213", category: "Ulusal" },
-{ name: "BBC World News", url: "https://www.giniko.com/xml/secure/plist.php?ch=216", category: "Ulusal" },
-{ name: "Bloomberg Europe", url: "https://www.giniko.com/xml/secure/plist.php?ch=217", category: "Ulusal" },
-{ name: "Obieqtivi TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=226", category: "Ulusal" },
-{ name: "Lider Haber", url: "https://www.giniko.com/xml/secure/plist.php?ch=228", category: "Ulusal" },
-{ name: "PMC TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=229", category: "Ulusal" },
-{ name: "Bengu Turk", url: "https://www.giniko.com/xml/secure/plist.php?ch=230", category: "Ulusal" },
-{ name: "Ulusal Kanal", url: "https://www.giniko.com/xml/secure/plist.php?ch=231", category: "Ulusal" },
-{ name: "Ahlulbayt TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=233", category: "Ulusal" },
-{ name: "TV 25", url: "https://www.giniko.com/xml/secure/plist.php?ch=234", category: "Ulusal" },
-{ name: "Impact TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=236", category: "Ulusal" },
-{ name: "Dunya TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=247", category: "Ulusal" },
-{ name: "Marao", url: "https://www.giniko.com/xml/secure/plist.php?ch=255", category: "Ulusal" },
-{ name: "Pars TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=262", category: "Ulusal" },
-{ name: "Iran TV Network", url: "https://www.giniko.com/xml/secure/plist.php?ch=263", category: "Ulusal" },
-{ name: "Armenia TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=266", category: "Ulusal" },
-{ name: "Royal TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=267", category: "Ulusal" },
-{ name: "Gem TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=268", category: "Ulusal" },
-{ name: "Abu Dhabi Sport 1", url: "https://www.giniko.com/xml/secure/plist.php?ch=269", category: "Ulusal" },
-{ name: "Dubai TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=270", category: "Ulusal" },
-{ name: "Sky News Arabia", url: "https://www.giniko.com/xml/secure/plist.php?ch=271", category: "Ulusal" },
-{ name: "TOLO News", url: "https://www.giniko.com/xml/secure/plist.php?ch=272", category: "Ulusal" },
-{ name: "Comedy Channel", url: "https://www.giniko.com/xml/secure/plist.php?ch=276", category: "Ulusal" },
-{ name: "Lemar TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=281", category: "Ulusal" },
-{ name: "Divine TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=286", category: "Ulusal" },
-{ name: "Bible Explorations", url: "https://www.giniko.com/xml/secure/plist.php?ch=287", category: "Ulusal" },
-{ name: "Begum TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=288", category: "Ulusal" },
-{ name: "Smile of a Child", url: "https://www.giniko.com/xml/secure/plist.php?ch=289", category: "Ulusal" },
-{ name: "Salaam TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=292", category: "Ulusal" },
-{ name: "TBN TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=301", category: "Ulusal" },
-{ name: "Alkarma TV North America", url: "https://www.giniko.com/xml/secure/plist.php?ch=306", category: "Ulusal" },
-{ name: "1TV Afghanistan", url: "https://www.giniko.com/xml/secure/plist.php?ch=307", category: "Ulusal" },
-{ name: "ATN News", url: "https://www.giniko.com/xml/secure/plist.php?ch=310", category: "Ulusal" },
-{ name: "iFilm Farsi", url: "https://www.giniko.com/xml/secure/plist.php?ch=313", category: "Ulusal" },
-{ name: "Saudi Sunnah", url: "https://www.giniko.com/xml/secure/plist.php?ch=326", category: "Ulusal" },
-{ name: "Al Quran Al Kareem", url: "https://www.giniko.com/xml/secure/plist.php?ch=327", category: "Ulusal" },
-{ name: "TV2 Algeria TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=328", category: "Ulusal" },
-{ name: "EBS TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=329", category: "Ulusal" },
-{ name: "Beyaz TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=346", category: "Ulusal" },
-{ name: "Zhwandoon TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=349", category: "Ulusal" },
-{ name: "Iran Republic TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=351", category: "Ulusal" },
-{ name: "Faza TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=366", category: "Ulusal" },
-{ name: "EWTN Catholic TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=370", category: "Ulusal" },
-{ name: "IRIB 1-moved", url: "https://www.giniko.com/xml/secure/plist.php?ch=372", category: "Ulusal" },
-{ name: "IRIB 2-moved", url: "https://www.giniko.com/xml/secure/plist.php?ch=373", category: "Ulusal" },
-{ name: "IRIB 4-moved", url: "https://www.giniko.com/xml/secure/plist.php?ch=375", category: "Ulusal" },
-{ name: "IRIB 5-moved", url: "https://www.giniko.com/xml/secure/plist.php?ch=376", category: "Ulusal" },
-{ name: "Shamshad TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=379", category: "Ulusal" },
-{ name: "IRIB Nasim", url: "https://www.giniko.com/xml/secure/plist.php?ch=380", category: "Ulusal" },
-{ name: "IRIB Amoozesh", url: "https://www.giniko.com/xml/secure/plist.php?ch=381", category: "Ulusal" },
-{ name: "IRIB Ofogh", url: "https://www.giniko.com/xml/secure/plist.php?ch=382", category: "Ulusal" },
-{ name: "Al Maghribia", url: "https://www.giniko.com/xml/secure/plist.php?ch=386", category: "Ulusal" },
-{ name: "RTA Sports", url: "https://www.giniko.com/xml/secure/plist.php?ch=387", category: "Ulusal" },
-{ name: "RTA Mili TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=388", category: "Ulusal" },
-{ name: "A Spor", url: "https://www.giniko.com/xml/secure/plist.php?ch=390", category: "Ulusal" },
-{ name: "Sozcu TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=392", category: "Ulusal" },
-{ name: "1 HD", url: "https://www.giniko.com/xml/secure/plist.php?ch=393", category: "Ulusal" },
-{ name: "A Haber", url: "https://www.giniko.com/xml/secure/plist.php?ch=394", category: "Ulusal" },
-{ name: "IRIB Mostanad", url: "https://www.giniko.com/xml/secure/plist.php?ch=397", category: "Ulusal" },
-{ name: "IRIB Pooya", url: "https://www.giniko.com/xml/secure/plist.php?ch=398", category: "Ulusal" },
-{ name: "IRIB Salamat", url: "https://www.giniko.com/xml/secure/plist.php?ch=399", category: "Ulusal" },
-{ name: "Universal Somali TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=400", category: "Ulusal" },
-{ name: "minika COCUK", url: "https://www.giniko.com/xml/secure/plist.php?ch=404", category: "Ulusal" },
-{ name: "minika GO", url: "https://www.giniko.com/xml/secure/plist.php?ch=405", category: "Ulusal" },
-{ name: "CBC TV Azerbaijan", url: "https://www.giniko.com/xml/secure/plist.php?ch=406", category: "Ulusal" },
-{ name: "Noor TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=414", category: "Ulusal" },
-{ name: "Arezo TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=440", category: "Ulusal" },
-{ name: "TRT1 - HD", url: "https://www.giniko.com/xml/secure/plist.php?ch=442", category: "Ulusal" },
-{ name: "IRIB 1", url: "https://www.giniko.com/xml/secure/plist.php?ch=446", category: "Ulusal" },
-{ name: "IRINN TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=448", category: "Ulusal" },
-{ name: "Fox 5", url: "https://www.giniko.com/xml/secure/plist.php?ch=449", category: "Ulusal" },
-{ name: "NBC", url: "https://www.giniko.com/xml/secure/plist.php?ch=450", category: "Ulusal" },
-{ name: "ABC", url: "https://www.giniko.com/xml/secure/plist.php?ch=451", category: "Ulusal" },
-{ name: "CBS", url: "https://www.giniko.com/xml/secure/plist.php?ch=452", category: "Ulusal" },
-{ name: "IRIB 2", url: "https://www.giniko.com/xml/secure/plist.php?ch=453", category: "Ulusal" },
-{ name: "Peachtree TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=454", category: "Ulusal" },
-{ name: "Zarin TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=455", category: "Ulusal" },
-{ name: "Payam Javan TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=456", category: "Ulusal" },
-{ name: "IRIB 3", url: "https://www.giniko.com/xml/secure/plist.php?ch=458", category: "Ulusal" },
-{ name: "TRT World", url: "https://www.giniko.com/xml/secure/plist.php?ch=460", category: "Ulusal" },
-{ name: "Al Rasheed TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=478", category: "Ulusal" },
-{ name: "Ten TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=479", category: "Ulusal" },
-{ name: "Aflam TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=480", category: "Ulusal" },
-{ name: "KSA Sports 1", url: "https://www.giniko.com/xml/secure/plist.php?ch=481", category: "Ulusal" },
-{ name: "El Mehwar TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=486", category: "Ulusal" },
-{ name: "iFilm 2 Farsi", url: "https://www.giniko.com/xml/secure/plist.php?ch=487", category: "Ulusal" },
-{ name: "ON Drama", url: "https://www.giniko.com/xml/secure/plist.php?ch=488", category: "Ulusal" },
-{ name: "2M Monde - HD", url: "https://www.giniko.com/xml/secure/plist.php?ch=490", category: "Ulusal" },
-{ name: "Grand Cinema", url: "https://www.giniko.com/xml/secure/plist.php?ch=493", category: "Ulusal" },
-{ name: "Shoghakat TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=494", category: "Ulusal" },
-{ name: "Kalemeh TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=497", category: "Ulusal" },
-{ name: "TV6 Algeria", url: "https://www.giniko.com/xml/secure/plist.php?ch=500", category: "Ulusal" },
-{ name: "5 HD", url: "https://www.giniko.com/xml/secure/plist.php?ch=501", category: "Ulusal" },
-{ name: "DMC Drama", url: "https://www.giniko.com/xml/secure/plist.php?ch=504", category: "Ulusal" },
-{ name: "Persiana Series", url: "https://www.giniko.com/xml/secure/plist.php?ch=506", category: "Ulusal" },
-{ name: "Carthage Plus TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=508", category: "Ulusal" },
-{ name: "Al Iraqiya TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=514", category: "Ulusal" },
-{ name: "Hum Pashto 1", url: "https://www.giniko.com/xml/secure/plist.php?ch=515", category: "Ulusal" },
-{ name: "Tamazight TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=517", category: "Ulusal" },
-{ name: "BBC News Dari/Pashto", url: "https://www.giniko.com/xml/secure/plist.php?ch=518", category: "Ulusal" },
-{ name: "Persiana Sports", url: "https://www.giniko.com/xml/secure/plist.php?ch=519", category: "Ulusal" },
-{ name: "Zee Alwan", url: "https://www.giniko.com/xml/secure/plist.php?ch=520", category: "Ulusal" },
-{ name: "TV4 Algeria Tamazight", url: "https://www.giniko.com/xml/secure/plist.php?ch=521", category: "Ulusal" },
-{ name: "CW HD", url: "https://www.giniko.com/xml/secure/plist.php?ch=523", category: "Ulusal" },
-{ name: "AMGA TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=524", category: "Ulusal" },
-{ name: "ON  E", url: "https://www.giniko.com/xml/secure/plist.php?ch=525", category: "Ulusal" },
-{ name: "PNC Drama", url: "https://www.giniko.com/xml/secure/plist.php?ch=526", category: "Ulusal" },
-{ name: "4 HD", url: "https://www.giniko.com/xml/secure/plist.php?ch=531", category: "Ulusal" },
-{ name: "Zee Plus (MBC) Iraq", url: "https://www.giniko.com/xml/secure/plist.php?ch=533", category: "Ulusal" },
-{ name: "Persiana Iranian", url: "https://www.giniko.com/xml/secure/plist.php?ch=534", category: "Ulusal" },
-{ name: "Echorouk News", url: "https://www.giniko.com/xml/secure/plist.php?ch=537", category: "Ulusal" },
-{ name: "Zee Aflam", url: "https://www.giniko.com/xml/secure/plist.php?ch=551", category: "Ulusal" },
-{ name: "Drama", url: "https://www.giniko.com/xml/secure/plist.php?ch=552", category: "Ulusal" },
-{ name: "VBS Television", url: "https://www.giniko.com/xml/secure/plist.php?ch=562", category: "Ulusal" },
-{ name: "Kavkasia TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=601", category: "Ulusal" },
-{ name: "TV Pirveli", url: "https://www.giniko.com/xml/secure/plist.php?ch=602", category: "Ulusal" },
-{ name: "Silk Universal", url: "https://www.giniko.com/xml/secure/plist.php?ch=603", category: "Ulusal" },
-{ name: "Kuwait TV 1", url: "https://www.giniko.com/xml/secure/plist.php?ch=604", category: "Ulusal" },
-{ name: "Al Sumeria TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=612", category: "Ulusal" },
-{ name: "Amu TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=637", category: "Ulusal" },
-{ name: "SBC TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=639", category: "Ulusal" },
-{ name: "TOLO HD", url: "https://www.giniko.com/xml/secure/plist.php?ch=647", category: "Ulusal" },
-{ name: "Tamadon", url: "https://www.giniko.com/xml/secure/plist.php?ch=649", category: "Ulusal" },
-{ name: "2 HD", url: "https://www.giniko.com/xml/secure/plist.php?ch=650", category: "Ulusal" },
-{ name: "3 HD", url: "https://www.giniko.com/xml/secure/plist.php?ch=651", category: "Ulusal" },
-{ name: "Esteqlal TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=654", category: "Ulusal" },
-{ name: "Le Sure Network", url: "https://www.giniko.com/xml/secure/plist.php?ch=657", category: "Ulusal" },
-{ name: "Action HD", url: "https://www.giniko.com/xml/secure/plist.php?ch=659", category: "Ulusal" },
-{ name: "Masr", url: "https://www.giniko.com/xml/secure/plist.php?ch=661", category: "Ulusal" },
-{ name: "EuroNews - English", url: "https://www.giniko.com/xml/secure/plist.php?ch=675", category: "Ulusal" },
-{ name: "Radio Farda", url: "https://www.giniko.com/xml/secure/plist.php?ch=676", category: "Ulusal" },
-{ name: "EuroStar", url: "https://www.giniko.com/xml/secure/plist.php?ch=680", category: "Ulusal" },
-{ name: "TRT Arapca", url: "https://www.giniko.com/xml/secure/plist.php?ch=684", category: "Ulusal" },
-{ name: "TRT Avaz", url: "https://www.giniko.com/xml/secure/plist.php?ch=685", category: "Ulusal" },
-{ name: "TRT Kurdi", url: "https://www.giniko.com/xml/secure/plist.php?ch=686", category: "Ulusal" },
-{ name: "TRT Belgesel", url: "https://www.giniko.com/xml/secure/plist.php?ch=687", category: "Ulusal" },
-{ name: "Diyanet TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=688", category: "Ulusal" },
-{ name: "GEM River", url: "https://www.giniko.com/xml/secure/plist.php?ch=689", category: "Ulusal" },
-{ name: "Kentron TV.", url: "https://www.giniko.com/xml/secure/plist.php?ch=690", category: "Ulusal" },
-{ name: "SKY 360", url: "https://www.giniko.com/xml/secure/plist.php?ch=693", category: "Ulusal" },
-{ name: "Haber Turk", url: "https://www.giniko.com/xml/secure/plist.php?ch=694", category: "Ulusal" },
-{ name: "TGRT EU", url: "https://www.giniko.com/xml/secure/plist.php?ch=696", category: "Ulusal" },
-{ name: "TGRT Haber", url: "https://www.giniko.com/xml/secure/plist.php?ch=697", category: "Ulusal" },
-{ name: "TGRT Belgesel", url: "https://www.giniko.com/xml/secure/plist.php?ch=698", category: "Ulusal" },
-{ name: "ATV Avrupa", url: "https://www.giniko.com/xml/secure/plist.php?ch=699", category: "Ulusal" },
-{ name: "ATV AZAD", url: "https://www.giniko.com/xml/secure/plist.php?ch=701", category: "Ulusal" },
-{ name: "IRIB 5", url: "https://www.giniko.com/xml/secure/plist.php?ch=731", category: "Ulusal" },
-{ name: "Tele Liban", url: "https://www.giniko.com/xml/secure/plist.php?ch=737", category: "Ulusal" },
-{ name: "CBC Drama", url: "https://www.giniko.com/xml/secure/plist.php?ch=739", category: "Ulusal" },
-{ name: "Persiana HD", url: "https://www.giniko.com/xml/secure/plist.php?ch=740", category: "Ulusal" },
-{ name: "Al Kahera Wal Nas", url: "https://www.giniko.com/xml/secure/plist.php?ch=741", category: "Ulusal" },
-{ name: "Tunisna TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=742", category: "Ulusal" },
-{ name: "OTV Lebanon", url: "https://www.giniko.com/xml/secure/plist.php?ch=744", category: "Ulusal" },
-{ name: "Al Hayah Drama", url: "https://www.giniko.com/xml/secure/plist.php?ch=747", category: "Ulusal" },
-{ name: "MTV Lebanon", url: "https://www.giniko.com/xml/secure/plist.php?ch=749", category: "Ulusal" },
-{ name: "CNBC", url: "https://www.giniko.com/xml/secure/plist.php?ch=754", category: "Ulusal" },
-{ name: "ARTN Shant", url: "https://www.giniko.com/xml/secure/plist.php?ch=755", category: "Ulusal" },
-{ name: "TV8.5", url: "https://www.giniko.com/xml/secure/plist.php?ch=759", category: "Ulusal" },
-{ name: "KurdMax", url: "https://www.giniko.com/xml/secure/plist.php?ch=761", category: "Ulusal" },
-{ name: "Bollywood", url: "https://www.giniko.com/xml/secure/plist.php?ch=763", category: "Ulusal" },
-{ name: "KSA Sports 2", url: "https://www.giniko.com/xml/secure/plist.php?ch=765", category: "Ulusal" },
-{ name: "IRIB Omid", url: "https://www.giniko.com/xml/secure/plist.php?ch=766", category: "Ulusal" },
-{ name: "Attessia TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=772", category: "Ulusal" },
-{ name: "Al Araby TV 2", url: "https://www.giniko.com/xml/secure/plist.php?ch=773", category: "Ulusal" },
-{ name: "DMC", url: "https://www.giniko.com/xml/secure/plist.php?ch=774", category: "Ulusal" },
-{ name: "IRIB 4", url: "https://www.giniko.com/xml/secure/plist.php?ch=775", category: "Ulusal" },
-{ name: "Khatereh TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=779", category: "Ulusal" },
-{ name: "USArmenia TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=781", category: "Ulusal" },
-{ name: "Kanal Jadid", url: "https://www.giniko.com/xml/secure/plist.php?ch=783", category: "Ulusal" },
-{ name: "Bi Kanal", url: "https://www.giniko.com/xml/secure/plist.php?ch=784", category: "Ulusal" },
-{ name: "IRIB Varzesh - HD", url: "https://www.giniko.com/xml/secure/plist.php?ch=785", category: "Ulusal" },
-{ name: "Varzish TV Tajikistan", url: "https://www.giniko.com/xml/secure/plist.php?ch=786", category: "Ulusal" },
-{ name: "MTC TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=841", category: "Ulusal" },
-{ name: "ARB TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=844", category: "Ulusal" },
-{ name: "Hod Hod TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=845", category: "Ulusal" },
-{ name: "FX Cartoon", url: "https://www.giniko.com/xml/secure/plist.php?ch=847", category: "Ulusal" },
-{ name: "Nour TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=855", category: "Ulusal" },
-{ name: "4U TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=864", category: "Ulusal" },
-{ name: "LBC International", url: "https://www.giniko.com/xml/secure/plist.php?ch=865", category: "Ulusal" },
-{ name: "IRIB Namayesh", url: "https://www.giniko.com/xml/secure/plist.php?ch=866", category: "Ulusal" },
-{ name: "ON Time Sports 2", url: "https://www.giniko.com/xml/secure/plist.php?ch=867", category: "Ulusal" },
-{ name: "Al Rabiaa TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=868", category: "Ulusal" },
-{ name: "Tele Maroc", url: "https://www.giniko.com/xml/secure/plist.php?ch=871", category: "Ulusal" },
-{ name: "Palestine TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=872", category: "Ulusal" },
-{ name: "Dubai One", url: "https://www.giniko.com/xml/secure/plist.php?ch=874", category: "Ulusal" },
-{ name: "Arabica TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=876", category: "Ulusal" },
-{ name: "Alkass One", url: "https://www.giniko.com/xml/secure/plist.php?ch=877", category: "Ulusal" },
-{ name: "Echorouk TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=878", category: "Ulusal" },
-{ name: "IRIB Tamasha", url: "https://www.giniko.com/xml/secure/plist.php?ch=883", category: "Ulusal" },
-{ name: "KSA Sports 3", url: "https://www.giniko.com/xml/secure/plist.php?ch=885", category: "Ulusal" },
-{ name: "Rotana LBC TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=887", category: "Ulusal" },
-{ name: "IRIB 3 HD", url: "https://www.giniko.com/xml/secure/plist.php?ch=900", category: "Ulusal" },
-{ name: "Yemen Shabab TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=901", category: "Ulusal" },
-{ name: "Roya TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=907", category: "Ulusal" },
-{ name: "Kanal 24", url: "https://www.giniko.com/xml/secure/plist.php?ch=913", category: "Ulusal" },
-{ name: "Gem Rubix", url: "https://www.giniko.com/xml/secure/plist.php?ch=914", category: "Ulusal" },
-{ name: "TRT Spor - Backup", url: "https://www.giniko.com/xml/secure/plist.php?ch=917", category: "Ulusal" },
-{ name: "Syria TV2 - Al-Thania", url: "https://www.giniko.com/xml/secure/plist.php?ch=918", category: "Ulusal" },
-{ name: "Oxir TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=919", category: "Ulusal" },
-{ name: "Alrai TV Kuwait", url: "https://www.giniko.com/xml/secure/plist.php?ch=920", category: "Ulusal" },
-{ name: "Vietoday Television", url: "https://www.giniko.com/xml/secure/plist.php?ch=921", category: "Ulusal" },
-{ name: "Saigon TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=922", category: "Ulusal" },
-{ name: "VSTV", url: "https://www.giniko.com/xml/secure/plist.php?ch=923", category: "Ulusal" },
-{ name: "ON Film", url: "https://www.giniko.com/xml/secure/plist.php?ch=924", category: "Ulusal" },
-{ name: "ON biz", url: "https://www.giniko.com/xml/secure/plist.php?ch=925", category: "Ulusal" },
-{ name: "E channel", url: "https://www.giniko.com/xml/secure/plist.php?ch=926", category: "Ulusal" },
-{ name: "On Football", url: "https://www.giniko.com/xml/secure/plist.php?ch=932", category: "Ulusal" },
-{ name: "Pamir TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=937", category: "Ulusal" },
-{ name: "Persiana Turkiye", url: "https://www.giniko.com/xml/secure/plist.php?ch=938", category: "Ulusal" },
-{ name: "Datis TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=939", category: "Ulusal" },
-{ name: "Persiana Comedy", url: "https://www.giniko.com/xml/secure/plist.php?ch=940", category: "Ulusal" },
-{ name: "Persiana Junior", url: "https://www.giniko.com/xml/secure/plist.php?ch=941", category: "Ulusal" },
-{ name: "GEM Series", url: "https://www.giniko.com/xml/secure/plist.php?ch=943", category: "Ulusal" },
-{ name: "beIN Sports Haber", url: "https://www.giniko.com/xml/secure/plist.php?ch=944", category: "Ulusal" },
-{ name: "A2", url: "https://www.giniko.com/xml/secure/plist.php?ch=946", category: "Ulusal" },
-{ name: "Deutsche Welle News - EN", url: "https://www.giniko.com/xml/secure/plist.php?ch=948", category: "Ulusal" },
-{ name: "Sahar Afghanistan", url: "https://www.giniko.com/xml/secure/plist.php?ch=950", category: "Ulusal" },
-{ name: "Rotana Cinema Egypt", url: "https://www.giniko.com/xml/secure/plist.php?ch=954", category: "Ulusal" },
-{ name: "MK Haber", url: "https://www.giniko.com/xml/secure/plist.php?ch=959", category: "Ulusal" },
-{ name: "CCTV-4", url: "https://www.giniko.com/xml/secure/plist.php?ch=960", category: "Ulusal" },
-{ name: "Iran E Farda", url: "https://www.giniko.com/xml/secure/plist.php?ch=968", category: "Ulusal" },
-{ name: "RTI1", url: "https://www.giniko.com/xml/secure/plist.php?ch=971", category: "Ulusal" },
-{ name: "Childrens BBC - CBBC", url: "https://www.giniko.com/xml/secure/plist.php?ch=974", category: "Ulusal" },
-{ name: "News Net", url: "https://www.giniko.com/xml/secure/plist.php?ch=977", category: "Ulusal" },
-{ name: "Sat7 Arabic", url: "https://www.giniko.com/xml/secure/plist.php?ch=994", category: "Ulusal" },
-{ name: "Sat7 Kids", url: "https://www.giniko.com/xml/secure/plist.php?ch=996", category: "Ulusal" },
-{ name: "TV100", url: "https://www.giniko.com/xml/secure/plist.php?ch=1005", category: "Ulusal" },
-{ name: "Sahar International", url: "https://www.giniko.com/xml/secure/plist.php?ch=1010", category: "Ulusal" },
-{ name: "AVA Family", url: "https://www.giniko.com/xml/secure/plist.php?ch=1011", category: "Ulusal" },
-{ name: "AVA Series", url: "https://www.giniko.com/xml/secure/plist.php?ch=1012", category: "Ulusal" },
-{ name: "BBC Arabic", url: "https://www.giniko.com/xml/secure/plist.php?ch=1026", category: "Ulusal" },
-{ name: "TV Formula", url: "https://www.giniko.com/xml/secure/plist.php?ch=1027", category: "Ulusal" },
-{ name: "Hispan TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1028", category: "Ulusal" },
-{ name: "Komala TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1029", category: "Ulusal" },
-{ name: "TRT 1 HD", url: "https://www.giniko.com/xml/secure/plist.php?ch=1031", category: "Ulusal" },
-{ name: "Rotana Comedy", url: "https://www.giniko.com/xml/secure/plist.php?ch=1035", category: "Ulusal" },
-{ name: "TRT Spor Yildiz", url: "https://www.giniko.com/xml/secure/plist.php?ch=1036", category: "Ulusal" },
-{ name: "Nago TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1037", category: "Ulusal" },
-{ name: "TIN TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1040", category: "Ulusal" },
-{ name: "TV8 Int", url: "https://www.giniko.com/xml/secure/plist.php?ch=1045", category: "Ulusal" },
-{ name: "Rotana Drama", url: "https://www.giniko.com/xml/secure/plist.php?ch=1051", category: "Ulusal" },
-{ name: "ON Time Sports 1", url: "https://www.giniko.com/xml/secure/plist.php?ch=1058", category: "Ulusal" },
-{ name: "Abu Dhabi TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1075", category: "Ulusal" },
-{ name: "Rotana Khalija Gulf", url: "https://www.giniko.com/xml/secure/plist.php?ch=1092", category: "Ulusal" },
-{ name: "Haber Global", url: "https://www.giniko.com/xml/secure/plist.php?ch=1094", category: "Ulusal" },
-{ name: "El Watania 1", url: "https://www.giniko.com/xml/secure/plist.php?ch=1103", category: "Ulusal" },
-{ name: "Rotana Cinema KSA", url: "https://www.giniko.com/xml/secure/plist.php?ch=1108", category: "Ulusal" },
-{ name: "KRT Kultur TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1112", category: "Ulusal" },
-{ name: "Kibris TV2020", url: "https://www.giniko.com/xml/secure/plist.php?ch=1113", category: "Ulusal" },
-{ name: "Kibris Kanal Sim", url: "https://www.giniko.com/xml/secure/plist.php?ch=1114", category: "Ulusal" },
-{ name: "Kibris Genc TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1115", category: "Ulusal" },
-{ name: "Kanal D", url: "https://www.giniko.com/xml/secure/plist.php?ch=1116", category: "Ulusal" },
-{ name: "Star TV - Backup", url: "https://www.giniko.com/xml/secure/plist.php?ch=1124", category: "Ulusal" },
-{ name: "ATV - Backup", url: "https://www.giniko.com/xml/secure/plist.php?ch=1125", category: "Ulusal" },
-{ name: "TV8 - Backup", url: "https://www.giniko.com/xml/secure/plist.php?ch=1126", category: "Ulusal" },
-{ name: "Show TV - Backup", url: "https://www.giniko.com/xml/secure/plist.php?ch=1127", category: "Ulusal" },
-{ name: "Euro D - Backup", url: "https://www.giniko.com/xml/secure/plist.php?ch=1128", category: "Ulusal" },
-{ name: "TRT 1 - Backup", url: "https://www.giniko.com/xml/secure/plist.php?ch=1129", category: "Ulusal" },
-{ name: "Beyaz TV - Backup", url: "https://www.giniko.com/xml/secure/plist.php?ch=1130", category: "Ulusal" },
-{ name: "TV8 Int - Backup", url: "https://www.giniko.com/xml/secure/plist.php?ch=1132", category: "Ulusal" },
-{ name: "NTV - Backup", url: "https://www.giniko.com/xml/secure/plist.php?ch=1133", category: "Ulusal" },
-{ name: "A Haber - Backup", url: "https://www.giniko.com/xml/secure/plist.php?ch=1134", category: "Ulusal" },
-{ name: "Halk TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1135", category: "Ulusal" },
-{ name: "CNN Turk - Backup", url: "https://www.giniko.com/xml/secure/plist.php?ch=1136", category: "Ulusal" },
-{ name: "Haber Turk - Backup", url: "https://www.giniko.com/xml/secure/plist.php?ch=1137", category: "Ulusal" },
-{ name: "A Spor - Backup", url: "https://www.giniko.com/xml/secure/plist.php?ch=1139", category: "Ulusal" },
-{ name: "Iran International", url: "https://www.giniko.com/xml/secure/plist.php?ch=1148", category: "Ulusal" },
-{ name: "Kibris TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1150", category: "Ulusal" },
-{ name: "Kibris Ada TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1151", category: "Ulusal" },
-{ name: "Kibris Kanal T", url: "https://www.giniko.com/xml/secure/plist.php?ch=1152", category: "Ulusal" },
-{ name: "POSI TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1154", category: "Ulusal" },
-{ name: "Super RTL", url: "https://www.giniko.com/xml/secure/plist.php?ch=1156", category: "Ulusal" },
-{ name: "TRT Spor 3", url: "https://www.giniko.com/xml/secure/plist.php?ch=1161", category: "Ulusal" },
-{ name: "Sharq Global News", url: "https://www.giniko.com/xml/secure/plist.php?ch=1162", category: "Ulusal" },
-{ name: "Payam E Afghan TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1165", category: "Ulusal" },
-{ name: "PBC Tapesh", url: "https://www.giniko.com/xml/secure/plist.php?ch=1177", category: "Ulusal" },
-{ name: "iFilm English", url: "https://www.giniko.com/xml/secure/plist.php?ch=1178", category: "Ulusal" },
-{ name: "Yesilcam TV - 2", url: "https://www.giniko.com/xml/secure/plist.php?ch=1215", category: "Ulusal" },
-{ name: "Yesilcam TV - 3", url: "https://www.giniko.com/xml/secure/plist.php?ch=1216", category: "Ulusal" },
-{ name: "Sinema Turk 1", url: "https://www.giniko.com/xml/secure/plist.php?ch=1217", category: "Ulusal" },
-{ name: "Sinema Turk 2", url: "https://www.giniko.com/xml/secure/plist.php?ch=1218", category: "Ulusal" },
-{ name: "Sinema Turk 3", url: "https://www.giniko.com/xml/secure/plist.php?ch=1219", category: "Ulusal" },
-{ name: "POS TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1225", category: "Ulusal" },
-{ name: "MBC Persia", url: "https://www.giniko.com/xml/secure/plist.php?ch=1235", category: "Ulusal" },
-{ name: "Yerkir Media TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1276", category: "Ulusal" },
-{ name: "AABC TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1280", category: "Ulusal" },
-{ name: "NOW", url: "https://www.giniko.com/xml/secure/plist.php?ch=1301", category: "Ulusal" },
-{ name: "Lana TV (LTV)", url: "https://www.giniko.com/xml/secure/plist.php?ch=1321", category: "Ulusal" },
-{ name: "HayTV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1332", category: "Ulusal" },
-{ name: "Flash TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1334", category: "Ulusal" },
-{ name: "Afghanistan International", url: "https://www.giniko.com/xml/secure/plist.php?ch=1336", category: "Ulusal" },
-{ name: "VOA Pashto TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1337", category: "Ulusal" },
-{ name: "Kanal D - Backup", url: "https://www.giniko.com/xml/secure/plist.php?ch=1338", category: "Ulusal" },
-{ name: "Rana TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1340", category: "Ulusal" },
-{ name: "AF Sports", url: "https://www.giniko.com/xml/secure/plist.php?ch=1343", category: "Ulusal" },
-{ name: "Sada E Haq TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1345", category: "Ulusal" },
-{ name: "Ariana TV USA", url: "https://www.giniko.com/xml/secure/plist.php?ch=1346", category: "Ulusal" },
-{ name: "Afghan Theatre", url: "https://www.giniko.com/xml/secure/plist.php?ch=1347", category: "Ulusal" },
-{ name: "ON Time Sports 3 +", url: "https://www.giniko.com/xml/secure/plist.php?ch=1354", category: "Ulusal" },
-{ name: "Huda TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1375", category: "Ulusal" },
-{ name: "Koogi TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1376", category: "Ulusal" },
-{ name: "LGF Talk TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1384", category: "Ulusal" },
-{ name: "1+1", url: "https://www.giniko.com/xml/secure/plist.php?ch=1391", category: "Ulusal" },
-{ name: "Al Aoula Maroc", url: "https://www.giniko.com/xml/secure/plist.php?ch=1407", category: "Ulusal" },
-{ name: "Wasat TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1415", category: "Ulusal" },
-{ name: "Azeri Sport", url: "https://www.giniko.com/xml/secure/plist.php?ch=1416", category: "Ulusal" },
-{ name: "Sat7 Turk", url: "https://www.giniko.com/xml/secure/plist.php?ch=1419", category: "Ulusal" },
-{ name: "TRT1", url: "https://www.giniko.com/xml/secure/plist.php?ch=1422", category: "Ulusal" },
-{ name: "LoveWorld India", url: "https://www.giniko.com/xml/secure/plist.php?ch=1424", category: "Ulusal" },
-{ name: "Kanal 7 TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1429", category: "Ulusal" },
-{ name: "TRT Spor HD", url: "https://www.giniko.com/xml/secure/plist.php?ch=1431", category: "Ulusal" },
-{ name: "KC2", url: "https://www.giniko.com/xml/secure/plist.php?ch=1441", category: "Ulusal" },
-{ name: "Solh Sports", url: "https://www.giniko.com/xml/secure/plist.php?ch=1448", category: "Ulusal" },
-{ name: "VOA Farsi", url: "https://www.giniko.com/xml/secure/plist.php?ch=1449", category: "Ulusal" },
-{ name: "Iran International TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1450", category: "Ulusal" },
-{ name: "Absolute Reality TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1452", category: "Ulusal" },
-{ name: "Krone HIT", url: "https://www.giniko.com/xml/secure/plist.php?ch=1455", category: "Ulusal" },
-{ name: "Young Hollywood", url: "https://www.giniko.com/xml/secure/plist.php?ch=1463", category: "Ulusal" },
-{ name: "Classic Cinema TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1473", category: "Ulusal" },
-{ name: "i24", url: "https://www.giniko.com/xml/secure/plist.php?ch=1483", category: "Ulusal" },
-{ name: "BX1", url: "https://www.giniko.com/xml/secure/plist.php?ch=1486", category: "Ulusal" },
-{ name: "EITB BASQUE", url: "https://www.giniko.com/xml/secure/plist.php?ch=1495", category: "Ulusal" },
-{ name: "ESPERANZA TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1496", category: "Ulusal" },
-{ name: "MIAMI TV LATINO", url: "https://www.giniko.com/xml/secure/plist.php?ch=1498", category: "Ulusal" },
-{ name: "REAL MADRID TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1500", category: "Ulusal" },
-{ name: "AL HIWAR", url: "https://www.giniko.com/xml/secure/plist.php?ch=1504", category: "Ulusal" },
-{ name: "TBN Inspire", url: "https://www.giniko.com/xml/secure/plist.php?ch=1508", category: "Ulusal" },
-{ name: "Kanal 7 - Backup", url: "https://www.giniko.com/xml/secure/plist.php?ch=1511", category: "Ulusal" },
-{ name: "Freedom", url: "https://www.giniko.com/xml/secure/plist.php?ch=1515", category: "Ulusal" },
-{ name: "Palitra News", url: "https://www.giniko.com/xml/secure/plist.php?ch=1516", category: "Ulusal" },
-{ name: "Sky News International", url: "https://www.giniko.com/xml/secure/plist.php?ch=1518", category: "Ulusal" },
-{ name: "IRINN", url: "https://www.giniko.com/xml/secure/plist.php?ch=1521", category: "Ulusal" },
-{ name: "Current Time TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1524", category: "Ulusal" },
-{ name: "Village Cooking Channel", url: "https://www.giniko.com/xml/secure/plist.php?ch=1525", category: "Ulusal" },
-{ name: "Video Hub", url: "https://www.giniko.com/xml/secure/plist.php?ch=1526", category: "Ulusal" },
-{ name: "CNA News", url: "https://www.giniko.com/xml/secure/plist.php?ch=1533", category: "Ulusal" },
-{ name: "TDP (Spain)", url: "https://www.giniko.com/xml/secure/plist.php?ch=1537", category: "Ulusal" },
-{ name: "KTV 3 Sport (Kuwait)", url: "https://www.giniko.com/xml/secure/plist.php?ch=1541", category: "Ulusal" },
-{ name: "D2D TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1545", category: "Ulusal" },
-{ name: "Alkeraza TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1554", category: "Ulusal" },
-{ name: "30A TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1555", category: "Ulusal" },
-{ name: "Top Movies", url: "https://www.giniko.com/xml/secure/plist.php?ch=1557", category: "Ulusal" },
-{ name: "Indian music", url: "https://www.giniko.com/xml/secure/plist.php?ch=1559", category: "Ulusal" },
-{ name: "Kids TV Fun", url: "https://www.giniko.com/xml/secure/plist.php?ch=1560", category: "Ulusal" },
-{ name: "Reggaeton music", url: "https://www.giniko.com/xml/secure/plist.php?ch=1561", category: "Ulusal" },
-{ name: "Miami Swim Bikini", url: "https://www.giniko.com/xml/secure/plist.php?ch=1562", category: "Ulusal" },
-{ name: "K-Dance Vibes", url: "https://www.giniko.com/xml/secure/plist.php?ch=1571", category: "Ulusal" },
-{ name: "Hyper Groove", url: "https://www.giniko.com/xml/secure/plist.php?ch=1573", category: "Ulusal" },
-{ name: "Tulix Systems", url: "https://www.giniko.com/xml/secure/plist.php?ch=1580", category: "Ulusal" },
-{ name: "Pulse Radio", url: "https://www.giniko.com/xml/secure/plist.php?ch=1581", category: "Ulusal" },
-{ name: "GameScreen", url: "https://www.giniko.com/xml/secure/plist.php?ch=1602", category: "Ulusal" },
-{ name: "spoops", url: "https://www.giniko.com/xml/secure/plist.php?ch=1603", category: "Ulusal" },
-{ name: "PlayZone TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1604", category: "Ulusal" },
-{ name: "GlamAura", url: "https://www.giniko.com/xml/secure/plist.php?ch=1605", category: "Ulusal" },
-{ name: "Qartuli Pilmebi", url: "https://www.giniko.com/xml/secure/plist.php?ch=1606", category: "Ulusal" },
-{ name: "LearnHow TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1607", category: "Ulusal" },
-{ name: "Qartuli Simgerebi", url: "https://www.giniko.com/xml/secure/plist.php?ch=1609", category: "Ulusal" },
-{ name: "Romanian movies", url: "https://www.giniko.com/xml/secure/plist.php?ch=1610", category: "Ulusal" },
-{ name: "Vdokhnovlyaysya", url: "https://www.giniko.com/xml/secure/plist.php?ch=1611", category: "Ulusal" },
-{ name: "The Vibe Collective", url: "https://www.giniko.com/xml/secure/plist.php?ch=1613", category: "Ulusal" },
-{ name: "Film Frontier", url: "https://www.giniko.com/xml/secure/plist.php?ch=1615", category: "Ulusal" },
-{ name: "Pilmebi HD", url: "https://www.giniko.com/xml/secure/plist.php?ch=1616", category: "Ulusal" },
-{ name: "EchoBeat", url: "https://www.giniko.com/xml/secure/plist.php?ch=1617", category: "Ulusal" },
-{ name: "Sinema 360", url: "https://www.giniko.com/xml/secure/plist.php?ch=1619", category: "Ulusal" },
-{ name: "FlexShow", url: "https://www.giniko.com/xml/secure/plist.php?ch=1624", category: "Ulusal" },
-{ name: "Couture Chronicles", url: "https://www.giniko.com/xml/secure/plist.php?ch=1625", category: "Ulusal" },
-{ name: "Masha and bear", url: "https://www.giniko.com/xml/secure/plist.php?ch=1626", category: "Ulusal" },
-{ name: "Detskiy Mult", url: "https://www.giniko.com/xml/secure/plist.php?ch=1627", category: "Ulusal" },
-{ name: "Globus TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1628", category: "Ulusal" },
-{ name: "Novyy Vek", url: "https://www.giniko.com/xml/secure/plist.php?ch=1629", category: "Ulusal" },
-{ name: "Faith in Motion", url: "https://www.giniko.com/xml/secure/plist.php?ch=1634", category: "Ulusal" },
-{ name: "Nostalgiya", url: "https://www.giniko.com/xml/secure/plist.php?ch=1659", category: "Ulusal" },
-{ name: "Kino Laboratoriya", url: "https://www.giniko.com/xml/secure/plist.php?ch=1660", category: "Ulusal" },
-{ name: "FilmManiya", url: "https://www.giniko.com/xml/secure/plist.php?ch=1661", category: "Ulusal" },
-{ name: "KinoPalitra", url: "https://www.giniko.com/xml/secure/plist.php?ch=1662", category: "Ulusal" },
-{ name: "LentaKino", url: "https://www.giniko.com/xml/secure/plist.php?ch=1663", category: "Ulusal" },
-{ name: "Zvezdnaya Lenta", url: "https://www.giniko.com/xml/secure/plist.php?ch=1664", category: "Ulusal" },
-{ name: "FlareTV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1667", category: "Ulusal" },
-{ name: "PulseStream", url: "https://www.giniko.com/xml/secure/plist.php?ch=1668", category: "Ulusal" },
-{ name: "RogerWaters", url: "https://www.giniko.com/xml/secure/plist.php?ch=1669", category: "Ulusal" },
-{ name: "MtkvariChannel", url: "https://www.giniko.com/xml/secure/plist.php?ch=1671", category: "Ulusal" },
-{ name: "KartuliBox", url: "https://www.giniko.com/xml/secure/plist.php?ch=1672", category: "Ulusal" },
-{ name: "SSAFilm", url: "https://www.giniko.com/xml/secure/plist.php?ch=1673", category: "Ulusal" },
-{ name: "Rvisionclassic", url: "https://www.giniko.com/xml/secure/plist.php?ch=1675", category: "Ulusal" },
-{ name: "QuirkBox", url: "https://www.giniko.com/xml/secure/plist.php?ch=1677", category: "Ulusal" },
-{ name: "VibeSphere", url: "https://www.giniko.com/xml/secure/plist.php?ch=1678", category: "Ulusal" },
-{ name: "BikiniBottom TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1680", category: "Ulusal" },
-{ name: "EuroNews - Georgia", url: "https://www.giniko.com/xml/secure/plist.php?ch=1681", category: "Ulusal" },
-{ name: "Qazaqstan TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1683", category: "Ulusal" },
-{ name: "Esaie 45 Tele", url: "https://www.giniko.com/xml/secure/plist.php?ch=1684", category: "Ulusal" },
-{ name: "IRIB Amouzesh", url: "https://www.giniko.com/xml/secure/plist.php?ch=1687", category: "Ulusal" },
-{ name: "ABC Australia", url: "https://www.giniko.com/xml/secure/plist.php?ch=1688", category: "Ulusal" },
-{ name: "Nessma TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1689", category: "Ulusal" },
-{ name: "pbs kids", url: "https://www.giniko.com/xml/secure/plist.php?ch=1691", category: "Ulusal" },
-{ name: "C31 Melbourne", url: "https://www.giniko.com/xml/secure/plist.php?ch=1693", category: "Ulusal" },
-{ name: "Channel 44", url: "https://www.giniko.com/xml/secure/plist.php?ch=1694", category: "Ulusal" },
-{ name: "Come Dine with me Channel", url: "https://www.giniko.com/xml/secure/plist.php?ch=1695", category: "Ulusal" },
-{ name: "Hardcore Pawn", url: "https://www.giniko.com/xml/secure/plist.php?ch=1697", category: "Ulusal" },
-{ name: "movie sphere", url: "https://www.giniko.com/xml/secure/plist.php?ch=1701", category: "Ulusal" },
-{ name: "PBS history", url: "https://www.giniko.com/xml/secure/plist.php?ch=1702", category: "Ulusal" },
-{ name: "Adesso tv", url: "https://www.giniko.com/xml/secure/plist.php?ch=1703", category: "Ulusal" },
-{ name: "TVE RS", url: "https://www.giniko.com/xml/secure/plist.php?ch=1705", category: "Ulusal" },
-{ name: "TV Universal", url: "https://www.giniko.com/xml/secure/plist.php?ch=1707", category: "Ulusal" },
-{ name: "TV Padre Cicero", url: "https://www.giniko.com/xml/secure/plist.php?ch=1708", category: "Ulusal" },
-{ name: "TV Metropole", url: "https://www.giniko.com/xml/secure/plist.php?ch=1709", category: "Ulusal" },
-{ name: "TV Passo Fundo", url: "https://www.giniko.com/xml/secure/plist.php?ch=1711", category: "Ulusal" },
-{ name: "TV Max", url: "https://www.giniko.com/xml/secure/plist.php?ch=1712", category: "Ulusal" },
-{ name: "TV Vila Real", url: "https://www.giniko.com/xml/secure/plist.php?ch=1714", category: "Ulusal" },
-{ name: "NHK World Japan", url: "https://www.giniko.com/xml/secure/plist.php?ch=1715", category: "Ulusal" },
-{ name: "CGNTV Japan", url: "https://www.giniko.com/xml/secure/plist.php?ch=1716", category: "Ulusal" },
-{ name: "Shop Channel", url: "https://www.giniko.com/xml/secure/plist.php?ch=1718", category: "Ulusal" },
-{ name: "Conecta TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1720", category: "Ulusal" },
-{ name: "GM TV Beta", url: "https://www.giniko.com/xml/secure/plist.php?ch=1723", category: "Ulusal" },
-{ name: "VIETSKY TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1726", category: "Ulusal" },
-{ name: "GM TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=1727", category: "Ulusal" },
-{ name: "FNDTV - French", url: "https://www.giniko.com/xml/secure/plist.php?ch=1728", category: "Ulusal" },
-{ name: "FNDTV - English", url: "https://www.giniko.com/xml/secure/plist.php?ch=1729", category: "Ulusal" },
-{ name: "FNDTV - Spanish", url: "https://www.giniko.com/xml/secure/plist.php?ch=1730", category: "Ulusal" },
-{ name: "Viet Channels Info", url: "https://www.giniko.com/xml/secure/plist.php?ch=1732", category: "Ulusal" },
-{ name: "Saigon TV - Live", url: "https://www.giniko.com/xml/secure/plist.php?ch=1733", category: "Ulusal" },
-{ name: "Vietoday Television - Live", url: "https://www.giniko.com/xml/secure/plist.php?ch=1734", category: "Ulusal" },
-{ name: "VSTV - Live", url: "https://www.giniko.com/xml/secure/plist.php?ch=1735", category: "Ulusal" },
-{ name: "NOW TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=2195", category: "Ulusal" },
-
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Saudi TV 1
+https://www.giniko.com/xml/secure/plist.php?ch=3
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",2M Monde
+https://www.giniko.com/xml/secure/plist.php?ch=4
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Yemen TV
+https://www.giniko.com/xml/secure/plist.php?ch=5
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ORTM
+https://www.giniko.com/xml/secure/plist.php?ch=7
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Qatar TV 1
+https://www.giniko.com/xml/secure/plist.php?ch=11
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Fashion TV
+https://www.giniko.com/xml/secure/plist.php?ch=15
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",RTS1
+https://www.giniko.com/xml/secure/plist.php?ch=20
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",3ABN International
+https://www.giniko.com/xml/secure/plist.php?ch=23
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",CNN International
+https://www.giniko.com/xml/secure/plist.php?ch=26
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",BBC News
+https://www.giniko.com/xml/secure/plist.php?ch=27
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Rustavi2
+https://www.giniko.com/xml/secure/plist.php?ch=42
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",BVN TV
+https://www.giniko.com/xml/secure/plist.php?ch=43
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",NOW - Backup
+https://www.giniko.com/xml/secure/plist.php?ch=47
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Iran National Revolution TV
+https://www.giniko.com/xml/secure/plist.php?ch=48
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT Muzik
+https://www.giniko.com/xml/secure/plist.php?ch=49
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT Cocuk
+https://www.giniko.com/xml/secure/plist.php?ch=50
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT Turk
+https://www.giniko.com/xml/secure/plist.php?ch=51
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",The Word Network
+https://www.giniko.com/xml/secure/plist.php?ch=58
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",RTP Internacional (RTPi)
+https://www.giniko.com/xml/secure/plist.php?ch=63
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",AZ TV
+https://www.giniko.com/xml/secure/plist.php?ch=79
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Abu Dhabi Al Oula
+https://www.giniko.com/xml/secure/plist.php?ch=80
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Vox Africa
+https://www.giniko.com/xml/secure/plist.php?ch=81
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Star TV
+https://www.giniko.com/xml/secure/plist.php?ch=83
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",KRAL POP TV
+https://www.giniko.com/xml/secure/plist.php?ch=84
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",1st TV
+https://www.giniko.com/xml/secure/plist.php?ch=87
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Imedi TV
+https://www.giniko.com/xml/secure/plist.php?ch=90
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",France 24 (English)
+https://www.giniko.com/xml/secure/plist.php?ch=93
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",France 24 (French)
+https://www.giniko.com/xml/secure/plist.php?ch=94
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Miami TV
+https://www.giniko.com/xml/secure/plist.php?ch=95
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Show TV
+https://www.giniko.com/xml/secure/plist.php?ch=96
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",CNN Turk
+https://www.giniko.com/xml/secure/plist.php?ch=97
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ATV
+https://www.giniko.com/xml/secure/plist.php?ch=98
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Adjara TV
+https://www.giniko.com/xml/secure/plist.php?ch=100
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Press TV
+https://www.giniko.com/xml/secure/plist.php?ch=102
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",KurdSat
+https://www.giniko.com/xml/secure/plist.php?ch=104
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Daystar
+https://www.giniko.com/xml/secure/plist.php?ch=109
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kentron TV
+https://www.giniko.com/xml/secure/plist.php?ch=110
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Angel TV
+https://www.giniko.com/xml/secure/plist.php?ch=114
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",NTV
+https://www.giniko.com/xml/secure/plist.php?ch=131
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Syria TV
+https://www.giniko.com/xml/secure/plist.php?ch=145
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",GDS TV
+https://www.giniko.com/xml/secure/plist.php?ch=157
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",CGTN Documentary
+https://www.giniko.com/xml/secure/plist.php?ch=161
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Euro D TV
+https://www.giniko.com/xml/secure/plist.php?ch=164
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Power TV
+https://www.giniko.com/xml/secure/plist.php?ch=165
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Number 1 Turk
+https://www.giniko.com/xml/secure/plist.php?ch=172
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",tv2
+https://www.giniko.com/xml/secure/plist.php?ch=173
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sharjah TV
+https://www.giniko.com/xml/secure/plist.php?ch=183
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Oman TV
+https://www.giniko.com/xml/secure/plist.php?ch=184
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Libya Al Wataniya
+https://www.giniko.com/xml/secure/plist.php?ch=185
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Jordan TV
+https://www.giniko.com/xml/secure/plist.php?ch=186
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sudan TV
+https://www.giniko.com/xml/secure/plist.php?ch=187
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",South Sudan TV
+https://www.giniko.com/xml/secure/plist.php?ch=188
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",BBC One
+https://www.giniko.com/xml/secure/plist.php?ch=189
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",BBC Three
+https://www.giniko.com/xml/secure/plist.php?ch=191
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TFM
+https://www.giniko.com/xml/secure/plist.php?ch=192
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT Spor
+https://www.giniko.com/xml/secure/plist.php?ch=194
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT Haber
+https://www.giniko.com/xml/secure/plist.php?ch=196
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Vietnam Net Giniko
+https://www.giniko.com/xml/secure/plist.php?ch=197
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kanal 7
+https://www.giniko.com/xml/secure/plist.php?ch=199
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",BBC Persian
+https://www.giniko.com/xml/secure/plist.php?ch=205
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Yesilcam TV - 1
+https://www.giniko.com/xml/secure/plist.php?ch=207
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Altas Ordu TV
+https://www.giniko.com/xml/secure/plist.php?ch=209
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Fenerbahce TV
+https://www.giniko.com/xml/secure/plist.php?ch=210
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB Varzesh
+https://www.giniko.com/xml/secure/plist.php?ch=211
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV8
+https://www.giniko.com/xml/secure/plist.php?ch=213
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",BBC World News
+https://www.giniko.com/xml/secure/plist.php?ch=216
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Bloomberg Europe
+https://www.giniko.com/xml/secure/plist.php?ch=217
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Obieqtivi TV
+https://www.giniko.com/xml/secure/plist.php?ch=226
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Lider Haber
+https://www.giniko.com/xml/secure/plist.php?ch=228
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",PMC TV
+https://www.giniko.com/xml/secure/plist.php?ch=229
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Bengu Turk
+https://www.giniko.com/xml/secure/plist.php?ch=230
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Ulusal Kanal
+https://www.giniko.com/xml/secure/plist.php?ch=231
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Ahlulbayt TV
+https://www.giniko.com/xml/secure/plist.php?ch=233
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV 25
+https://www.giniko.com/xml/secure/plist.php?ch=234
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Impact TV
+https://www.giniko.com/xml/secure/plist.php?ch=236
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Dunya TV
+https://www.giniko.com/xml/secure/plist.php?ch=247
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Marao
+https://www.giniko.com/xml/secure/plist.php?ch=255
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Pars TV
+https://www.giniko.com/xml/secure/plist.php?ch=262
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Iran TV Network
+https://www.giniko.com/xml/secure/plist.php?ch=263
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Armenia TV
+https://www.giniko.com/xml/secure/plist.php?ch=266
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Royal TV
+https://www.giniko.com/xml/secure/plist.php?ch=267
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Gem TV
+https://www.giniko.com/xml/secure/plist.php?ch=268
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Abu Dhabi Sport 1
+https://www.giniko.com/xml/secure/plist.php?ch=269
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Dubai TV
+https://www.giniko.com/xml/secure/plist.php?ch=270
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sky News Arabia
+https://www.giniko.com/xml/secure/plist.php?ch=271
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TOLO News
+https://www.giniko.com/xml/secure/plist.php?ch=272
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Comedy Channel
+https://www.giniko.com/xml/secure/plist.php?ch=276
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Lemar TV
+https://www.giniko.com/xml/secure/plist.php?ch=281
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Divine TV
+https://www.giniko.com/xml/secure/plist.php?ch=286
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Bible Explorations
+https://www.giniko.com/xml/secure/plist.php?ch=287
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Begum TV
+https://www.giniko.com/xml/secure/plist.php?ch=288
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Smile of a Child
+https://www.giniko.com/xml/secure/plist.php?ch=289
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Salaam TV
+https://www.giniko.com/xml/secure/plist.php?ch=292
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TBN TV
+https://www.giniko.com/xml/secure/plist.php?ch=301
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Alkarma TV North America
+https://www.giniko.com/xml/secure/plist.php?ch=306
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",1TV Afghanistan
+https://www.giniko.com/xml/secure/plist.php?ch=307
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ATN News
+https://www.giniko.com/xml/secure/plist.php?ch=310
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",iFilm Farsi
+https://www.giniko.com/xml/secure/plist.php?ch=313
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Saudi Sunnah
+https://www.giniko.com/xml/secure/plist.php?ch=326
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Al Quran Al Kareem
+https://www.giniko.com/xml/secure/plist.php?ch=327
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV2 Algeria TV
+https://www.giniko.com/xml/secure/plist.php?ch=328
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",EBS TV
+https://www.giniko.com/xml/secure/plist.php?ch=329
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Beyaz TV
+https://www.giniko.com/xml/secure/plist.php?ch=346
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Zhwandoon TV
+https://www.giniko.com/xml/secure/plist.php?ch=349
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Iran Republic TV
+https://www.giniko.com/xml/secure/plist.php?ch=351
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Faza TV
+https://www.giniko.com/xml/secure/plist.php?ch=366
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",EWTN Catholic TV
+https://www.giniko.com/xml/secure/plist.php?ch=370
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB 1-moved
+https://www.giniko.com/xml/secure/plist.php?ch=372
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB 2-moved
+https://www.giniko.com/xml/secure/plist.php?ch=373
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB 4-moved
+https://www.giniko.com/xml/secure/plist.php?ch=375
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB 5-moved
+https://www.giniko.com/xml/secure/plist.php?ch=376
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Shamshad TV
+https://www.giniko.com/xml/secure/plist.php?ch=379
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB Nasim
+https://www.giniko.com/xml/secure/plist.php?ch=380
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB Amoozesh
+https://www.giniko.com/xml/secure/plist.php?ch=381
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB Ofogh
+https://www.giniko.com/xml/secure/plist.php?ch=382
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Al Maghribia
+https://www.giniko.com/xml/secure/plist.php?ch=386
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",RTA Sports
+https://www.giniko.com/xml/secure/plist.php?ch=387
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",RTA Mili TV
+https://www.giniko.com/xml/secure/plist.php?ch=388
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",A Spor
+https://www.giniko.com/xml/secure/plist.php?ch=390
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sozcu TV
+https://www.giniko.com/xml/secure/plist.php?ch=392
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",1 HD
+https://www.giniko.com/xml/secure/plist.php?ch=393
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",A Haber
+https://www.giniko.com/xml/secure/plist.php?ch=394
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB Mostanad
+https://www.giniko.com/xml/secure/plist.php?ch=397
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB Pooya
+https://www.giniko.com/xml/secure/plist.php?ch=398
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB Salamat
+https://www.giniko.com/xml/secure/plist.php?ch=399
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Universal Somali TV
+https://www.giniko.com/xml/secure/plist.php?ch=400
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",minika COCUK
+https://www.giniko.com/xml/secure/plist.php?ch=404
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",minika GO
+https://www.giniko.com/xml/secure/plist.php?ch=405
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",CBC TV Azerbaijan
+https://www.giniko.com/xml/secure/plist.php?ch=406
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Noor TV
+https://www.giniko.com/xml/secure/plist.php?ch=414
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Arezo TV
+https://www.giniko.com/xml/secure/plist.php?ch=440
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT1 - HD
+https://www.giniko.com/xml/secure/plist.php?ch=442
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB 1
+https://www.giniko.com/xml/secure/plist.php?ch=446
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRINN TV
+https://www.giniko.com/xml/secure/plist.php?ch=448
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Fox 5
+https://www.giniko.com/xml/secure/plist.php?ch=449
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",NBC
+https://www.giniko.com/xml/secure/plist.php?ch=450
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ABC
+https://www.giniko.com/xml/secure/plist.php?ch=451
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",CBS
+https://www.giniko.com/xml/secure/plist.php?ch=452
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB 2
+https://www.giniko.com/xml/secure/plist.php?ch=453
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Peachtree TV
+https://www.giniko.com/xml/secure/plist.php?ch=454
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Zarin TV
+https://www.giniko.com/xml/secure/plist.php?ch=455
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Payam Javan TV
+https://www.giniko.com/xml/secure/plist.php?ch=456
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB 3
+https://www.giniko.com/xml/secure/plist.php?ch=458
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT World
+https://www.giniko.com/xml/secure/plist.php?ch=460
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Al Rasheed TV
+https://www.giniko.com/xml/secure/plist.php?ch=478
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Ten TV
+https://www.giniko.com/xml/secure/plist.php?ch=479
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Aflam TV
+https://www.giniko.com/xml/secure/plist.php?ch=480
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",KSA Sports 1
+https://www.giniko.com/xml/secure/plist.php?ch=481
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",El Mehwar TV
+https://www.giniko.com/xml/secure/plist.php?ch=486
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",iFilm 2 Farsi
+https://www.giniko.com/xml/secure/plist.php?ch=487
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ON Drama
+https://www.giniko.com/xml/secure/plist.php?ch=488
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",2M Monde - HD
+https://www.giniko.com/xml/secure/plist.php?ch=490
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Grand Cinema
+https://www.giniko.com/xml/secure/plist.php?ch=493
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Shoghakat TV
+https://www.giniko.com/xml/secure/plist.php?ch=494
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kalemeh TV
+https://www.giniko.com/xml/secure/plist.php?ch=497
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV6 Algeria
+https://www.giniko.com/xml/secure/plist.php?ch=500
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",5 HD
+https://www.giniko.com/xml/secure/plist.php?ch=501
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",DMC Drama
+https://www.giniko.com/xml/secure/plist.php?ch=504
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Persiana Series
+https://www.giniko.com/xml/secure/plist.php?ch=506
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Carthage Plus TV
+https://www.giniko.com/xml/secure/plist.php?ch=508
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Al Iraqiya TV
+https://www.giniko.com/xml/secure/plist.php?ch=514
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Hum Pashto 1
+https://www.giniko.com/xml/secure/plist.php?ch=515
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Tamazight TV
+https://www.giniko.com/xml/secure/plist.php?ch=517
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",BBC News Dari/Pashto
+https://www.giniko.com/xml/secure/plist.php?ch=518
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Persiana Sports
+https://www.giniko.com/xml/secure/plist.php?ch=519
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Zee Alwan
+https://www.giniko.com/xml/secure/plist.php?ch=520
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV4 Algeria Tamazight
+https://www.giniko.com/xml/secure/plist.php?ch=521
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",CW HD
+https://www.giniko.com/xml/secure/plist.php?ch=523
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",AMGA TV
+https://www.giniko.com/xml/secure/plist.php?ch=524
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ON  E
+https://www.giniko.com/xml/secure/plist.php?ch=525
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",PNC Drama
+https://www.giniko.com/xml/secure/plist.php?ch=526
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",4 HD
+https://www.giniko.com/xml/secure/plist.php?ch=531
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Zee Plus (MBC) Iraq
+https://www.giniko.com/xml/secure/plist.php?ch=533
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Persiana Iranian
+https://www.giniko.com/xml/secure/plist.php?ch=534
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Echorouk News
+https://www.giniko.com/xml/secure/plist.php?ch=537
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Zee Aflam
+https://www.giniko.com/xml/secure/plist.php?ch=551
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Drama
+https://www.giniko.com/xml/secure/plist.php?ch=552
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",VBS Television
+https://www.giniko.com/xml/secure/plist.php?ch=562
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kavkasia TV
+https://www.giniko.com/xml/secure/plist.php?ch=601
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV Pirveli
+https://www.giniko.com/xml/secure/plist.php?ch=602
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Silk Universal
+https://www.giniko.com/xml/secure/plist.php?ch=603
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kuwait TV 1
+https://www.giniko.com/xml/secure/plist.php?ch=604
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Al Sumeria TV
+https://www.giniko.com/xml/secure/plist.php?ch=612
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Amu TV
+https://www.giniko.com/xml/secure/plist.php?ch=637
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",SBC TV
+https://www.giniko.com/xml/secure/plist.php?ch=639
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TOLO HD
+https://www.giniko.com/xml/secure/plist.php?ch=647
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Tamadon
+https://www.giniko.com/xml/secure/plist.php?ch=649
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",2 HD
+https://www.giniko.com/xml/secure/plist.php?ch=650
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",3 HD
+https://www.giniko.com/xml/secure/plist.php?ch=651
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Esteqlal TV
+https://www.giniko.com/xml/secure/plist.php?ch=654
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Le Sure Network
+https://www.giniko.com/xml/secure/plist.php?ch=657
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Action HD
+https://www.giniko.com/xml/secure/plist.php?ch=659
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Masr
+https://www.giniko.com/xml/secure/plist.php?ch=661
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",EuroNews - English
+https://www.giniko.com/xml/secure/plist.php?ch=675
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Radio Farda
+https://www.giniko.com/xml/secure/plist.php?ch=676
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",EuroStar
+https://www.giniko.com/xml/secure/plist.php?ch=680
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT Arapca
+https://www.giniko.com/xml/secure/plist.php?ch=684
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT Avaz
+https://www.giniko.com/xml/secure/plist.php?ch=685
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT Kurdi
+https://www.giniko.com/xml/secure/plist.php?ch=686
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT Belgesel
+https://www.giniko.com/xml/secure/plist.php?ch=687
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Diyanet TV
+https://www.giniko.com/xml/secure/plist.php?ch=688
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",GEM River
+https://www.giniko.com/xml/secure/plist.php?ch=689
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kentron TV.
+https://www.giniko.com/xml/secure/plist.php?ch=690
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",SKY 360
+https://www.giniko.com/xml/secure/plist.php?ch=693
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Haber Turk
+https://www.giniko.com/xml/secure/plist.php?ch=694
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TGRT EU
+https://www.giniko.com/xml/secure/plist.php?ch=696
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TGRT Haber
+https://www.giniko.com/xml/secure/plist.php?ch=697
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TGRT Belgesel
+https://www.giniko.com/xml/secure/plist.php?ch=698
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ATV Avrupa
+https://www.giniko.com/xml/secure/plist.php?ch=699
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ATV AZAD
+https://www.giniko.com/xml/secure/plist.php?ch=701
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB 5
+https://www.giniko.com/xml/secure/plist.php?ch=731
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Tele Liban
+https://www.giniko.com/xml/secure/plist.php?ch=737
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",CBC Drama
+https://www.giniko.com/xml/secure/plist.php?ch=739
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Persiana HD
+https://www.giniko.com/xml/secure/plist.php?ch=740
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Al Kahera Wal Nas
+https://www.giniko.com/xml/secure/plist.php?ch=741
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Tunisna TV
+https://www.giniko.com/xml/secure/plist.php?ch=742
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",OTV Lebanon
+https://www.giniko.com/xml/secure/plist.php?ch=744
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Al Hayah Drama
+https://www.giniko.com/xml/secure/plist.php?ch=747
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",MTV Lebanon
+https://www.giniko.com/xml/secure/plist.php?ch=749
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",CNBC
+https://www.giniko.com/xml/secure/plist.php?ch=754
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ARTN Shant
+https://www.giniko.com/xml/secure/plist.php?ch=755
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV8.5
+https://www.giniko.com/xml/secure/plist.php?ch=759
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",KurdMax
+https://www.giniko.com/xml/secure/plist.php?ch=761
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Bollywood
+https://www.giniko.com/xml/secure/plist.php?ch=763
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",KSA Sports 2
+https://www.giniko.com/xml/secure/plist.php?ch=765
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB Omid
+https://www.giniko.com/xml/secure/plist.php?ch=766
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Attessia TV
+https://www.giniko.com/xml/secure/plist.php?ch=772
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Al Araby TV 2
+https://www.giniko.com/xml/secure/plist.php?ch=773
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",DMC
+https://www.giniko.com/xml/secure/plist.php?ch=774
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB 4
+https://www.giniko.com/xml/secure/plist.php?ch=775
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Khatereh TV
+https://www.giniko.com/xml/secure/plist.php?ch=779
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",USArmenia TV
+https://www.giniko.com/xml/secure/plist.php?ch=781
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kanal Jadid
+https://www.giniko.com/xml/secure/plist.php?ch=783
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Bi Kanal
+https://www.giniko.com/xml/secure/plist.php?ch=784
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB Varzesh - HD
+https://www.giniko.com/xml/secure/plist.php?ch=785
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Varzish TV Tajikistan
+https://www.giniko.com/xml/secure/plist.php?ch=786
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",MTC TV
+https://www.giniko.com/xml/secure/plist.php?ch=841
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ARB TV
+https://www.giniko.com/xml/secure/plist.php?ch=844
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Hod Hod TV
+https://www.giniko.com/xml/secure/plist.php?ch=845
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",FX Cartoon
+https://www.giniko.com/xml/secure/plist.php?ch=847
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Nour TV
+https://www.giniko.com/xml/secure/plist.php?ch=855
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",4U TV
+https://www.giniko.com/xml/secure/plist.php?ch=864
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",LBC International
+https://www.giniko.com/xml/secure/plist.php?ch=865
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB Namayesh
+https://www.giniko.com/xml/secure/plist.php?ch=866
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ON Time Sports 2
+https://www.giniko.com/xml/secure/plist.php?ch=867
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Al Rabiaa TV
+https://www.giniko.com/xml/secure/plist.php?ch=868
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Tele Maroc
+https://www.giniko.com/xml/secure/plist.php?ch=871
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Palestine TV
+https://www.giniko.com/xml/secure/plist.php?ch=872
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Dubai One
+https://www.giniko.com/xml/secure/plist.php?ch=874
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Arabica TV
+https://www.giniko.com/xml/secure/plist.php?ch=876
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Alkass One
+https://www.giniko.com/xml/secure/plist.php?ch=877
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Echorouk TV
+https://www.giniko.com/xml/secure/plist.php?ch=878
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB Tamasha
+https://www.giniko.com/xml/secure/plist.php?ch=883
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",KSA Sports 3
+https://www.giniko.com/xml/secure/plist.php?ch=885
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Rotana LBC TV
+https://www.giniko.com/xml/secure/plist.php?ch=887
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB 3 HD
+https://www.giniko.com/xml/secure/plist.php?ch=900
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Yemen Shabab TV
+https://www.giniko.com/xml/secure/plist.php?ch=901
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Roya TV
+https://www.giniko.com/xml/secure/plist.php?ch=907
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kanal 24
+https://www.giniko.com/xml/secure/plist.php?ch=913
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Gem Rubix
+https://www.giniko.com/xml/secure/plist.php?ch=914
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT Spor - Backup
+https://www.giniko.com/xml/secure/plist.php?ch=917
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Syria TV2 - Al-Thania
+https://www.giniko.com/xml/secure/plist.php?ch=918
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Oxir TV
+https://www.giniko.com/xml/secure/plist.php?ch=919
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Alrai TV Kuwait
+https://www.giniko.com/xml/secure/plist.php?ch=920
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Vietoday Television
+https://www.giniko.com/xml/secure/plist.php?ch=921
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Saigon TV
+https://www.giniko.com/xml/secure/plist.php?ch=922
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",VSTV
+https://www.giniko.com/xml/secure/plist.php?ch=923
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ON Film
+https://www.giniko.com/xml/secure/plist.php?ch=924
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ON biz
+https://www.giniko.com/xml/secure/plist.php?ch=925
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",E channel
+https://www.giniko.com/xml/secure/plist.php?ch=926
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",On Football
+https://www.giniko.com/xml/secure/plist.php?ch=932
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Pamir TV
+https://www.giniko.com/xml/secure/plist.php?ch=937
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Persiana Turkiye
+https://www.giniko.com/xml/secure/plist.php?ch=938
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Datis TV
+https://www.giniko.com/xml/secure/plist.php?ch=939
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Persiana Comedy
+https://www.giniko.com/xml/secure/plist.php?ch=940
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Persiana Junior
+https://www.giniko.com/xml/secure/plist.php?ch=941
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",GEM Series
+https://www.giniko.com/xml/secure/plist.php?ch=943
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",beIN Sports Haber
+https://www.giniko.com/xml/secure/plist.php?ch=944
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",A2
+https://www.giniko.com/xml/secure/plist.php?ch=946
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Deutsche Welle News - EN
+https://www.giniko.com/xml/secure/plist.php?ch=948
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sahar Afghanistan
+https://www.giniko.com/xml/secure/plist.php?ch=950
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Rotana Cinema Egypt
+https://www.giniko.com/xml/secure/plist.php?ch=954
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",MK Haber
+https://www.giniko.com/xml/secure/plist.php?ch=959
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",CCTV-4
+https://www.giniko.com/xml/secure/plist.php?ch=960
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Iran E Farda
+https://www.giniko.com/xml/secure/plist.php?ch=968
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",RTI1
+https://www.giniko.com/xml/secure/plist.php?ch=971
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Childrens BBC - CBBC
+https://www.giniko.com/xml/secure/plist.php?ch=974
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",News Net
+https://www.giniko.com/xml/secure/plist.php?ch=977
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sat7 Arabic
+https://www.giniko.com/xml/secure/plist.php?ch=994
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sat7 Kids
+https://www.giniko.com/xml/secure/plist.php?ch=996
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV100
+https://www.giniko.com/xml/secure/plist.php?ch=1005
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sahar International
+https://www.giniko.com/xml/secure/plist.php?ch=1010
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",AVA Family
+https://www.giniko.com/xml/secure/plist.php?ch=1011
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",AVA Series
+https://www.giniko.com/xml/secure/plist.php?ch=1012
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",BBC Arabic
+https://www.giniko.com/xml/secure/plist.php?ch=1026
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV Formula
+https://www.giniko.com/xml/secure/plist.php?ch=1027
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Hispan TV
+https://www.giniko.com/xml/secure/plist.php?ch=1028
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Komala TV
+https://www.giniko.com/xml/secure/plist.php?ch=1029
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT 1 HD
+https://www.giniko.com/xml/secure/plist.php?ch=1031
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Rotana Comedy
+https://www.giniko.com/xml/secure/plist.php?ch=1035
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT Spor Yildiz
+https://www.giniko.com/xml/secure/plist.php?ch=1036
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Nago TV
+https://www.giniko.com/xml/secure/plist.php?ch=1037
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TIN TV
+https://www.giniko.com/xml/secure/plist.php?ch=1040
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV8 Int
+https://www.giniko.com/xml/secure/plist.php?ch=1045
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Rotana Drama
+https://www.giniko.com/xml/secure/plist.php?ch=1051
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ON Time Sports 1
+https://www.giniko.com/xml/secure/plist.php?ch=1058
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Abu Dhabi TV
+https://www.giniko.com/xml/secure/plist.php?ch=1075
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Rotana Khalija Gulf
+https://www.giniko.com/xml/secure/plist.php?ch=1092
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Haber Global
+https://www.giniko.com/xml/secure/plist.php?ch=1094
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",El Watania 1
+https://www.giniko.com/xml/secure/plist.php?ch=1103
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Rotana Cinema KSA
+https://www.giniko.com/xml/secure/plist.php?ch=1108
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",KRT Kultur TV
+https://www.giniko.com/xml/secure/plist.php?ch=1112
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kibris TV2020
+https://www.giniko.com/xml/secure/plist.php?ch=1113
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kibris Kanal Sim
+https://www.giniko.com/xml/secure/plist.php?ch=1114
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kibris Genc TV
+https://www.giniko.com/xml/secure/plist.php?ch=1115
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kanal D
+https://www.giniko.com/xml/secure/plist.php?ch=1116
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Star TV - Backup
+https://www.giniko.com/xml/secure/plist.php?ch=1124
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ATV - Backup
+https://www.giniko.com/xml/secure/plist.php?ch=1125
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV8 - Backup
+https://www.giniko.com/xml/secure/plist.php?ch=1126
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Show TV - Backup
+https://www.giniko.com/xml/secure/plist.php?ch=1127
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Euro D - Backup
+https://www.giniko.com/xml/secure/plist.php?ch=1128
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT 1 - Backup
+https://www.giniko.com/xml/secure/plist.php?ch=1129
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Beyaz TV - Backup
+https://www.giniko.com/xml/secure/plist.php?ch=1130
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV8 Int - Backup
+https://www.giniko.com/xml/secure/plist.php?ch=1132
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",NTV - Backup
+https://www.giniko.com/xml/secure/plist.php?ch=1133
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",A Haber - Backup
+https://www.giniko.com/xml/secure/plist.php?ch=1134
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Halk TV
+https://www.giniko.com/xml/secure/plist.php?ch=1135
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",CNN Turk - Backup
+https://www.giniko.com/xml/secure/plist.php?ch=1136
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Haber Turk - Backup
+https://www.giniko.com/xml/secure/plist.php?ch=1137
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",A Spor - Backup
+https://www.giniko.com/xml/secure/plist.php?ch=1139
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Iran International
+https://www.giniko.com/xml/secure/plist.php?ch=1148
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kibris TV
+https://www.giniko.com/xml/secure/plist.php?ch=1150
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kibris Ada TV
+https://www.giniko.com/xml/secure/plist.php?ch=1151
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kibris Kanal T
+https://www.giniko.com/xml/secure/plist.php?ch=1152
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",POSI TV
+https://www.giniko.com/xml/secure/plist.php?ch=1154
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Super RTL
+https://www.giniko.com/xml/secure/plist.php?ch=1156
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT Spor 3
+https://www.giniko.com/xml/secure/plist.php?ch=1161
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sharq Global News
+https://www.giniko.com/xml/secure/plist.php?ch=1162
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Payam E Afghan TV
+https://www.giniko.com/xml/secure/plist.php?ch=1165
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",PBC Tapesh
+https://www.giniko.com/xml/secure/plist.php?ch=1177
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",iFilm English
+https://www.giniko.com/xml/secure/plist.php?ch=1178
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Yesilcam TV - 2
+https://www.giniko.com/xml/secure/plist.php?ch=1215
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Yesilcam TV - 3
+https://www.giniko.com/xml/secure/plist.php?ch=1216
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sinema Turk 1
+https://www.giniko.com/xml/secure/plist.php?ch=1217
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sinema Turk 2
+https://www.giniko.com/xml/secure/plist.php?ch=1218
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sinema Turk 3
+https://www.giniko.com/xml/secure/plist.php?ch=1219
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",POS TV
+https://www.giniko.com/xml/secure/plist.php?ch=1225
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",MBC Persia
+https://www.giniko.com/xml/secure/plist.php?ch=1235
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Yerkir Media TV
+https://www.giniko.com/xml/secure/plist.php?ch=1276
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",AABC TV
+https://www.giniko.com/xml/secure/plist.php?ch=1280
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",NOW
+https://www.giniko.com/xml/secure/plist.php?ch=1301
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Lana TV (LTV)
+https://www.giniko.com/xml/secure/plist.php?ch=1321
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",HayTV
+https://www.giniko.com/xml/secure/plist.php?ch=1332
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Flash TV
+https://www.giniko.com/xml/secure/plist.php?ch=1334
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Afghanistan International
+https://www.giniko.com/xml/secure/plist.php?ch=1336
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",VOA Pashto TV
+https://www.giniko.com/xml/secure/plist.php?ch=1337
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kanal D - Backup
+https://www.giniko.com/xml/secure/plist.php?ch=1338
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Rana TV
+https://www.giniko.com/xml/secure/plist.php?ch=1340
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",AF Sports
+https://www.giniko.com/xml/secure/plist.php?ch=1343
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sada E Haq TV
+https://www.giniko.com/xml/secure/plist.php?ch=1345
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Ariana TV USA
+https://www.giniko.com/xml/secure/plist.php?ch=1346
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Afghan Theatre
+https://www.giniko.com/xml/secure/plist.php?ch=1347
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ON Time Sports 3 +
+https://www.giniko.com/xml/secure/plist.php?ch=1354
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Huda TV
+https://www.giniko.com/xml/secure/plist.php?ch=1375
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Koogi TV
+https://www.giniko.com/xml/secure/plist.php?ch=1376
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",LGF Talk TV
+https://www.giniko.com/xml/secure/plist.php?ch=1384
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",1+1
+https://www.giniko.com/xml/secure/plist.php?ch=1391
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Al Aoula Maroc
+https://www.giniko.com/xml/secure/plist.php?ch=1407
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Wasat TV
+https://www.giniko.com/xml/secure/plist.php?ch=1415
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Azeri Sport
+https://www.giniko.com/xml/secure/plist.php?ch=1416
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sat7 Turk
+https://www.giniko.com/xml/secure/plist.php?ch=1419
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT1
+https://www.giniko.com/xml/secure/plist.php?ch=1422
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",LoveWorld India
+https://www.giniko.com/xml/secure/plist.php?ch=1424
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kanal 7 TV
+https://www.giniko.com/xml/secure/plist.php?ch=1429
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TRT Spor HD
+https://www.giniko.com/xml/secure/plist.php?ch=1431
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",KC2
+https://www.giniko.com/xml/secure/plist.php?ch=1441
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Solh Sports
+https://www.giniko.com/xml/secure/plist.php?ch=1448
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",VOA Farsi
+https://www.giniko.com/xml/secure/plist.php?ch=1449
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Iran International TV
+https://www.giniko.com/xml/secure/plist.php?ch=1450
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Absolute Reality TV
+https://www.giniko.com/xml/secure/plist.php?ch=1452
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Krone HIT
+https://www.giniko.com/xml/secure/plist.php?ch=1455
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Young Hollywood
+https://www.giniko.com/xml/secure/plist.php?ch=1463
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Classic Cinema TV
+https://www.giniko.com/xml/secure/plist.php?ch=1473
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",i24
+https://www.giniko.com/xml/secure/plist.php?ch=1483
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",BX1
+https://www.giniko.com/xml/secure/plist.php?ch=1486
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",EITB BASQUE
+https://www.giniko.com/xml/secure/plist.php?ch=1495
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ESPERANZA TV
+https://www.giniko.com/xml/secure/plist.php?ch=1496
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",MIAMI TV LATINO
+https://www.giniko.com/xml/secure/plist.php?ch=1498
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",REAL MADRID TV
+https://www.giniko.com/xml/secure/plist.php?ch=1500
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",AL HIWAR
+https://www.giniko.com/xml/secure/plist.php?ch=1504
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TBN Inspire
+https://www.giniko.com/xml/secure/plist.php?ch=1508
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kanal 7 - Backup
+https://www.giniko.com/xml/secure/plist.php?ch=1511
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Freedom
+https://www.giniko.com/xml/secure/plist.php?ch=1515
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Palitra News
+https://www.giniko.com/xml/secure/plist.php?ch=1516
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sky News International
+https://www.giniko.com/xml/secure/plist.php?ch=1518
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRINN
+https://www.giniko.com/xml/secure/plist.php?ch=1521
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Current Time TV
+https://www.giniko.com/xml/secure/plist.php?ch=1524
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Village Cooking Channel
+https://www.giniko.com/xml/secure/plist.php?ch=1525
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Video Hub
+https://www.giniko.com/xml/secure/plist.php?ch=1526
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",CNA News
+https://www.giniko.com/xml/secure/plist.php?ch=1533
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TDP (Spain)
+https://www.giniko.com/xml/secure/plist.php?ch=1537
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",KTV 3 Sport (Kuwait)
+https://www.giniko.com/xml/secure/plist.php?ch=1541
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",D2D TV
+https://www.giniko.com/xml/secure/plist.php?ch=1545
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Alkeraza TV
+https://www.giniko.com/xml/secure/plist.php?ch=1554
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",30A TV
+https://www.giniko.com/xml/secure/plist.php?ch=1555
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Top Movies
+https://www.giniko.com/xml/secure/plist.php?ch=1557
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Indian music
+https://www.giniko.com/xml/secure/plist.php?ch=1559
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kids TV Fun
+https://www.giniko.com/xml/secure/plist.php?ch=1560
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Reggaeton music
+https://www.giniko.com/xml/secure/plist.php?ch=1561
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Miami Swim Bikini
+https://www.giniko.com/xml/secure/plist.php?ch=1562
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",K-Dance Vibes
+https://www.giniko.com/xml/secure/plist.php?ch=1571
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Hyper Groove
+https://www.giniko.com/xml/secure/plist.php?ch=1573
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Tulix Systems
+https://www.giniko.com/xml/secure/plist.php?ch=1580
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Pulse Radio
+https://www.giniko.com/xml/secure/plist.php?ch=1581
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",GameScreen
+https://www.giniko.com/xml/secure/plist.php?ch=1602
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",spoops
+https://www.giniko.com/xml/secure/plist.php?ch=1603
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",PlayZone TV
+https://www.giniko.com/xml/secure/plist.php?ch=1604
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",GlamAura
+https://www.giniko.com/xml/secure/plist.php?ch=1605
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Qartuli Pilmebi
+https://www.giniko.com/xml/secure/plist.php?ch=1606
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",LearnHow TV
+https://www.giniko.com/xml/secure/plist.php?ch=1607
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Qartuli Simgerebi
+https://www.giniko.com/xml/secure/plist.php?ch=1609
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Romanian movies
+https://www.giniko.com/xml/secure/plist.php?ch=1610
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Vdokhnovlyaysya
+https://www.giniko.com/xml/secure/plist.php?ch=1611
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",The Vibe Collective
+https://www.giniko.com/xml/secure/plist.php?ch=1613
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Film Frontier
+https://www.giniko.com/xml/secure/plist.php?ch=1615
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Pilmebi HD
+https://www.giniko.com/xml/secure/plist.php?ch=1616
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",EchoBeat
+https://www.giniko.com/xml/secure/plist.php?ch=1617
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sinema 360
+https://www.giniko.com/xml/secure/plist.php?ch=1619
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",FlexShow
+https://www.giniko.com/xml/secure/plist.php?ch=1624
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Couture Chronicles
+https://www.giniko.com/xml/secure/plist.php?ch=1625
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Masha and bear
+https://www.giniko.com/xml/secure/plist.php?ch=1626
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Detskiy Mult
+https://www.giniko.com/xml/secure/plist.php?ch=1627
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Globus TV
+https://www.giniko.com/xml/secure/plist.php?ch=1628
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Novyy Vek
+https://www.giniko.com/xml/secure/plist.php?ch=1629
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Faith in Motion
+https://www.giniko.com/xml/secure/plist.php?ch=1634
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Nostalgiya
+https://www.giniko.com/xml/secure/plist.php?ch=1659
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Kino Laboratoriya
+https://www.giniko.com/xml/secure/plist.php?ch=1660
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",FilmManiya
+https://www.giniko.com/xml/secure/plist.php?ch=1661
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",KinoPalitra
+https://www.giniko.com/xml/secure/plist.php?ch=1662
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",LentaKino
+https://www.giniko.com/xml/secure/plist.php?ch=1663
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Zvezdnaya Lenta
+https://www.giniko.com/xml/secure/plist.php?ch=1664
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",FlareTV
+https://www.giniko.com/xml/secure/plist.php?ch=1667
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",PulseStream
+https://www.giniko.com/xml/secure/plist.php?ch=1668
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",RogerWaters
+https://www.giniko.com/xml/secure/plist.php?ch=1669
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",MtkvariChannel
+https://www.giniko.com/xml/secure/plist.php?ch=1671
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",KartuliBox
+https://www.giniko.com/xml/secure/plist.php?ch=1672
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",SSAFilm
+https://www.giniko.com/xml/secure/plist.php?ch=1673
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Rvisionclassic
+https://www.giniko.com/xml/secure/plist.php?ch=1675
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",QuirkBox
+https://www.giniko.com/xml/secure/plist.php?ch=1677
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",VibeSphere
+https://www.giniko.com/xml/secure/plist.php?ch=1678
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",BikiniBottom TV
+https://www.giniko.com/xml/secure/plist.php?ch=1680
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",EuroNews - Georgia
+https://www.giniko.com/xml/secure/plist.php?ch=1681
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Qazaqstan TV
+https://www.giniko.com/xml/secure/plist.php?ch=1683
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Esaie 45 Tele
+https://www.giniko.com/xml/secure/plist.php?ch=1684
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",IRIB Amouzesh
+https://www.giniko.com/xml/secure/plist.php?ch=1687
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",ABC Australia
+https://www.giniko.com/xml/secure/plist.php?ch=1688
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Nessma TV
+https://www.giniko.com/xml/secure/plist.php?ch=1689
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",pbs kids
+https://www.giniko.com/xml/secure/plist.php?ch=1691
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",C31 Melbourne
+https://www.giniko.com/xml/secure/plist.php?ch=1693
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Channel 44
+https://www.giniko.com/xml/secure/plist.php?ch=1694
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Come Dine with me Channel
+https://www.giniko.com/xml/secure/plist.php?ch=1695
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Hardcore Pawn
+https://www.giniko.com/xml/secure/plist.php?ch=1697
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",movie sphere
+https://www.giniko.com/xml/secure/plist.php?ch=1701
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",PBS history
+https://www.giniko.com/xml/secure/plist.php?ch=1702
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Adesso tv
+https://www.giniko.com/xml/secure/plist.php?ch=1703
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TVE RS
+https://www.giniko.com/xml/secure/plist.php?ch=1705
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV Universal
+https://www.giniko.com/xml/secure/plist.php?ch=1707
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV Padre Cicero
+https://www.giniko.com/xml/secure/plist.php?ch=1708
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV Metropole
+https://www.giniko.com/xml/secure/plist.php?ch=1709
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV Passo Fundo
+https://www.giniko.com/xml/secure/plist.php?ch=1711
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV Max
+https://www.giniko.com/xml/secure/plist.php?ch=1712
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",TV Vila Real
+https://www.giniko.com/xml/secure/plist.php?ch=1714
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",NHK World Japan
+https://www.giniko.com/xml/secure/plist.php?ch=1715
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",CGNTV Japan
+https://www.giniko.com/xml/secure/plist.php?ch=1716
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Shop Channel
+https://www.giniko.com/xml/secure/plist.php?ch=1718
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Conecta TV
+https://www.giniko.com/xml/secure/plist.php?ch=1720
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",GM TV Beta
+https://www.giniko.com/xml/secure/plist.php?ch=1723
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",VIETSKY TV
+https://www.giniko.com/xml/secure/plist.php?ch=1726
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",GM TV
+https://www.giniko.com/xml/secure/plist.php?ch=1727
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",FNDTV - French
+https://www.giniko.com/xml/secure/plist.php?ch=1728
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",FNDTV - English
+https://www.giniko.com/xml/secure/plist.php?ch=1729
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",FNDTV - Spanish
+https://www.giniko.com/xml/secure/plist.php?ch=1730
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Viet Channels Info
+https://www.giniko.com/xml/secure/plist.php?ch=1732
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Saigon TV - Live
+https://www.giniko.com/xml/secure/plist.php?ch=1733
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Vietoday Television - Live
+https://www.giniko.com/xml/secure/plist.php?ch=1734
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",VSTV - Live
+https://www.giniko.com/xml/secure/plist.php?ch=1735
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",NOW TV
+https://www.giniko.com/xml/secure/plist.php?ch=2195
 
 
 
