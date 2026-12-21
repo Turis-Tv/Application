@@ -322,9 +322,9 @@ https://www.giniko.com/xml/secure/plist.php?ch=698
 https://www.giniko.com/xml/secure/plist.php?ch=688
 
 
-
-
-{ name: "Al Jazeera (English)", url: "https://www.giniko.com/xml/secure/plist.php?ch=2", category: "Ulusal" },
+ 
+#EXTINF:-1 group-title="Ulusal",Al Jazeera (English) (Giniko)
+https://www.giniko.com/xml/secure/plist.php?ch=2
 { name: "Saudi TV 1", url: "https://www.giniko.com/xml/secure/plist.php?ch=3", category: "Ulusal" },
 { name: "2M Monde", url: "https://www.giniko.com/xml/secure/plist.php?ch=4", category: "Ulusal" },
 { name: "Yemen TV", url: "https://www.giniko.com/xml/secure/plist.php?ch=5", category: "Ulusal" },
