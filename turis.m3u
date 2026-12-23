@@ -1335,6 +1335,48 @@ https://www.giniko.com/xml/secure/plist.php?ch=1219
 #EXTINF:-1 tvg-id="SDM" tvg-name="SDM" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",SDM
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-id="BIKANAL" tvg-name="BIKANAL" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",BIKANAL
+https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
+
+#EXTINF:-1 tvg-id="SURMELI" tvg-name="SURMELI" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",SURMELI
+https://surmelitv.com/paylasim/canli.m3u8
+
+#EXTINF:-1 tvg-id="DENIZ POSTASI" tvg-name="DENIZ POSTASI" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",DENIZ POSTASI
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/chunks.m3u8
+
+
+#EXTINF:-1 tvg-id="CINE 1" tvg-name="CINE 1" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",CINE 1
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8
+
+#EXTINF:-1 tvg-id="CINE 5" tvg-name="CINE 5" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",CINE 5
+https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="RIZE TÜRK" tvg-name="RIZE TÜRK" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",RIZE TÜRK
+https://yayin.rizeturk.com:3777/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-id="TV36" tvg-name="TV36" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",TV36
+https://proxy.ultrasoner55.workers.dev/?url=https://zemmedya.online/tv36/hls/yayin/index.m3u8
+
+#EXTINF:-1 tvg-id="TV B" tvg-name="TV B" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",TV B
+https://proxy.ultrasoner55.workers.dev/?url=https://ip44.radyotelekomtv.com:3958/stream/play.m3u8
+
+#EXTINF:-1 tvg-id="FILM SCREEN" tvg-name="FILM SCREEN" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",FILM SCREEN
+https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
+
+#EXTINF:-1 tvg-id="FIX TV" tvg-name="FIX TV" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",FIX TV
+https://yayin.venomlink.com/live/mystream/main_stream.m3u8
+
+#EXTINF:-1 tvg-id="SUPER MEDIA" tvg-name="SUPER MEDIA" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",SUPER MEDIA
+https://supermedya.grubu.workers.dev/super_star1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SUPER MEDIA 2" tvg-name="SUPER MEDIA 2" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",SUPER MEDIA 2
+https://supermedya.grubu.workers.dev/super_star2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SUPER MEDIA 3" tvg-name="SUPER MEDIA 3" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",SUPER MEDIA 3
+https://supermedya.grubu.workers.dev/super_star3/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SUPER MEDIA 4" tvg-name="SUPER MEDIA 4" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",SUPER MEDIA 4
+https://supermedya.grubu.workers.dev/super_star4/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Sinematv" tvg-name="Sinematv" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",Sinematv
 http://65.108.239.207/sinema/index.m3u8
