@@ -17,7 +17,7 @@ https://www.youtube.com/embed/HAgaEC2CMyM?si=1d9AF3i0tApRtdfz
 
 
 
-#EXTINF:-1 tvg-id="TRT AVAZ" tvg-name="TRT AVAZ" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trt1.png",TRT AVAZ
+#EXTINF:-1 tvg-id="TRT AVAZ" tvg-name="TRT AVAZ" group-title="Ulusal" tvg-logo="https://www.canlitv.me/poster/trt-avaz.png",TRT AVAZ
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 
 #EXTINF:-1 tvg-id="ATV" tvg-name="ATV" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/atv.png",ATV
@@ -73,10 +73,8 @@ http://89.187.191.41/TV8-HD-TR/video.m3u8
 
 
 #EXTINF:-1 tvg-id="TV8-5 " tvg-name="TV8-5 HD" group-title="Ulusal" tvg-logo="https://saraydorf.de/spor/img/logo/tv85.png",TV8-5
-https://zeus728177.cfd/m/AZeD6FHLkWvWXDm79fVibqRPQHqMl1ZSlaYyF_3nLXW8Xf0BeRxlMjFB0Q
-https://zeus645423.cfd/xtv85/index.txt
-https://cdn.codenet.work:443/streamgo/stremgo123/4908.m3u8
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/51.m3u8
+https://cdn.codenet.work:443/streamgo/stremgo123/4908.m3u8
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk.m3u8
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk_480p.m3u8
 
@@ -87,7 +85,7 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_480p.m3u8
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
 https://tatatam.trt1sultanfatihss.workers.dev/https://ciner.daioncdn.net/showtv/showtv.m3u8?app=showtv_web
 
-#EXTINF:-1 tvg-id="ShowMax" tvg-name="Show Max" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/showtv.png",Show Max
+#EXTINF:-1 tvg-id="ShowMax" tvg-name="Show Max" group-title="Ulusal" tvg-logo="https://www.canlitv.me/poster/show-max.png",Show Max
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax_480p.m3u8
 
@@ -1116,6 +1114,15 @@ https://www.giniko.com/xml/secure/plist.php?ch=2195
 # ── DINI ───────────────────────────────
 
 
+
+
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-id="LALAGÜL TV" tvg-name="LALAGÜL TV" group-title="Dini" tvg-logo="https://i.ibb.co/wrL2khn/lalegul.png",LALAGÜL TV
 https://lbl.netmedya.net/hls/lalegultv.m3u8
 
@@ -1190,7 +1197,23 @@ http://65.108.239.207/natgeowild/index.m3u8
 
 
 
+
+
+
+
+
+
+
+
 # ── COCUK ───────────────────────────────
+
+
+
+
+
+
+
+
 
 
 #EXTINF:-1 tvg-id="Minikacocuk" tvg-name="Minikacocuk" group-title="Cocuk" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/minikacocuk.png",Minikacocuk
@@ -1238,14 +1261,11 @@ https://www.youtube.com/embed/6B-nPOdP720?si=qkVCEDbGGpImkRJL
 https://tv.ensonhaber.com/tv24/tv24_360p-1796220460.ts
 https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 
-#EXTINF:-1 tvg-id="Tgrt Haber" tvg-name="Tgrt Haber" group-title="Haber" tvg-logo="https://i.ibb.co/vJJzR8G/tgrthab22.png",Tgrt Haber
+#EXTINF:-1 tvg-id="Tgrt Haber" tvg-name="Tgrt Haber" group-title="Haber" tvg-logo="https://www.canlitv.me/poster/tgrt-haber.png",Tgrt Haber
 https://canli.tgrthaber.com/tgrt.m3u8
 
-
- 
-
-#EXTINF:-1 tvg-id="Sözcütv" tvg-name="Sözcü tv" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sozcutv.png",Sözcü tv
-http://65.108.239.207/sozcutv/index.m3u8
+#EXTINF:-1 tvg-id="SÔZCÛ YOU" tvg-name="SÔZCÛ YOU" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sozcutv.png",SÔZCÛ YOU
+https://www.youtube.com/embed/ztmY_cCtUl0?si=NRRCoAvn5NNRfBOa
 
 #EXTINF:-1 tvg-id="Halktv" tvg-name="Halktv" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/halktv.png",Halktv
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
@@ -1276,6 +1296,8 @@ https://ensonhaber-live.ercdn.net/haberglobal/haberglobal.m3u8
 #EXTINF:-1 tvg-id="Y-Haberglobal" tvg-name="Y-Haberglobal" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/haberglobal.png",Y-Haberglobal
 https://www.youtube.com/embed/EqoCJ8BPxtE?si=C3QGO-0xVrcgPhhT
 
+#EXTINF:-1 tvg-id="ULUSAL" tvg-name="Y-ULUSAL" group-title="Haber" tvg-logo="https://www.canlitv.me/poster/ulusal-kanal.png",ULUSAL
+https://internettv.guventechnology.com/hls/ulusaltv/index.m3u8
 
 #EXTINF:-1 tvg-id="TRTHaber" tvg-name="TRT Haber" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trthaber.png",TRT Haber
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
@@ -1306,7 +1328,19 @@ https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
 
 
 
+
+
+
 # ── SINEMA ───────────────────────────────
+
+
+
+
+
+
+
+
+
 
 #EXTINF:-1 tvg-id="Y-SABAN TV" tvg-name="Y-SABAN TV" group-title="Sinema" tvg-logo="https://tr.canlitv.watch/channels/saban-tv.webp",Y-SABAN TV
 https://www.youtube.com/embed/CrB2M8gKWo0?si=MJc0wG2cL4PhdpGT
@@ -1377,6 +1411,15 @@ https://supermedya.grubu.workers.dev/super_star3/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SUPER MEDIA 4" tvg-name="SUPER MEDIA 4" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",SUPER MEDIA 4
 https://supermedya.grubu.workers.dev/super_star4/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SUPER MEDIA 5" tvg-name="SUPER MEDIA 5" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",SUPER MEDIA 5
+https://supermedya.grubu.workers.dev/super_star5/playlist.m3u8
+
+
+
+#EXTINF:-1 tvg-id="TUVANA" tvg-name="TUVANA" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",TUVANA
+https://proxy.ultrasoner55.workers.dev/?url=https://ip100.radyotelekomtv.com:3730/stream/play.m3u8
+
 
 #EXTINF:-1 tvg-id="Sinematv" tvg-name="Sinematv" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",Sinematv
 http://65.108.239.207/sinema/index.m3u8
