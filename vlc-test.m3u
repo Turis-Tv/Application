@@ -32,8 +32,9 @@ https://tvsms.club/tv.php?kanal=silatv&file=.m3u8?start=LIVE&end=END
 https://tvsms.club/tv.php?kanal=damar&file=.m3u8?start=LIVE&end=END
 
 
+# ── HABER ───────────────────────────────
 
-
-
+#EXTINF:-1 tvg-id="Cnn" tvg-name="Cnn" group-title="Haber" tvg-logo="https://i.ibb.co/JqWCczW/cnnturk1.png",Cnn
+http://85.117.61.84/cnnturk/index.m3u8
 
  
