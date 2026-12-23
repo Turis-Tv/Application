@@ -1320,9 +1320,6 @@ https://canaktv.sabantv.net:3996/stream/play.m3u8
 #EXTINF:-1 tvg-id="Tabiii" tvg-name="Tabiii" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/tabii.png",Tabiii
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
 
-
-
-
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Sinema",Yesilcam TV - 2
 https://www.giniko.com/xml/secure/plist.php?ch=1215
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Sinema",Yesilcam TV - 3
@@ -1334,6 +1331,9 @@ https://www.giniko.com/xml/secure/plist.php?ch=1218
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Sinema",Sinema Turk 3
 https://www.giniko.com/xml/secure/plist.php?ch=1219
 
+
+#EXTINF:-1 tvg-id="SDM" tvg-name="SDM" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",SDM
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 
 
 #EXTINF:-1 tvg-id="Sinematv" tvg-name="Sinematv" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",Sinematv
