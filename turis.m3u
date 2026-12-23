@@ -6,12 +6,9 @@
 
 #EXTINF:-1 tvg-id="TRT1" tvg-name="TRT 1" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trt1.png",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
-https://cdn.codenet.work/streamgo/stremgo123/4904.m3u8
 
-#EXTINF:-1 tvg-id="CNN TU" tvg-name="CNN TU" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trt1.png",CNN TU
-https://www.youtube.com/embed/6N8_r2uwLEc?si=ZOK_jZrIMXt5UtnW
-https://www.youtube.com/watch?v=6N8_r2uwLEc
- https://tatatam.trt1sultanfatihss.workers.dev/https://www.youtube.com/watch?v=6N8_r2uwLEc
+
+
 
 
 
@@ -1221,9 +1218,14 @@ https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 
 # ── HABER ───────────────────────────────
 
-#EXTINF:-1 tvg-id="Cnn1" tvg-name="Cnn1" group-title="Haber" tvg-logo="https://i.ibb.co/JqWCczW/cnnturk1.png",Cnn1
-https://tgn.tulixcdn.com/gin-dvrfl05/gin-cnn-turk/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvOS8yMDI2IDY6MTE6MTEgQU0maGFzaF92YWx1ZT1MRm82ZHkzeVBZTWx1ZCthckJNMkdnPT0mdmFsaWRtaW51dGVzPTE0NDUmc3RybV9sZW49MjQ=<
-http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49261
+
+
+
+#EXTINF:-1 tvg-id="CNN You" tvg-name="CNN TU" group-title="Haber" tvg-logo="https://i.ibb.co/JqWCczW/cnnturk1.png",CNN TU
+https://www.youtube.com/embed/6N8_r2uwLEc?si=ZOK_jZrIMXt5UtnW
+https://www.youtube.com/watch?v=6N8_r2uwLEc
+ 
+
 
 #EXTINF:-1 tvg-id="NTV" tvg-name="NTV" group-title="Haber" tvg-logo="https://i.ibb.co/9c7MvWX/ntv.png",NTV
 http://dygvideo.dygdigital.com/live/hls/puhuntvdai?m3u8
@@ -1236,7 +1238,7 @@ https://www.youtube.com/embed/pqq5c6k70kk?si=birb_TXRjd75PRLM
 #EXTINF:-1 tvg-id="A HABER" tvg-name="A HABER" group-title="Haber" tvg-logo="https://i.ibb.co/1X8nWHc/ahaber.png",A HABER
 https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8
 
-#EXTINF:-1 tvg-id="TV24" tvg-name="TV24" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/24tv.png",TV24
+#EXTINF:-1 tvg-id="TV24" tvg-name="TV24 Yout" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/24tv.png",TV24
 https://www.youtube.com/embed/6B-nPOdP720?si=qkVCEDbGGpImkRJL
 
 
@@ -1247,9 +1249,8 @@ https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 #EXTINF:-1 tvg-id="Tgrt Haber" tvg-name="Tgrt Haber" group-title="Haber" tvg-logo="https://i.ibb.co/vJJzR8G/tgrthab22.png",Tgrt Haber
 https://canli.tgrthaber.com/tgrt.m3u8
 
-#EXTINF:-1 tvg-id="Cnn" tvg-name="Cnn" group-title="Haber" tvg-logo="https://i.ibb.co/JqWCczW/cnnturk1.png",Cnn
-http://85.117.61.84/cnnturk/index.m3u8
-https://www.youtube.com/watch?v=6N8_r2uwLEc
+
+ 
 
 #EXTINF:-1 tvg-id="Sözcütv" tvg-name="Sözcü tv" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sozcutv.png",Sözcü tv
 http://65.108.239.207/sozcutv/index.m3u8
