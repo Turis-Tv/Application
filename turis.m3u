@@ -824,16 +824,7 @@ https://www.giniko.com/xml/secure/plist.php?ch=1165
 https://www.giniko.com/xml/secure/plist.php?ch=1177
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",iFilm English
 https://www.giniko.com/xml/secure/plist.php?ch=1178
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Yesilcam TV - 2
-https://www.giniko.com/xml/secure/plist.php?ch=1215
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Yesilcam TV - 3
-https://www.giniko.com/xml/secure/plist.php?ch=1216
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sinema Turk 1
-https://www.giniko.com/xml/secure/plist.php?ch=1217
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sinema Turk 2
-https://www.giniko.com/xml/secure/plist.php?ch=1218
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Sinema Turk 3
-https://www.giniko.com/xml/secure/plist.php?ch=1219
+
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",POS TV
 https://www.giniko.com/xml/secure/plist.php?ch=1225
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",MBC Persia
@@ -1328,6 +1319,22 @@ https://canaktv.sabantv.net:3996/stream/play.m3u8
 
 #EXTINF:-1 tvg-id="Tabiii" tvg-name="Tabiii" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/tabii.png",Tabiii
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Sinema",Yesilcam TV - 2
+https://www.giniko.com/xml/secure/plist.php?ch=1215
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Sinema",Yesilcam TV - 3
+https://www.giniko.com/xml/secure/plist.php?ch=1216
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Sinema",Sinema Turk 1
+https://www.giniko.com/xml/secure/plist.php?ch=1217
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Sinema",Sinema Turk 2
+https://www.giniko.com/xml/secure/plist.php?ch=1218
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Sinema",Sinema Turk 3
+https://www.giniko.com/xml/secure/plist.php?ch=1219
+
+
 
 #EXTINF:-1 tvg-id="Sinematv" tvg-name="Sinematv" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",Sinematv
 http://65.108.239.207/sinema/index.m3u8
