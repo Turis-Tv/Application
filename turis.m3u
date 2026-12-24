@@ -1495,13 +1495,13 @@ https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 
 
+#EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-name="TRT Muzik" tvg-logo="https://i.imgur.com/JgUzRH8.png" tvg-country="TR" group-title="music",TRT Muzik
+https://cdn-4turkpop.yayin.com.tr/4turkpop/fmp4/kaynak/g-420940.m4s
 
 
 
 
-
-
-#EXTINF:-1 tvg-id="KANAL 19" tvg-name="KANAL 19" group-title="muzik" tvg-logo="https://tr.canlitv.watch/channels/kanal-19.webp",KANAL 19
+#EXTINF:-1 tvg-id="POP TV" tvg-name="POP TV" group-title="muzik" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbNlm-IVOjKdJW05PTjUYKHJXw9XCVSqCBYGZKlBxYdA&s=10",POP TV
 https://live.euromediacenter.com/kanal19/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="ARABEK" tvg-name="ARABEK" group-title="muzik" tvg-logo="https://tr.canlitv.watch/channels/kanal-19.webp",ARABEK
