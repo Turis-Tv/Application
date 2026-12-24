@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="RockStation" tvg-name="Rock Station" group-title="Müzik",Rock Station
+#EXTINF:-1 tvg-id="RockStation" tvg-name="Rock Station" group-title="Rock",Rock Station
 https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_STATION128AAC.aac?/;stream.mp3
 
 #EXTINF:-1 tvg-id="Pop90FM" tvg-name="Pop 90 FM" group-title="Pop" tvg-logo="https://canliradyo.tr/uploads/logos/pop-90-fm.webp",Pop 90 FM
@@ -816,9 +816,6 @@ https://trkvz-radyolar.ercdn.net/asporradyo/chunklist.m3u8
 #EXTINF:-1 tvg-id="ASporRadyo" tvg-name="A Spor Radyo" group-title="Müzik" tvg-logo="https://raw.githubusercontent.com/Turis-Tv/TurisTv-Radyo/main/Logolar/a-spor-radyo.webp",A Spor Radyo
 https://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AbuzerFM" tvg-name="Abuzer FM" group-title="comedy,pop,talk" tvg-logo="https://oetpai.fra1.digitaloceanspaces.com/new_images/onestop_51424770_294131.png",Abuzer FM
-http://live.radyotvonline.com:9030/;stream.nsv
-
 #EXTINF:-1 tvg-id="AcikRadyo" tvg-name="Acik Radyo" group-title="rest-europe,tr,turkey" tvg-logo="https://ui-avatars.com/api/?name=Acik+Radyo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",Acik Radyo
 https://stream.34bit.net/stream.mp3
 
@@ -1357,8 +1354,7 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_AKUSTIK
 #EXTINF:-1 tvg-id="joytürkfm" tvg-name="joytürk fm" group-title="Slow / Romantik",joytürk fm
 https://27783.live.streamtheworld.com/JOY_TURK_SC
 
-#EXTINF:-1 tvg-id="JoyTürkRock" tvg-name="JoyTürk Rock" group-title="Slow / Romantik" tvg-logo="https://api.karnaval.com/v1/stations/joyturk-rock/logos/square",JoyTürk Rock
-http://23613.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac
+#EXTINF:-1 tvg-id="JoyTürkRock" tvg-name="JoyTürk Rock" group-title="Romantik" tvg-logo="https://api.karnaval.com/v1/stations/joyturk-rock/logos/square",JoyTürk Rock
 http://21633.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac?/;stream.mp3
 
 #EXTINF:-1 tvg-id="KalbeDokunanŞarkılar" tvg-name="Kalbe Dokunan Şarkılar" group-title="Slow / Romantik" tvg-logo="https://kalbedokunansarkilar.com.tr/uploads/logom/xlogo_1.png",Kalbe Dokunan Şarkılar
@@ -2130,7 +2126,7 @@ http://yayin1.canliyayin.org:7010/;*.mp3
 #EXTINF:-1 tvg-id="RisaletRadyo" tvg-name="Risalet Radyo" group-title="Dini",Risalet Radyo
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1520b2626.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ROCKFM" tvg-name="ROCK FM" group-title="Rap / Hip-Hop",ROCK FM
+#EXTINF:-1 tvg-id="ROCKFM" tvg-name="ROCK FM" group-title="Rock",ROCK FM
 https://rockfm.rockfm.com.tr:9450/stream
 
 #EXTINF:-1 tvg-id="RomantikSesISPARTA" tvg-name="Romantik Ses ISPARTA" group-title="Pop",Romantik Ses ISPARTA
