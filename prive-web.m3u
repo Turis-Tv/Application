@@ -1,6 +1,10 @@
 #EXTM3U
 
 
+#EXTINF:-1 tvg-name="TEST TV",TEST TV
+https://yenitv.pages.dev/
+
+
 #EXTINF:-1 tvg-name="Naam van de zender",Sifrelerim
 https://sifrelerim.pages.dev/
 
