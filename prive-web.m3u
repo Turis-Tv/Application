@@ -1,5 +1,16 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-name="TEST TV5",TEST TV 5
+https://radyoturis1.pages.dev/
+
+
+#EXTINF:-1 tvg-name="TEST TV 4",TEST TV 4
+https://tvmulayim6.pages.dev/
+
+
+#EXTINF:-1 tvg-name="TEST TV 3",TEST TV 3
+https://turistv6.pages.dev/#/tv
+
 
 #EXTINF:-1 tvg-name="TEST TV 2",TEST TV 2
 https://testturis.pages.dev/
