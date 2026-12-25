@@ -135,6 +135,12 @@ http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49214
 
 
 
+const GINIKO_LINKS = [
+  { name: 'TURIS GINIKO TV', ch: '12345', cat: 'nat', logo: 'https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg' }
+  // of direct: { name:'TURIS GINIKO TV', url:'https://www.giniko.com/xml/secure/plist.php?ch=1136', cat:'nat' }
+];
+
+
 
 
 
