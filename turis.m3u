@@ -132,17 +132,10 @@ https://tytturk-live.ercdn.net/tytturk/tytturk.m3u8
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49214
 
 
-
-
-
 const GINIKO_LINKS = [
-  { name: 'TURIS GINIKO TV', ch: '12345', cat: 'nat', logo: 'https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg' }
+  { name: 'TURIS GINIKO TV', ch: '1136', cat: 'nat', logo: 'https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg' }
   // of direct: { name:'TURIS GINIKO TV', url:'https://www.giniko.com/xml/secure/plist.php?ch=1136', cat:'nat' }
 ];
-
-
-
-
 
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0ej621STXv4/hqdefault.jpg" group-title="Ulusal",Al Jazeera (English)
