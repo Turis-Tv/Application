@@ -1,5 +1,8 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-name="TEST TV6",TEST TV 6
+https://oxax.tv/
+
 #EXTINF:-1 tvg-name="TEST TV5",TEST TV 5
 https://radyoturis1.pages.dev/
 
