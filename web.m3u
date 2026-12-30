@@ -75,18 +75,16 @@ https://turistv13.pages.dev/
 #EXTINF:-1 tvg-name="Turis Radyo 2",Turis Radyo 2
 https://radyoturis2.pages.dev/
 
-
 #EXTINF:-1 tvg-name="Turis TEST",Turis TEST
 http://192.168.0.207:3000
-
-
-
 
 #EXTINF:-1 tvg-name="Turis TV Web" tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Turis TV Web
 https://tv.canlitvvolo.com/tmb-tv-izle/
 #EXTINF:-1 tvg-name="Example" group-title="Web",Example
 https://example.com
 
-
 #EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",TEST 2
 https://turisfilm.pages.dev
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Navi",NAVIGATION
+https://turisnavi.pages.dev/
