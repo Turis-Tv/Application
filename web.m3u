@@ -7,32 +7,32 @@
 #EXTINF:-1 group-title="+18",+18 TOKEN
 https://turis-2027.onrender.com/?source=pwa
 
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",MOVIE
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="MOVIE",MOVIE
 https://turismovie.pages.dev
 
 #EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",TURIS WEB
 https://turisweb.pages.dev
 
 
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Filmler
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="MOVIE",Filmler
 https://turisfilm.pages.dev
 
 
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Radyo 
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="RADYO",Radyo 
 https://turistvradyo.pages.dev
 
 
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Dirilis, Osman
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="DIZI",Dirilis, Osman
 https://tvmulayim.pages.dev/
 
 
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Bein Sport
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="MAC",Bein Sport
 https://ssturis.pages.dev/
 
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Turis Radyo
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="RADYO",Turis Radyo 0
 https://radyoturis1.pages.dev/
 
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Turis Radyo 1
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="RADYO",Turis Radyo 1
 https://radyoturis.pages.dev/
 
 #EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 
