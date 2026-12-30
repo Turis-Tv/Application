@@ -4,87 +4,116 @@
 
 
 
-#EXTINF:-1 group-title="+18",+18 TOKEN
-https://turis-2027.onrender.com/?source=pwa
 
 
-#EXTINF:-1 group-title="WEB",+18 TOKEN
-https://turis-2027.onrender.com/?source=pwa
-
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="MOVIE",MOVIE
-https://turismovie.pages.dev
-
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",TURIS WEB
-https://turisweb.pages.dev
 
 
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="MOVIE",Filmler
-https://turisfilm.pages.dev
 
 
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="RADYO",Radyo 
-https://turistvradyo.pages.dev
 
 
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="DIZI",Dirilis, Osman
-https://tvmulayim.pages.dev/
-
-
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="MAC",Bein Sport
-https://ssturis.pages.dev/
-
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="RADYO",Turis Radyo 0
-https://radyoturis1.pages.dev/
-
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="RADYO",Turis Radyo 1
-https://radyoturis.pages.dev/
-
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 
-https://testturis.pages.dev/
-
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 1
-https://tttturis.pages.dev/
-
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 2
-https://turistvcheck.pages.dev/
-
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 3
-https://yenitv.pages.dev/
-
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 4
-https://turiskanal.pages.dev/
-
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 5
-https://turistv2.pages.dev/
-
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 6
-https://turistv3.pages.dev/
-
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",xxx
-https://turistv5.pages.dev/
-
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Dizi
-https://turistv11.pages.dev/#afleveringen
-
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 7
-https://turistv12.pages.dev/
-
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Test Tv 8
-https://turistv13.pages.dev/
-
-#EXTINF:-1 tvg-name="Turis Radyo 2",Turis Radyo 2
-https://radyoturis2.pages.dev/
-
-#EXTINF:-1 tvg-name="Turis TEST",Turis TEST
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TEST",TEST_2
 http://192.168.0.207:3000
 
-#EXTINF:-1 tvg-name="Turis TV Web" tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Turis TV Web
-https://tv.canlitvvolo.com/tmb-tv-izle/
-#EXTINF:-1 tvg-name="Example" group-title="Web",Example
-https://example.com
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TV",ANA IPTV 
+https://turistv.pages.dev/
 
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",TEST 2
-https://turisfilm.pages.dev
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="WEB",ANA SAYFA 
+https://turisweb.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="FILM",FILMLER & KANALLAR
+https://turismovie.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="FILM",NETFLIX FILMLER
+https://turisfilm.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="RADYO",RADYO_4
+https://turistvradyo.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="RADYO",RADYO_3
+https://radyoturis.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TV",TV-15
+https://radyoturis1.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="RADYO",RADYO_2
+https://radyoturis2.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TV",TV-14
+https://tvmulayim6.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TEST",TEST_1
+https://tvmulayim5.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="DIZI",ERTUGRUL_1
+https://tvmulayim.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TV",TV-13
+https://turiskanal.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TV",TV-12
+https://yenitv.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="RADYO",RADYO_1
+https://tvmulayim1.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TV",TV-11
+https://tvmulayim1.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TV",TV-10
+https://turistv13.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TV",TV-9
+https://turistv12.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="DIZI",ERTUGRUL 
+https://turistv11.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TV",TV-8
+https://turistv8.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TV",TV-7
+https://turistv6.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TV",TV-6
+https://turistv3.pages.dev/#CAT-647-trt1
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TV",TV-5
+https://turistv2.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TV",TV-4
+https://ssturis.pages.dev
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TV",TV-3
+https://turiskanal.pages.dev/
+
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TV",TV-2
+https://turistvcheck.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="SPOR",BEIN-1
+https://tttturis.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TV",TV-1
+https://testturis.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TV",TV
+https://mulayim.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="TEST",TEST
+https://tvturis.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="RADYO",RADYO 
+https://radyo-dv5.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="WEB",CAMI 
+https://camisite2.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="CONTACT",CONTACT
+https://cantactform.pages.dev/
+
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="SPOR",BEIN
+https://beinspor.pages.dev/
 
 #EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="NAVI",TANSIYON
 https://tansiyon.pages.dev/
