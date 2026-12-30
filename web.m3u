@@ -2,9 +2,11 @@
 
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",MOVIE
+https://turismovie.pages.dev
 
-#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",TEST
-https://turisfilm.pages.dev
+#EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",TURIS WEB
+https://turisweb.pages.dev
 
 
 #EXTINF:-1 tvg-logo="https://tvmulayim2.pages.dev/icon-192.png" group-title="Web",Filmler
