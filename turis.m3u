@@ -1227,6 +1227,14 @@ http://65.108.239.207/cartoonnetwork/index.m3u8
 #EXTINF:-1 tvg-id="TRTÇocuk" tvg-name="TRT Çocuk" group-title="Cocuk" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtcocuk.png",TRT Çocuk
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 
+#EXTINF:-1 tvg-id="DIYANET COCUK" tvg-name="DIYANET COCUK" group-title="Cocuk" tvg-logo="",DIYANET COCUK
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
+
+#EXTINF:-1 tvg-id="VIZYON" tvg-name="VIZYON" group-title="Cocuk" tvg-logo="",VIZYON
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/cizgi-film-tv/playlist/0.m3u8
+
+#EXTINF:-1 tvg-id="FX CARTOON" tvg-name="FX CARTOON" group-title="Cocuk" tvg-logo="",FX CARTOON
+https://toonixhls.wns.live/hls/stream.m3u8
 
 # ── HABER ───────────────────────────────
 
@@ -1465,49 +1473,80 @@ http://65.108.239.207/box3/index.m3u8
 #EXTINF:-1 tvg-id="TMB" tvg-name="TMB" group-title="muzik" tvg-logo="https://www.canlitvplayer.com/media/images/tvlogo/492c3501-60f0-40ad-8c72-486efd6f940d_tmb-tv-player.png",TMB
 https://proxy.hdtvcanli.com/http://exchange.cdnrdn.com:9090/TR/tmb-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 
+#EXTINF:-1 tvg-id="TOP POP" tvg-name="TOP POP" tvg-logo=" " tvg-country="TR" group-title="music",TOP POP
+https://yayin.santraltr.com/hls/toppop.m3u8
 
+#EXTINF:-1 tvg-id="SILA TV" tvg-name="SILA TV" tvg-logo=" " tvg-country="TR" group-title="music",SILA TV 
+https://yayin.santraltr.com/hls/silatv.m3u8
 
+#EXTINF:-1 tvg-id="DOST TV" tvg-name="DOST TV" tvg-logo=" " tvg-country="TR" group-title="music",DOST TV 
+https://yayin.santraltr.com/hls/dost.m3u8
 
+#EXTINF:-1 tvg-id="AVIVA TV" tvg-name="AVIVA TV" tvg-logo=" " tvg-country="TR" group-title="music",AVIVA TV
+https://yayin.santraltr.com/hls/vivatv.m3u8
+
+#EXTINF:-1 tvg-id="TVMS TV" tvg-name="TVMS TV" tvg-logo=" " tvg-country="TR" group-title="music",TVMS TV
+https://yayin.santraltr.com/hls/tvsms.m3u8
+
+#EXTINF:-1 tvg-id="4TÛRK TV" tvg-name="4TÛRK TV" tvg-logo=" " tvg-country="TR" group-title="music",4TÛRK TV
+https://cdn-4turkpop.yayin.com.tr/4turkpop/fmp4/kaynak/g-532136.m4s
+
+#EXTINF:-1 tvg-id="TE TR" tvg-name="TE TR" tvg-logo=" " tvg-country="TR" group-title="music",TE TR
+https://host.onlineradyotv.net:8081/tetv/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="SU TV" tvg-name="SU TV" tvg-logo=" " tvg-country="TR" group-title="music",SU TV
+https://live.artidijitalmedya.com/artidijital_sutv/sutv/chunks.m3u8
+
+#EXTINF:-1 tvg-id="CAN TEMPO" tvg-name="CAN TEMPO" tvg-logo=" " tvg-country="TR" group-title="music",CAN TEMPO
+https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/chunks.m3u8
+
+#EXTINF:-1 tvg-id="DAMR" tvg-name="DAMR" tvg-logo=" " tvg-country="TR" group-title="music",DAMR
+https://tatatam.trt1sultanfatihss.workers.dev/https://tvsms.club/tv.php?kanal=damar&file=.m3u8
+
+#EXTINF:-1 tvg-id="ARABESK TV" tvg-name="ARABESK TV" tvg-logo=" " tvg-country="TR" group-title="music",ARABESK TV
+https://tatatam.trt1sultanfatihss.workers.dev/https://tvsms.club/tv.php?kanal=arabeskyeni&file=.m3u8
+
+#EXTINF:-1 tvg-id="GENC TV" tvg-name="GENC TV" tvg-logo=" " tvg-country="TR" group-title="music",GENC TV
+https://tatatam.trt1sultanfatihss.workers.dev/https://tvsms.club/tv.php?kanal=genctv&file=.m3u8
 
 #EXTINF:-1 tvg-id="DreamTurk.tr" tvg-name="Dream Turk" tvg-logo="https://i.imgur.com/vJ8VaZi.png" tvg-country="TR" group-title="music",Dream Turk
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Number1Ask.tr" tvg-name="Number 1 Ask" tvg-logo="https://i.imgur.com/slwbux7.png" tvg-country="TR" group-title="music",Number 1 Ask
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Number1Damar.tr" tvg-name="Number 1 Damar" tvg-logo="https://i.imgur.com/rYtbAGZ.png" tvg-country="TR" group-title="music",Number 1 Damar
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
-#EXTINF:-1 tvg-id="Number1Dance.tr" tvg-name="Number 1 Dance" tvg-logo="https://i.imgur.com/ZM4PSyq.png" tvg-country="TR" group-title="music",Number 1 Dance
+
+#EXTINF:-1 tvg-id="Number1Dance.tr" tvg-name="Number 1 Dance" tvg-logo="https://i.imgur.com/ZM4PSyq.png"tvg-country="TR" group-title="music",Number 1 Dance
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Number1TV.tr" tvg-name="Number 1 TV" tvg-logo="https://i.imgur.com/02cDIBi.png" tvg-country="TR" group-title="music",Number 1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="PowerDance.tr" tvg-name="Power Dance" tvg-logo="https://i.imgur.com/QpPteBO.png" tvg-country="TR" group-title="music",Power Dance
 https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="PowerLove.tr" tvg-name="Power Love" tvg-logo="https://i.imgur.com/0RzUswR.png" tvg-country="TR" group-title="music",Power Love
 https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="PowerTurkAkustik.tr" tvg-name="PowerTurk Akustik" tvg-logo="https://i.imgur.com/driabBO.png" tvg-country="TR" group-title="music",PowerTurk Akustik
 https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="PowerTurkSlow.tr" tvg-name="PowerTurk Slow" tvg-logo="https://i.imgur.com/tQSoQXW.png" tvg-country="TR" group-title="music",PowerTurk Slow
 https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="PowerTurkTaptaze.tr" tvg-name="PowerTurk Taptaze" tvg-logo="https://i.imgur.com/a5nW3HU.png" tvg-country="TR" group-title="music",PowerTurk Taptaze
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-name="TRT Muzik" tvg-logo="https://i.imgur.com/JgUzRH8.png" tvg-country="TR" group-title="music",TRT Muzik
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
-
 
 #EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-name="TRT Muzik" tvg-logo="https://i.imgur.com/JgUzRH8.png" tvg-country="TR" group-title="music",TRT Muzik
 https://cdn-4turkpop.yayin.com.tr/4turkpop/fmp4/kaynak/g-420940.m4s
 
-
-
-
 #EXTINF:-1 tvg-id="POP TV" tvg-name="POP TV" group-title="muzik" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbNlm-IVOjKdJW05PTjUYKHJXw9XCVSqCBYGZKlBxYdA&s=10",POP TV
 https://live.euromediacenter.com/kanal19/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="ARABEK" tvg-name="ARABEK" group-title="muzik" tvg-logo="https://tr.canlitv.watch/channels/kanal-19.webp",ARABEK
-https://tatatam.trt1sultanfatihss.workers.dev/https://tvsms.club/tv.php?kanal=damar&file=.m3u8
-https://tatatam.trt1sultanfatihss.workers.dev/https://tvsms.club/tv.php?kanal=arabeskyeni&file=.m3u8
-https://tatatam.trt1sultanfatihss.workers.dev/https://tvsms.club/tv.php?kanal=genctv&file=.m3u8
-
 
 #EXTINF:-1 tvg-id="AKILLI TV" tvg-name="AKILLI TV" group-title="muzik" tvg-logo="https://tr.canlitv.watch/channels/akilli-tv.webp",AKILLI TV
 https://yayin.santraltr.com/hls/rosatv.m3u8
@@ -1592,6 +1631,9 @@ http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49259
 
 #EXTINF:-1 tvg-id="AYAZ TV" tvg-name="AYAZ TV" group-title="muzik" tvg-logo="https://tv.canlitvvolo.com/media/images/tvlogo/ayaztvaz-tvlive-djmj.webp",AYAZ TV
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
+
+
+
 
 
 
