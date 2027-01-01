@@ -945,8 +945,9 @@ http://65.108.239.207/natgeowild/index.m3u8
 
 
 
-
-
+#EXTINF:-1 tvg-id="CIZGI COCUK" tvg-name="CIZGI COCUK" group-title="Cocuk" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/minikacocuk.png",CIZGI COCUK
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/cizgi-film-tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Minikacocuk" tvg-name="Minikacocuk" group-title="Cocuk" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/minikacocuk.png",Minikacocuk
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
