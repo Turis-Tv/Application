@@ -1,5 +1,13 @@
 #EXTM3U
+#EXTINF:-1,Bein Spor
+https://beinspor.pages.dev/
+#EXTINF:-1,Radyo
+https://radyoturis.pages.dev/
 #EXTINF:-1,YouTube
 https://www.youtube.com
-#EXTINF:-1,Benim Sayfam
-https://uw-link-hier.com
+#EXTINF:-1,Cami
+https://camisite2.pages.dev/
+#EXTINF:-1,Navigasyon
+https://turisnavi.pages.dev/
+#EXTINF:-1,Yedek
+yedek
