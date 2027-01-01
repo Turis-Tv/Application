@@ -1257,8 +1257,7 @@ https://cdn-4turkpop.yayin.com.tr/4turkpop/fmp4/kaynak/g-420940.m4s
 #EXTINF:-1 tvg-id="POP TV" tvg-name="POP TV" group-title="muzik" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbNlm-IVOjKdJW05PTjUYKHJXw9XCVSqCBYGZKlBxYdA&s=10",POP TV
 https://live.euromediacenter.com/kanal19/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="AKILLI TV" tvg-name="AKILLI TV" group-title="muzik" tvg-logo="https://tr.canlitv.watch/channels/akilli-tv.webp",AKILLI TV
-https://yayin.santraltr.com/hls/rosatv.m3u8
+
 
 #EXTINF:-1 tvg-id="KRALPOP" tvg-name="KRAL POP" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",KRAL POP
 http://dygvideo.dygdigital.com/live/hls/kralpop?m3u8
@@ -1280,9 +1279,6 @@ https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="POWER TÜRK TAPTAZE" tvg-name="POWER TÜRK TAPTAZE" group-title="muzik",POWER TÜRK TAPTAZE
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 http://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="POWER TÜRK EN IYILER" tvg-name="POWER TÜRK EN IYILER" group-title="muzik",POWER TÜRK EN IYILER
-https://livetv.powerapp.com.tr/pturkeniyiler/eniyiler.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="POWER TÜRK SLOW" tvg-name="POWER TÜRK SLOW" group-title="muzik",POWER TÜRK SLOW
 https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
@@ -1319,12 +1315,6 @@ https://yayin.santraltr.com/hls/arabeskyeni.m3u8
 
 #EXTINF:-1 tvg-id="NR 1 DAMAR" tvg-name="NR 1 DAMAR" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",NR 1 DAMAR
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8?start=LIVE&end=END
-
-
-
-
-
-
 
 #EXTINF:-1 tvg-id="NR 1 TÜRK" tvg-name="NR 1 TÜRK" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/nr1turk.png",NR 1 TÜRK
 https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
