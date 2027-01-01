@@ -1183,8 +1183,7 @@ https://proxy.ultrasoner55.workers.dev/?url=https://ip100.radyotelekomtv.com:373
 #EXTINF:-1 tvg-id="TUVANA" tvg-name="TUVANA" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",TUVANA
 https://proxy.ultrasoner55.workers.dev/?url=https://ip100.radyotelekomtv.com:3730/stream/play.m3u8
 
-#EXTINF:-1 tvg-id="TMB" tvg-name="TMB" group-title="muzik" tvg-logo="https://www.canlitvplayer.com/media/images/tvlogo/492c3501-60f0-40ad-8c72-486efd6f940d_tmb-tv-player.png",TMB
-https://proxy.hdtvcanli.com/http://exchange.cdnrdn.com:9090/TR/tmb-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+
 
 #EXTINF:-1 tvg-id="TOP POP" tvg-name="TOP POP" tvg-logo=" " tvg-country="TR" group-title="music",TOP POP
 https://yayin.santraltr.com/hls/toppop.m3u8
@@ -1202,7 +1201,7 @@ https://yayin.santraltr.com/hls/vivatv.m3u8
 https://yayin.santraltr.com/hls/tvsms.m3u8
 
 #EXTINF:-1 tvg-id="4TÛRK TV" tvg-name="4TÛRK TV" tvg-logo=" " tvg-country="TR" group-title="music",4TÛRK TV
-https://cdn-4turkpop.yayin.com.tr/4turkpop/fmp4/kaynak/g-532136.m4s
+https://cdn-4turkpop.yayin.com.tr/4turkpop/fmp4/kaynak/g-550845.m4s
 
 #EXTINF:-1 tvg-id="TE TR" tvg-name="TE TR" tvg-logo=" " tvg-country="TR" group-title="music",TE TR
 https://host.onlineradyotv.net:8081/tetv/tracks-v1a1/mono.m3u8
@@ -1213,8 +1212,7 @@ https://live.artidijitalmedya.com/artidijital_sutv/sutv/chunks.m3u8
 #EXTINF:-1 tvg-id="CAN TEMPO" tvg-name="CAN TEMPO" tvg-logo=" " tvg-country="TR" group-title="music",CAN TEMPO
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/chunks.m3u8
 
-#EXTINF:-1 tvg-id="DAMR" tvg-name="DAMR" tvg-logo=" " tvg-country="TR" group-title="music",DAMR
-https://tatatam.trt1sultanfatihss.workers.dev/https://tvsms.club/tv.php?kanal=damar&file=.m3u8
+
 
 #EXTINF:-1 tvg-id="ARABESK TV" tvg-name="ARABESK TV" tvg-logo=" " tvg-country="TR" group-title="music",ARABESK TV
 https://tatatam.trt1sultanfatihss.workers.dev/https://tvsms.club/tv.php?kanal=arabeskyeni&file=.m3u8
@@ -1222,8 +1220,7 @@ https://tatatam.trt1sultanfatihss.workers.dev/https://tvsms.club/tv.php?kanal=ar
 #EXTINF:-1 tvg-id="GENC TV" tvg-name="GENC TV" tvg-logo=" " tvg-country="TR" group-title="music",GENC TV
 https://tatatam.trt1sultanfatihss.workers.dev/https://tvsms.club/tv.php?kanal=genctv&file=.m3u8
 
-#EXTINF:-1 tvg-id="DreamTurk.tr" tvg-name="Dream Turk" tvg-logo="https://i.imgur.com/vJ8VaZi.png" tvg-country="TR" group-title="music",Dream Turk
-https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
+
 
 #EXTINF:-1 tvg-id="Number1Ask.tr" tvg-name="Number 1 Ask" tvg-logo="https://i.imgur.com/slwbux7.png" tvg-country="TR" group-title="music",Number 1 Ask
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
