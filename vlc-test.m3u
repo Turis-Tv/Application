@@ -15,6 +15,11 @@
 
 
 
+
+
+#EXTINF:-1 tvg-id="AKILLI TV" tvg-name="AKILLI TV" group-title="muzik" tvg-logo="https://tr.canlitv.watch/channels/akilli-tv.webp",AKILLI TV
+https://yayin.santraltr.com/hls/rosatv.m3u8
+
 #EXTINF:-1 tvg-id="DREAM TÜRK 1" tvg-name="DREAM TÜRK 1" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",DREAM TÜRK 1
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 
