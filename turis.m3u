@@ -1161,47 +1161,27 @@ https://supermedya.grubu.workers.dev/super_star5/playlist.m3u8
 https://proxy.ultrasoner55.workers.dev/?url=https://ip100.radyotelekomtv.com:3730/stream/play.m3u8
 
 
-#EXTINF:-1 tvg-id="Sinematv" tvg-name="Sinematv" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",Sinematv
-http://65.108.239.207/sinema/index.m3u8
 
-#EXTINF:-1 tvg-id="Sinematv2" tvg-name="Sinematv2" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinema2.png",Sinematv2
-http://65.108.239.207/sinema2/index.m3u8
 
-#EXTINF:-1 tvg-id="Sinema1001" tvg-name="Sinema1001" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinema1001.png",Sinema1001
-http://65.108.239.207/sinema1001/index.m3u8
 
-#EXTINF:-1 tvg-id="Sinema1002" tvg-name="Sinema1002" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinema1002.png",Sinema1002
-http://65.108.239.207/sinema1002/index.m3u8
 
-#EXTINF:-1 tvg-id="Beinmovieaction1" tvg-name="Beinmovieaction1" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/beinmoviesaction.png",Beinmovieaction1
-http://65.108.239.207/bsaction1/index.m3u8
 
-#EXTINF:-1 tvg-id="Beinmoviesstars" tvg-name="Beinmoviesstars" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/beinmoviesstars.png",Beinmoviesstars
-http://65.108.239.207/bsstars/index.m3u8
 
-#EXTINF:-1 tvg-id="Beinmoviesturk" tvg-name="Beinmoviesturk" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/beinmoviesturk.png",Beinmoviesturk
-http://65.108.239.207/bsturk/index.m3u8
 
-#EXTINF:-1 tvg-id="Beinmoviespremier1" tvg-name="Beinmoviespremier1" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/beinmoviespremiere.png",Beinmoviespremier1
-http://65.108.239.207/bspremier1/index.m3u8
 
-#EXTINF:-1 tvg-id="Beinmoviesfamily" tvg-name="Beinmoviesfamily" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/beinmoviesfamily.png",Beinmoviesfamily
-http://65.108.239.207/bsfamily/index.m3u8
 
-#EXTINF:-1 tvg-id="Beinmoviescomedy" tvg-name="Beinmoviescomedy" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/beinseriescomedy.png",Beinmoviescomedy
-http://65.108.239.207/bscomedy/index.m3u8
 
-#EXTINF:-1 tvg-id="Boxoffice1" tvg-name="Boxoffice 1" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/beinbox_office1.png",Boxoffice 1
-http://65.108.239.207/box1/index.m3u8
 
-#EXTINF:-1 tvg-id="Boxoffice2" tvg-name="Boxoffice 2" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/beinbox_office2.png",Boxoffice 2
-http://65.108.239.207/box2/index.m3u8
 
-#EXTINF:-1 tvg-id="Boxoffice3" tvg-name="Boxoffice 3" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/beinbox_office3.png",Boxoffice 3
-http://65.108.239.207/box3/index.m3u8
+
+
+
 
 
 # ── MUZIK ───────────────────────────────
+
+#EXTINF:-1 tvg-id="TUVANA" tvg-name="TUVANA" group-title="muzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinematv.png",TUVANA
+https://proxy.ultrasoner55.workers.dev/?url=https://ip100.radyotelekomtv.com:3730/stream/play.m3u8
 
 #EXTINF:-1 tvg-id="TMB" tvg-name="TMB" group-title="muzik" tvg-logo="https://www.canlitvplayer.com/media/images/tvlogo/492c3501-60f0-40ad-8c72-486efd6f940d_tmb-tv-player.png",TMB
 https://proxy.hdtvcanli.com/http://exchange.cdnrdn.com:9090/TR/tmb-tr/index.m3u8?token=filbox_oztnvqmfK83KS
@@ -1380,12 +1360,6 @@ https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/mai
 
 #EXTINF:-1 tvg-id="Beinsports1HD" tvg-name="Beinsports 1 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/beinsports1.png",Beinsports 1 HD
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/1.m3u8
-https://cdn.codenet.work:443/streamgo/stremgo123/4864.m3u8
-https://zeus645423.cfd/b1/index.txt
-https://zeus645423.cfd/b1local/index.txt
-https://ladyboy.yedektv.cfd//beyin1/index.m3u8
-https://saraydorf.de/cors/tinhls_proxy.php?url=https://zeus728177.cfd/m/AfW3D_eqpUGCwry079KPUB-7uozpVj6pHDXbrXEfm54WWSmSMqtLPSMBeA
-https://atakannn19833.lxi.be/vaybe.php?url=https://vavoo.to/vavoo-iptv/play/38404756531618c87fcc66
 https://atakannn19833.lxi.be/vaybe.php?url=https://vavoo.to/vavoo-iptv/play/267105889a25a483e5e80
 https://atakannn19833.lxi.be/vaybe.php?url=https://vavoo.to/vavoo-iptv/play/5934938605e361d7e0ff0
 https://atakannn19833.lxi.be/vaybe.php?url=https://vavoo.to/vavoo-iptv/play/342898470360b159ef8301
@@ -1394,83 +1368,104 @@ https://atakannn19833.lxi.be/vaybe.php?url=https://vavoo.to/vavoo-iptv/play/2233
 https://atakannn19833.lxi.be/vaybe.php?url=https://vavoo.to/vavoo-iptv/play/1536730627bbf8f95ca477
 https://zeus728177.cfd/m/AQ_b_k6Gpqj7Qy0i_yKxcXMFiQaOoKT7G8T88uPqxAD7OMpACFB_8_FO-A
 https://zeus728177.cfd/m/AdT3X0_Bx72c-PfoLhMLMGmXf0KyulWTxebkdj4UY4nh4wrsA5949xWSgg
+https://cdn.codenet.work:443/streamgo/stremgo123/4864.m3u8
+https://zeus645423.cfd/b1/index.txt
+https://zeus645423.cfd/b1local/index.txt
+https://ladyboy.yedektv.cfd//beyin1/index.m3u8
+https://saraydorf.de/cors/tinhls_proxy.php?url=https://zeus728177.cfd/m/AfW3D_eqpUGCwry079KPUB-7uozpVj6pHDXbrXEfm54WWSmSMqtLPSMBeA
+https://atakannn19833.lxi.be/vaybe.php?url=https://vavoo.to/vavoo-iptv/play/38404756531618c87fcc66
+
 
 
 
 
 #EXTINF:-1 tvg-id="Beinsports2HD" tvg-name="Beinsports 2 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/beinsports2.png",Beinsports 2 HD
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/2.m3u8
-https://ladyboy.yedektv.cfd//b2/index.m3u8
 https://ladyboy.ardastream2.cfd//b2/index.m3u8
+https://ladyboy.yedektv.cfd//b2/index.m3u8
 https://zeus728177.cfd/m/AbRrzZIB2isA9iNhXX-elOiqBsZTud-BrzGAZoaw7llX4l4nzNKb-NRxZw
 https://zeus645423.cfd/b2/index.txt
 https://cdn.codenet.work:443/streamgo/stremgo123/4865.m3u8
 
+
+
 #EXTINF:-1 tvg-id="Beinsports3HD" tvg-name="Beinsports 3 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/beinsports3.png",Beinsports 3 HD
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/3.m3u8
+https://ladyboy.ardastream2.cfd//b3/index.m3u8
+https://ladyboy.yedektv.cfd//b3/index.m3u8
 https://cdn.codenet.work:443/streamgo/stremgo123/4866.m3u8
 https://zeus645423.cfd/b3/index.txt
 https://zeus728177.cfd/m/AVRkUy1tqBU4WTw4EpcJfGKHvMudQpO_hHEGB6oLBBWOh3QxijTdU4d8fg
-https://ladyboy.ardastream2.cfd//b3/index.m3u8
-https://ladyboy.yedektv.cfd//b3/index.m3u8
+
+
 
 #EXTINF:-1 tvg-id="Beinsports4HD" tvg-name="Beinsports 4 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/beinsports4.png",Beinsports 4 HD
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/4.m3u8
+https://ladyboy.yedektv.cfd//b4/index.m3u8
+https://ladyboy.ardastream2.cfd//b4/index.m3u8
 https://zeus728177.cfd/m/AYQrT7gkQAQ1icThIousImdM-63WjoJad35HzlZALHGv3G-3ZkWcMVCy8Q
 https://zeus645423.cfd/b4/index.txt
 https://cdn.codenet.work:443/streamgo/stremgo123/4867.m3u8
-https://ladyboy.yedektv.cfd//b4/index.m3u8
-https://ladyboy.ardastream2.cfd//b4/index.m3u8
+
 
 #EXTINF:-1 tvg-id="Beinsports5HD" tvg-name="Beinsports 5 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/beinsports5.png",Beinsports 5 HD
-https://ladyboy.ardastream2.cfd//b5/index.m3u8
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/5.m3u8
+https://ladyboy.ardastream2.cfd//b5/index.m3u8
+https://ladyboy.yedektv.cfd//b5/index.m3u8
 https://cdn.codenet.work:443/streamgo/stremgo123/4868.m3u8
 https://zeus645423.cfd/b5/index.txt
 https://zeus728177.cfd/m/AZ23FRgHsAS9vDqw87NYPrVPle8GMP4jkVC_GAfnkQsx-wyhjP-HC9Qcmg
-https://ladyboy.yedektv.cfd//b5/index.m3u8
+
 
 #EXTINF:-1 tvg-id="BeinsportsMax1HD" tvg-name="Beinsports  Max 1 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/beinsportsmax1.png",Beinsports  Max 1 HD
+https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/7.m3u8
+https://ladyboy.yedektv.cfd//bm1/index.m3u8
+https://ladyboy.ardastream2.cfd//bm1/index.m3u8
 https://zeus728177.cfd/m/AditgajqctYiT1cVqMNgqo8d9TBhpGgUNcAPeBANbW1y-KGna6xcs7bXXg
 https://zeus645423.cfd/b1max/index.txt
 https://cdn.codenet.work:443/streamgo/stremgo123/4870.m3u8
-https://ladyboy.yedektv.cfd//bm1/index.m3u8
-https://ladyboy.ardastream2.cfd//bm1/index.m3u8
-https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/7.m3u8
+
+
 
 #EXTINF:-1 tvg-id="BeinsportsMax2HD" tvg-name="Beinsports Max 2 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/beinsportsmax2.png",Beinsports Max 2 HD
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/8.m3u8
+https://ladyboy.ardastream2.cfd//bm2/index.m3u8
+https://ladyboy.yedektv.cfd//bm2/index.m3u8
 https://cdn.codenet.work:443/streamgo/stremgo123/4871.m3u8
 https://zeus728177.cfd/m/AQwnoaIJtrx7E66uBLJv84mW73rbPhYQpPi94CetKwbYUcyWFE01yDjdYw
 https://zeus645423.cfd/b2max/index.txt
-https://ladyboy.ardastream2.cfd//bm2/index.m3u8
-https://ladyboy.yedektv.cfd//bm2/index.m3u8
 
 #EXTINF:-1 tvg-id="BeinsportsHaberHD" tvg-name="Beinsports Haber HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/beinsportshaber.png",Beinsports Haber HD
-https://cdn.codenet.work:443/streamgo/stremgo123/4869.m3u8
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/6.m3u8
+https://cdn.codenet.work:443/streamgo/stremgo123/4869.m3u8
+
 
 #EXTINF:-1 tvg-id="SSport1HD" tvg-name="S Sport 1 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/s_sport.png",S Sport 1 HD
-https://zeus728177.cfd/m/ATtYEeFUFLOf-KI04kAsq4o3xF4rdcoflQnlAHSDrcII-5PTOWkWMDiziA
-https://zeus645423.cfd/s1/index.txt
-https://cdn.codenet.work:443/streamgo/stremgo123/4879.m3u8
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/9.m3u8
 https://ladyboy.yedektv.cfd//ss/index.m3u8
 https://ladyboy.ardastream2.cfd//ss/index.m3u8
+https://zeus728177.cfd/m/ATtYEeFUFLOf-KI04kAsq4o3xF4rdcoflQnlAHSDrcII-5PTOWkWMDiziA
+https://zeus645423.cfd/s1/index.txt
+https://cdn.codenet.work:443/streamgo/stremgo123/4879.m3u8
+
+
 
 #EXTINF:-1 tvg-id="SSport2HD" tvg-name="S Sport 2 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/s_sport2.png",S Sport 2 HD
-https://zeus728177.cfd/m/ASYxFjDf3m6NoMOJqhwq_TDP1EgrpCAoSrA2JqNluFOTW_NehrV9ykI-gA
-https://zeus645423.cfd/s2/index.txt
-https://cdn.codenet.work:443/streamgo/stremgo123/4880.m3u8
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/10.m3u8
 https://ladyboy.ardastream2.cfd//ss2/index.m3u8
 https://ladyboy.yedektv.cfd//ss2/index.m3u8
+https://zeus728177.cfd/m/ASYxFjDf3m6NoMOJqhwq_TDP1EgrpCAoSrA2JqNluFOTW_NehrV9ykI-gA
+https://zeus645423.cfd/s2/index.txt
+https://cdn.codenet.work:443/streamgo/stremgo123/4880.m3u8
+
+
 
 #EXTINF:-1 tvg-id="SporSmart1HD" tvg-name="Spor Smart 1 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/sporsmart.png",Spor Smart 1 HD
+https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/26.m3u8
 https://zeus728177.cfd/m/AStps6_EX4ze5B5P99rbbYntKG8ykpAMG8PFbw0WK6rO-t6VDPvKmq924w
 https://zeus645423.cfd/smart1/index.txt
 https://cdn.codenet.work:443/streamgo/stremgo123/4909.m3u8
-https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/26.m3u8
+
 
 #EXTINF:-1 tvg-id="SporSmart2HD" tvg-name="Spor Smart 2 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/sporsmart2.png",Spor Smart 2 HD
 https://zeus728177.cfd/m/Aasb7eW_e0iYO-h_VaHdGcEKWgtypffqqFte3uf4f4TIa2umhP4keBqXXw
@@ -1479,44 +1474,49 @@ https://cdn.codenet.work:443/streamgo/stremgo123/4881.m3u8
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/27.m3u8
 
 #EXTINF:-1 tvg-id="TivibusporHD" tvg-name="Tivibu spor HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/tivibuspor.png",Tivibu spor HD
+https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/18.m3u8
 https://cdn.codenet.work:443/streamgo/stremgo123/4882.m3u8
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/17.m3u8
 https://zeus728177.cfd/m/AR0mQT0E64Lhq5Np7QaR0RNaxEmpNc5_v0XS-w7wS980Fvkr0C1Ehc8TFg
 https://zeus728177.cfd/m/AYJrw5i9rNTSZq9PI9X2XMslA1hpBuRYsMcwkfqUEKTb_xNoz3HgfqOiVg
 https://zeus645423.cfd/tivibu/index.txt
 https://cdn.codenet.work:443/streamgo/stremgo123/4892.m3u8
-https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/18.m3u8
+
 
 #EXTINF:-1 tvg-id="TivibuSpor2HD" tvg-name="Tivibu Spor 2 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/tivibuspor2.png",Tivibu Spor 2 HD
+https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/19.m3u8
 https://zeus728177.cfd/m/AVjz7XvKnMTkixjHSiCoHGf8HgQuZ2XawnNDeRh-CipoT0qzJyjtMGY03g
 https://zeus645423.cfd/tivibu1/index.txt
 https://cdn.codenet.work:443/streamgo/stremgo123/4883.m3u8
-https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/19.m3u8
+
 
 #EXTINF:-1 tvg-id="TivibuSpor3HD" tvg-name="Tivibu Spor 3 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/tivibuspor3.png",Tivibu Spor 3 HD
+https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/20.m3u8
 https://zeus728177.cfd/m/AXC7_mnsSVY9FYl4zXzmWm2f-wjbSJKEUj-1ou9JNv5nYfFHOhdALOVyUw
 https://zeus645423.cfd/tivibu2/index.txt
 https://cdn.codenet.work:443/streamgo/stremgo123/4884.m3u8
-https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/20.m3u8
+
 
 #EXTINF:-1 tvg-id="TivibuSpor4HD" tvg-name="Tivibu Spor 4 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/tivibuspor4.png",Tivibu Spor 4 HD
+https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/21.m3u8
 https://zeus645423.cfd/tivibu3/index.txt
 https://cdn.codenet.work:443/streamgo/stremgo123/4885.m3u8
-https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/21.m3u8
+
 
 #EXTINF:-1 tvg-id="TRT1HD" tvg-name="TRT1 HD" group-title="Ulusal" tvg-logo="https://saraydorf.de/spor/img/logo/trt1.png",TRT1 HD
-https://cdn.codenet.work:443/streamgo/stremgo123/4904.m3u8
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/22.m3u8
+https://ladyboy.ardastream2.cfd//trt1/index.m3u8
+https://ladyboy.yedektv.cfd//trt1/index.m3u8
+https://cdn.codenet.work:443/streamgo/stremgo123/4904.m3u8
 https://zeus728177.cfd/m/AWA5LVCxuafGM_YMAwhJu9wxdvciYM_xECgYzeR8g0o_qy3_Uhjmxgoqrw
 https://zeus645423.cfd/xtrt1/index.txt
 https://zeus728177.cfd/m/AcIlAFKWG_rNagQ82o81XEL_nNd09JjRqu_eX3ntLi4XgzcGzzKO4X6IuA
-https://ladyboy.ardastream2.cfd//trt1/index.m3u8
-https://ladyboy.yedektv.cfd//trt1/index.m3u8
+
 
 #EXTINF:-1 tvg-id="TRTSporHD" tvg-name="TRT Spor HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/trtspor.png",TRT Spor HD
+https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/23.m3u8
 https://zeus645423.cfd/xtrtspor/index.txt
 https://cdn.codenet.work:443/streamgo/stremgo123/4874.m3u8
-https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/23.m3u8
 https://zeus728177.cfd/m/AZeC9SABvAjm0X-frGHthaZ8gYL5wJoCB9tR73Qmraz8o3bbloGO4NBpNw
 
 #EXTINF:-1 tvg-id="Trtspor" tvg-name="Trtspor" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/trtspor.png",Trtspor
@@ -1524,10 +1524,11 @@ https://ladyboy.yedektv.cfd//trtspor/index.m3u8
 https://ladyboy.ardastream2.cfd//trtspor/index.m3u8
 
 #EXTINF:-1 tvg-id="TRTSporYildizHD" tvg-name="TRT Spor Yildiz HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/trtspor-yildiz.png",TRT Spor Yildiz HD
+https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/24.m3u8
 https://zeus728177.cfd/m/AbsaqNf7VMbnhnt7bHKysNZ_5EIp1vT1TMGdd_u2hRkfL0ajnedSWQ1QEQ
 https://zeus645423.cfd/trtyildiz/index.txt
 https://cdn.codenet.work:443/streamgo/stremgo123/4875.m3u8
-https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/24.m3u8
+
 
 #EXTINF:-1 tvg-id="Eurosport1HD" tvg-name="Eurosport 1 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/eurosport1.png",Eurosport 1 HD
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/28.m3u8
@@ -1542,8 +1543,9 @@ https://cdn.codenet.work:443/streamgo/stremgo123/4873.m3u8
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/29.m3u8
 
 #EXTINF:-1 tvg-id="HT-SporHD" tvg-name="HT-Spor HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/htspor.png",HT-Spor HD
-https://cdn.codenet.work:443/streamgo/stremgo123/4877.m3u8
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/30.m3u8
+https://cdn.codenet.work:443/streamgo/stremgo123/4877.m3u8
+
 
 #EXTINF:-1 tvg-id="FBTVHD" tvg-name="FB TV HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/fbtv.png",FB TV HD
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/55.m3u8
@@ -1572,10 +1574,11 @@ https://zeus728177.cfd/m/AdDWrwokRw2suz6EDVgCemL7M7ja0uKAt6S2ijF-6lAR4RZI-lQNC_H
 https://zeus728177.cfd/m/AYNqcxVlMNG2kp5a3Rh1xFg1q4ucYtu3Ym17-XeDC3I9kSDgb0Kl1Jm3Dw
 
 #EXTINF:-1 tvg-id="TabiiSpor1HD" tvg-name="Tabii Spor 1 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/tabii.png",Tabii Spor 1 HD
+https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/32.m3u8
 https://zeus728177.cfd/m/Aem_KkHQsCC-NLqNMp3LUy31Oz5Vu0yk_KMlNA7l7hfYTEp8YYyFethYxw
 https://zeus645423.cfd/tabii1/index.txt
 https://cdn.codenet.work:443/streamgo/stremgo123/4925.m3u8
-https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/32.m3u8
+
 
 #EXTINF:-1 tvg-id="TabiiSpor2HD" tvg-name="Tabii Spor 2 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/tabii.png",Tabii Spor 2 HD
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/33.m3u8
@@ -1584,11 +1587,12 @@ https://zeus645423.cfd/tabii2/index.txt
 https://zeus728177.cfd/m/AWIBkBKDA356lUj17DMDj5fOHLWFYOCAALKQ0ma2nVs3wMtyf67bLWUApg
 
 #EXTINF:-1 tvg-id="TabiiSpor3HD" tvg-name="Tabii Spor 3 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/tabii.png",Tabii Spor 3 HD
+https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/34.m3u8
 https://zeus728177.cfd/m/Aex_pznha2kyEUJI5SuMAKkfqnlgv6di-w-M3CtlK74bn5po3n98X0PROw
 https://zeus645423.cfd/tabii3/index.txt
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/35.m3u8
 https://cdn.codenet.work:443/streamgo/stremgo123/4888.m3u8
-https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/34.m3u8
+
 
 #EXTINF:-1 tvg-id="TabiiSpor4HD" tvg-name="Tabii Spor 4 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/tabii.png",Tabii Spor 4 HD
 https://zeus728177.cfd/m/AXCXDboKDUuTSRC3kvZIO8QKYKh1VB0DfSoBBvXx7oq_CNbSCLuTP9MquA
@@ -1602,9 +1606,9 @@ https://zeus645423.cfd/tabii5/index.txt
 https://zeus728177.cfd/m/Af4jkjnyPhJQRNqeNXuM9DIvXDpOcILSCToKGtebxaZ5venrSO1R-oFBIg
 
 #EXTINF:-1 tvg-id="TabiiSpor6HD" tvg-name="Tabii Spor 6 HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/tabii.png",Tabii Spor 6 HD
+https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/37.m3u8
 https://zeus728177.cfd/m/AWWTBO2M_t4LySKTaEukUHlsVhvTo86yAzBER4IQaRsrFJpWxYevrIAA2w
 https://zeus645423.cfd/tabii6/index.txt
-https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/37.m3u8
 https://cdn.codenet.work:443/streamgo/stremgo123/4891.m3u8
 
 #EXTINF:-1 tvg-id="ExxenHD" tvg-name="Exxen HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/exxen.png",Exxen HD
@@ -1623,11 +1627,11 @@ https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/46.m3u8
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/47.m3u8
 
 #EXTINF:-1 tvg-id="A-SporHD" tvg-name="A-Spor HD" group-title="Spor" tvg-logo="https://saraydorf.de/spor/img/logo/aspor.png",A-Spor HD
-https://cdn.codenet.work:443/streamgo/stremgo123/4876.m3u8
-https://zeus728177.cfd/m/AUd_Ozq4PAP2MkfGZ0GJ9YgZ7E07-ArQTeVBF5coMDGoZOz2naA7fYx5qQ
-https://zeus645423.cfd/xaspor/index.txt
 https://ladyboy.yedektv.cfd//aspor/index.m3u8
 https://ladyboy.ardastream2.cfd//aspor/index.m3u8
+https://zeus728177.cfd/m/AUd_Ozq4PAP2MkfGZ0GJ9YgZ7E07-ArQTeVBF5coMDGoZOz2naA7fYx5qQ
+https://zeus645423.cfd/xaspor/index.txt
+https://cdn.codenet.work:443/streamgo/stremgo123/4876.m3u8
 
 
 # ── RADYO ───────────────────────────────
@@ -2713,12 +2717,6 @@ https://ovhv47.twincdn.com/videos/16/16148/16148_720p.mp4
 #EXTINF:-1 tvg-id="XXX78" tvg-name="XXX 78" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 78
 https://sexo18.net/content/2015/november/cuteteen.mp4
 
-#EXTINF:-1 tvg-id="XXX79" tvg-name="XXX 79" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 79
-https://sexo18.net/content/2019/januar/young-babes-with-sexy-butts-at-night-club.mp4
-
-#EXTINF:-1 tvg-id="XXX80" tvg-name="XXX 80" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 80
-https://sexo18.net/content/2019/januar/young-babes-facialized-after-hard-fucking.mp4
-
 #EXTINF:-1 tvg-id="XXX81" tvg-name="XXX 81" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 81
 https://ovhv47.twincdn.com/videos/16/16162/16162_720p.mp4
 
@@ -2827,72 +2825,6 @@ https://ovhv47.twincdn.com/videos/16/16115/16115_720p.mp4
 
 #EXTINF:-1 tvg-id="XXX118" tvg-name="XXX 118" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 118
 https://ovhv47.twincdn.com/videos/16/16113/16113_720p.mp4
-
-#EXTINF:-1 tvg-id="XXX119" tvg-name="XXX 119" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 119
-https://sexo18.net/content/2019/januar/vip-babes-having-orgy-in-the-club.mp4
-
-#EXTINF:-1 tvg-id="XXX120" tvg-name="XXX 120" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 120
-https://sexo18.net/content/2019/januar/vip-babes-having-hard-sex-at-night.mp4
-
-#EXTINF:-1 tvg-id="XXX121" tvg-name="XXX 121" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 121
-https://sexo18.net/content/2019/februar/vienna-black-facialized-after-rough-sex.mp4
-
-#EXTINF:-1 tvg-id="XXX122" tvg-name="XXX 122" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 122
-https://sexo18.net/content/2019/februar/ukrainian-lady-lina-arian-hardly-fucked.mp4
-
-#EXTINF:-1 tvg-id="XXX123" tvg-name="XXX 123" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 123
-https://sexo18.net/content/2019/januar/tiffany-doll-sharing-tiny-ass-to-negotiate-rent.mp4
-
-#EXTINF:-1 tvg-id="XXX124" tvg-name="XXX 124" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 124
-https://sexo18.net/content/2016/februar/26.mp4
-
-#EXTINF:-1 tvg-id="XXX125" tvg-name="XXX 125" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 125
-http://tube.paperstreetcash.com/8mins/exxxtrasmall/exxxtrasmall_rissa_maxxx_8minutes.mp4
-
-#EXTINF:-1 tvg-id="XXX126" tvg-name="XXX 126" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 126
-http://tube.paperstreetcash.com/12mins/rubateen/rubateen_neona_12minute.mp4
-
-#EXTINF:-1 tvg-id="XXX127" tvg-name="XXX 127" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 127
-http://tube.paperstreetcash.com/8mins/exxxtrasmall/exxxtrasmall_lacie_channing_8minutes.mp4
-
-#EXTINF:-1 tvg-id="XXX128" tvg-name="XXX 128" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 128
-http://tube.paperstreetcash.com/12mins/rubateen/rubateen_ilina_12minute.mp4
-
-#EXTINF:-1 tvg-id="XXX129" tvg-name="XXX 129" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 129
-http://tube.paperstreetcash.com/12mins/rubateen/rubateen_dusya_12minute.mp4
-
-#EXTINF:-1 tvg-id="XXX130" tvg-name="XXX 130" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 130
-http://tube.paperstreetcash.com/8mins/rubateen/rubateen_demida_8minutes.mp4
-
-#EXTINF:-1 tvg-id="XXX131" tvg-name="XXX 131" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 131
-http://tube.paperstreetcash.com/12mins/exxxtrasmall/exxxtrasmall_dakota_skye_12minute.mp4
-
-#EXTINF:-1 tvg-id="XXX132" tvg-name="XXX 132" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 132
-http://tube.paperstreetcash.com/8mins/exxxtrasmall/exxxtrasmall_chloe_foster_8minutes.mp4
-
-#EXTINF:-1 tvg-id="XXX133" tvg-name="XXX 133" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 133
-http://tube.paperstreetcash.com/8mins/exxxtrasmall/exxxtrasmall_chichi_medina_8minutes.mp4
-
-#EXTINF:-1 tvg-id="XXX134" tvg-name="XXX 134" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 134
-http://tube.paperstreetcash.com/12mins/rubateen/rubateen_ariadna_12minute.mp4
-
-#EXTINF:-1 tvg-id="XXX135" tvg-name="XXX 135" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 135
-http://tube.paperstreetcash.com/12mins/rubateen/rubateen_anabela_12minute.mp4
-
-#EXTINF:-1 tvg-id="XXX136" tvg-name="XXX 136" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 136
-http://tube.paperstreetcash.com/8mins/rubateen/rubateen_amanda_8minute.mp4
-
-#EXTINF:-1 tvg-id="XXX137" tvg-name="XXX 137" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 137
-https://sexo18.net/content/2019/januar/sweet-ladies-shaking-butts.mp4
-
-#EXTINF:-1 tvg-id="XXX138" tvg-name="XXX 138" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 138
-https://sexo18.net/content/2019/februar/sweet-brunette-geni-juice-banged.mp4
-
-#EXTINF:-1 tvg-id="XXX139" tvg-name="XXX 139" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 139
-https://sexo18.net/content/2019/januar/spunk-on-many-girls-faces.mp4
-
-#EXTINF:-1 tvg-id="XXX140" tvg-name="XXX 140" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",XXX 140
-https://sexo18.net/content/2019/februar/shaved-mira-stone-servicing-white-dude.mp4
 
 #EXTINF:-1 tvg-id="Vod2" tvg-name="Vod 2" group-title="+18" tvg-logo="https://i.imgur.com/jB7c7fM.png",Vod 2
 http://videos.galleries.pornpros.com/galleries.tiny4k.com/htdocs/fb01/fb01_sabrinabanks071414/content/vid01.mp4
